@@ -1,0 +1,154 @@
+{
+    "id": 1606709194,
+    "title": "FoxTail",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/foxtail",
+    "slug": "foxtail",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "pl": "polski",
+        "ru": "русский",
+        "uk": "yкраїнська"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/foxtail",
+        "product_card": "https://www.gog.com/game/foxtail",
+        "support": "https://www.gog.com/support/foxtail",
+        "forum": "https://www.gog.com/forum/foxtail"
+    },
+    "in_development": {
+        "active": true,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-03-01T19:55:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/a845bfea67951e96737b7bf89dcefc0a83f0862bcd34faf831ba5c51b3f7908f.jpg",
+        "logo": "//images-4.gog-statics.com/814eaa42cd196cf52fed207610c07b2cb259b2db3552734cb2ab4eeec62fa195_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/814eaa42cd196cf52fed207610c07b2cb259b2db3552734cb2ab4eeec62fa195_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/be4dab743e9487019174934b5a02b84fab8dce54b837b2897addee2ebe591aa8_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/be4dab743e9487019174934b5a02b84fab8dce54b837b2897addee2ebe591aa8_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/be4dab743e9487019174934b5a02b84fab8dce54b837b2897addee2ebe591aa8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/be4dab743e9487019174934b5a02b84fab8dce54b837b2897addee2ebe591aa8_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/be4dab743e9487019174934b5a02b84fab8dce54b837b2897addee2ebe591aa8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2146001653,
+                "link": "https://api.gog.com/products/2146001653",
+                "expanded_link": "https://api.gog.com/products/2146001653"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2146001653",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2146001653"
+    },
+    "price": {
+        "final": "R$ 25,99",
+        "base": "R$ 25,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "25.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "25.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 42,
+        "positive_review_count": 35,
+        "positive_percentage": 83.33,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 42,
+        "reviews_with_rating": 42,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

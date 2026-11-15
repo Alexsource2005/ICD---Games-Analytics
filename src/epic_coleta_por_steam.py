@@ -4,6 +4,13 @@ import re
 import difflib
 from epicstore_api import EpicGamesStoreAPI
 from Ratings_Polls_Epic import obter_ratings_polls
+from logger_utils import ativar_logger
+
+ativar_logger("epic_log.txt")
+
+DIRETORIO_SRC = os.path.dirname(__file__)
+PASTA_RAIZ = os.path.dirname(DIRETORIO_SRC)
+DIRETORIO_DADOS = os.path.join(PASTA_RAIZ, "dados", "raw")
 
 # Inicializa a API da Epic Games
 api = EpicGamesStoreAPI(country="BR", locale="pt-BR")
@@ -85,95 +92,111 @@ def selecionar_melhor_correspondencia(elements, nome_buscado):
 
   return None, 0.0
 
-# Ler os nomes dos jogos a partir dos arquivos JSON salvos da steam
-pasta_steam = "dados/raw"
-jogos_para_buscar = []
+def coletar_epic_por_steam():
+    jogos_para_buscar = []
+    jogos_vistos = set()
 
-# Leitura corrigida aceitando steam_ e steam_gratis_
-for arquivo in os.listdir(pasta_steam):
-    if arquivo.startswith("steam_") and arquivo.endswith(".json") and not arquivo.startswith(("epic_", "gog_")):
-        caminho = os.path.join(pasta_steam, arquivo)
+    arquivos_steam = [
+        arq for arq in os.listdir(DIRETORIO_DADOS)
+        if arq.startswith("steam_") and arq.endswith(".json") and not arq.startswith(("epic_", "gog_"))
+    ]
+
+    print(f"📂 Lendo {len(arquivos_steam)} arquivos da Steam em '{DIRETORIO_DADOS}'...")
+
+    for i, arquivo in enumerate(arquivos_steam, start=1):
+        caminho = os.path.join(DIRETORIO_DADOS, arquivo)
         try:
             with open(caminho, "r", encoding="utf-8") as f:
                 conteudo = json.load(f)
-                match_id = re.search(r"\d+", arquivo)
-                if not match_id:
-                    continue
-                app_id = match_id.group(0)
-                if conteudo.get(app_id, {}).get("success"):
-                    nome_jogo = conteudo[app_id]["data"].get("name")
-                    if nome_jogo and nome_jogo not in jogos_para_buscar:
-                        jogos_para_buscar.append(nome_jogo)
-        except Exception:
+
+            match_id = re.search(r"\d+", arquivo)
+            if not match_id:
+                continue
+
+            app_id = match_id.group(0)
+            if conteudo.get(app_id, {}).get("success"):
+                nome_jogo = conteudo[app_id]["data"].get("name")
+                if nome_jogo and nome_jogo not in jogos_vistos:
+                    jogos_vistos.add(nome_jogo)
+                    jogos_para_buscar.append(nome_jogo)
+        except Exception as e:
+            print(f"⚠️ Ignorando '{arquivo}' por erro de leitura: {e}")
             continue
 
-for indice, nome in enumerate(jogos_para_buscar, start=1):
-    print(f"\n[{indice}] Pesquisando: {nome}")
-    queries = extrair_queries_busca(nome)
-    
-    jogo_encontrado = None
-    score_obtido = 0.0
-    
-    for query in queries:
-        try:
-            resultados = api.fetch_store_games(keywords=query)
-            elements = resultados.get("data", {}).get("Catalog", {}).get("searchStore", {}).get("elements", [])
-            
-            if elements:
-                # Varre até 15 resultados da Epic
-                jogo_encontrado, score_obtido = selecionar_melhor_correspondencia(elements[:15], nome)
-                if jogo_encontrado:
-                    print(f"   ↳ Encontrado via query '{query}' (Similaridade: {score_obtido:.2f})")
-                    break
-        except Exception as e_busca:
-            print(f"   ⚠️ Erro ao consultar query '{query}': {e_busca}")
+        if i % 2000 == 0:
+            print(f"   ↳ {i}/{len(arquivos_steam)} arquivos verificados...")
 
-    if jogo_encontrado:
-        # Extração de slug com fallbacks
-        catalog_ns = jogo_encontrado.get("catalogNs") or {}
-        mappings = (catalog_ns.get("mappings") or jogo_encontrado.get("mappings") or [])
-        slug = next((m.get("pageSlug") for m in mappings if isinstance(m, dict) and m.get("pageSlug")), None)
+    for indice, nome in enumerate(jogos_para_buscar, start=1):
+        print(f"\n[{indice}/{len(jogos_para_buscar)}] Pesquisando: {nome}")
+        queries = extrair_queries_busca(nome)
 
-        if not slug:
-            for campo in ("productSlug", "urlSlug"):
-                candidato = jogo_encontrado.get(campo)
-                if isinstance(candidato, str) and candidato.strip():
-                    candidato = candidato.strip().removesuffix("/home")
-                    if not re.fullmatch(r"[0-9a-fA-F]{32}", candidato):
-                        slug = candidato
+        jogo_encontrado = None
+        score_obtido = 0.0
+
+        for query in queries:
+            try:
+                resultados = api.fetch_store_games(keywords=query)
+                elements = resultados.get("data", {}).get("Catalog", {}).get("searchStore", {}).get("elements", [])
+
+                if elements:
+                    # Varre até 15 resultados da Epic
+                    jogo_encontrado, score_obtido = selecionar_melhor_correspondencia(elements[:15], nome)
+                    if jogo_encontrado:
+                        print(f"   ↳ Encontrado via query '{query}' (Similaridade: {score_obtido:.2f})")
                         break
+            except Exception as e_busca:
+                print(f"   ⚠️ Erro ao consultar query '{query}': {e_busca}")
 
-        if not slug:
-            titulo_base = jogo_encontrado.get("title", "jogo")
-            slug = normalizar_texto(titulo_base).replace(" ", "-")
+        if jogo_encontrado:
+            # Extração de slug com fallbacks
+            catalog_ns = jogo_encontrado.get("catalogNs") or {}
+            mappings = (catalog_ns.get("mappings") or jogo_encontrado.get("mappings") or [])
+            slug = next((m.get("pageSlug") for m in mappings if isinstance(m, dict) and m.get("pageSlug")), None)
 
-        try:
-            detalhes = api.get_product(slug)
-        except Exception:
-            detalhes = dict(jogo_encontrado)
+            if not slug:
+                for campo in ("productSlug", "urlSlug"):
+                    candidato = jogo_encontrado.get(campo)
+                    if isinstance(candidato, str) and candidato.strip():
+                        candidato = candidato.strip().removesuffix("/home")
+                        if not re.fullmatch(r"[0-9a-fA-F]{32}", candidato):
+                            slug = candidato
+                            break
 
-        if not isinstance(detalhes, dict):
-            detalhes = dict(jogo_encontrado)
+            if not slug:
+                titulo_base = jogo_encontrado.get("title", "jogo")
+                slug = normalizar_texto(titulo_base).replace(" ", "-")
 
-        # Preserva os dados essenciais do catálogo
-        if "price" not in detalhes and "price" in jogo_encontrado:
-            detalhes["price"] = jogo_encontrado["price"]
-        if "offerType" not in detalhes and "offerType" in jogo_encontrado:
-            detalhes["offerType"] = jogo_encontrado["offerType"]
-        if "title" not in detalhes and "title" in jogo_encontrado:
-            detalhes["title"] = jogo_encontrado["title"]
+            try:
+                detalhes = api.get_product(slug)
+            except Exception:
+                detalhes = dict(jogo_encontrado)
 
-        detalhes["_store_country_requested"] = "BR"
-        detalhes["_store_locale_requested"] = "pt-BR"
+            if not isinstance(detalhes, dict):
+                detalhes = dict(jogo_encontrado)
 
-        ratings = obter_ratings_polls(jogo_encontrado, detalhes, slug_principal=slug)
-        detalhes["rating_polls"] = ratings
+            # Preserva os dados essenciais do catálogo
+            if "price" not in detalhes and "price" in jogo_encontrado:
+                detalhes["price"] = jogo_encontrado["price"]
+            if "offerType" not in detalhes and "offerType" in jogo_encontrado:
+                detalhes["offerType"] = jogo_encontrado["offerType"]
+            if "title" not in detalhes and "title" in jogo_encontrado:
+                detalhes["title"] = jogo_encontrado["title"]
 
-        slug_limpo = slug.replace("/", "_")
-        caminho_saida = f"dados/raw/epic_{slug_limpo}.json"
+            detalhes["_store_country_requested"] = "BR"
+            detalhes["_store_locale_requested"] = "pt-BR"
 
-        with open(caminho_saida, "w", encoding="utf-8") as f:
-            json.dump(detalhes, f, ensure_ascii=False, indent=4)
-        print(f"💾 Salvo com sucesso: epic_{slug_limpo}.json")
-    else:
-        print(f"❌ Nenhum jogo correspondente encontrado na Epic para '{nome}'.")
+            ratings = obter_ratings_polls(jogo_encontrado, detalhes, slug_principal=slug)
+            detalhes["rating_polls"] = ratings
+
+            slug_limpo = slug.replace("/", "_")
+            caminho_saida = os.path.join(DIRETORIO_DADOS, f"epic_{slug_limpo}.json")
+
+            with open(caminho_saida, "w", encoding="utf-8") as f:
+                json.dump(detalhes, f, ensure_ascii=False, indent=4)
+            print(f"💾 Salvo com sucesso: epic_{slug_limpo}.json")
+        else:
+            print(f"❌ Nenhum jogo correspondente encontrado na Epic para '{nome}'.")
+
+
+if __name__ == "__main__":
+    coletar_epic_por_steam()

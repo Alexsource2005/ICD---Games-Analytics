@@ -1,0 +1,192 @@
+{
+    "id": 1465454635,
+    "title": "Imagine Earth",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/imagine_earth",
+    "slug": "imagine_earth",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/imagine_earth",
+        "product_card": "https://www.gog.com/game/imagine_earth",
+        "support": "https://www.gog.com/support/imagine_earth",
+        "forum": "https://www.gog.com/forum/imagine_earth"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-05-25T15:55:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/02b3c6ca5dbab37e08dc347de2890ec9ed07ec59db50b89e7af204629fa6ff1c.jpg",
+        "logo": "//images-3.gog-statics.com/31b2aa5c978eb01e9f6431a0938e517e66d1624258116363cd19a432be9c3b74_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/31b2aa5c978eb01e9f6431a0938e517e66d1624258116363cd19a432be9c3b74_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/deb565120e6d80e93476fa820ed70ad3495db16a316f701c04b8de1479e75cda_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/deb565120e6d80e93476fa820ed70ad3495db16a316f701c04b8de1479e75cda_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/deb565120e6d80e93476fa820ed70ad3495db16a316f701c04b8de1479e75cda_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/deb565120e6d80e93476fa820ed70ad3495db16a316f701c04b8de1479e75cda_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/deb565120e6d80e93476fa820ed70ad3495db16a316f701c04b8de1479e75cda.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1293341945,
+                "link": "https://api.gog.com/products/1293341945",
+                "expanded_link": "https://api.gog.com/products/1293341945"
+            },
+            {
+                "id": 1926210178,
+                "link": "https://api.gog.com/products/1926210178",
+                "expanded_link": "https://api.gog.com/products/1926210178"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1293341945,1926210178",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1293341945,1926210178"
+    },
+    "price": {
+        "final": "R$ 26,39",
+        "base": "R$ 54,99",
+        "discount": "-52%",
+        "finalMoney": {
+            "amount": "26.39",
+            "currency": "BRL",
+            "discount": "28.60"
+        },
+        "baseMoney": {
+            "amount": "54.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Nature",
+            "slug": "nature",
+            "name_en": "Nature"
+        },
+        {
+            "name": "Politics",
+            "slug": "politics",
+            "name_en": "Politics"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 26,
+        "positive_review_count": 17,
+        "positive_percentage": 65.38,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 26,
+        "reviews_with_rating": 26,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

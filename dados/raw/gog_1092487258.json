@@ -87,80 +87,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Philosophical",
-            "slug": "philosophical"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 19,
-        "positive_review_count": 11,
-        "positive_percentage": 57.89,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 19,
-        "reviews_with_rating": 19,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -235,5 +161,17 @@
             "slug": "philosophical",
             "name_en": "Philosophical"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 19,
+        "positive_review_count": 11,
+        "positive_percentage": 57.89,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 19,
+        "reviews_with_rating": 19,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

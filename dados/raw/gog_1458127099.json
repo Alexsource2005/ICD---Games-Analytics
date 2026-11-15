@@ -48,13 +48,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 27,99",
+        "final": "R$ 4,19",
         "base": "R$ 27,99",
-        "discount": null,
+        "discount": "-85%",
         "finalMoney": {
-            "amount": "27.99",
+            "amount": "4.19",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "23.80"
         },
         "baseMoney": {
             "amount": "27.99",
@@ -79,80 +79,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        },
-        {
-            "name": "Mythology",
-            "slug": "mythology"
-        },
-        {
-            "name": "Vikings",
-            "slug": "vikings"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 98,
-        "positive_review_count": 48,
-        "positive_percentage": 48.98,
-        "average_rating": 3.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 98,
-        "reviews_with_rating": 98,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Ação",
             "slug": "action",
@@ -228,5 +154,17 @@
             "slug": "vikings",
             "name_en": "Vikings"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 98,
+        "positive_review_count": 48,
+        "positive_percentage": 48.98,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 98,
+        "reviews_with_rating": 98,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

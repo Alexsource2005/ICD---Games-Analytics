@@ -1,0 +1,125 @@
+{
+    "id": 1207659177,
+    "title": "Driftmoon Enchanted Edition",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/driftmoon",
+    "slug": "driftmoon",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/driftmoon",
+        "product_card": "https://www.gog.com/game/driftmoon",
+        "support": "https://www.gog.com/support/driftmoon",
+        "forum": "https://www.gog.com/forum/driftmoon"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2013-02-26T02:59:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/444308c3280027401d274456e320fcbe9c725c38161ca904819ee4f43a08ef69.jpg",
+        "logo": "//images-1.gog-statics.com/3e64c5121715a219c326271ddec8e85cbf823939fba0ba539f8676331dbc176c_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/3e64c5121715a219c326271ddec8e85cbf823939fba0ba539f8676331dbc176c_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/02250e6a841acc9020d5f4b74e9b0be044a701e6115daebcbe5592043a8bfaf3_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/02250e6a841acc9020d5f4b74e9b0be044a701e6115daebcbe5592043a8bfaf3_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/02250e6a841acc9020d5f4b74e9b0be044a701e6115daebcbe5592043a8bfaf3_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/02250e6a841acc9020d5f4b74e9b0be044a701e6115daebcbe5592043a8bfaf3_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/02250e6a841acc9020d5f4b74e9b0be044a701e6115daebcbe5592043a8bfaf3.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1770174018,
+                "link": "https://api.gog.com/products/1770174018",
+                "expanded_link": "https://api.gog.com/products/1770174018"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1770174018",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1770174018"
+    },
+    "price": {
+        "final": "R$ 16,79",
+        "base": "R$ 27,99",
+        "discount": "-40%",
+        "finalMoney": {
+            "amount": "16.79",
+            "currency": "BRL",
+            "discount": "11.20"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 74,
+        "positive_review_count": 62,
+        "positive_percentage": 83.78,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 74,
+        "reviews_with_rating": 74,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

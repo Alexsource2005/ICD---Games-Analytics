@@ -1,0 +1,170 @@
+{
+    "id": 2059257291,
+    "title": "Project: Mirror",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/project_mirror",
+    "slug": "project_mirror",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "bl": "български",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "da": "Dansk",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fi": "suomi",
+        "fr": "français",
+        "hu": "magyar",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "nl": "nederlands",
+        "pl": "polski",
+        "ru": "русский",
+        "sv": "svenska",
+        "th": "ไทย",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "vi": "Tiếng Việt"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/project_mirror",
+        "product_card": "https://www.gog.com/game/project_mirror",
+        "support": "https://www.gog.com/support/project_mirror",
+        "forum": "https://www.gog.com/forum/project_mirror"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-10-19T14:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/c08d506884684f94fed94fa3826f461550be59a3f2763e859deb74e177c755af.jpg",
+        "logo": "//images-2.gog-statics.com/5dd54a0ae5fec89d5b276bcd776720be12f58a74028bc84f2062a14da8f7aeed_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/5dd54a0ae5fec89d5b276bcd776720be12f58a74028bc84f2062a14da8f7aeed_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/9b49aee4c6497c46bdbdffdea61d9ab8d6de0cea273267f19bcf48ef62e9b02f_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/9b49aee4c6497c46bdbdffdea61d9ab8d6de0cea273267f19bcf48ef62e9b02f_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/9b49aee4c6497c46bdbdffdea61d9ab8d6de0cea273267f19bcf48ef62e9b02f_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/9b49aee4c6497c46bdbdffdea61d9ab8d6de0cea273267f19bcf48ef62e9b02f_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/9b49aee4c6497c46bdbdffdea61d9ab8d6de0cea273267f19bcf48ef62e9b02f.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 10,19",
+        "base": "R$ 16,99",
+        "discount": "-40%",
+        "finalMoney": {
+            "amount": "10.19",
+            "currency": "BRL",
+            "discount": "6.80"
+        },
+        "baseMoney": {
+            "amount": "16.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Sexual Content",
+            "slug": "sexual-content",
+            "name_en": "Sexual Content"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "NSFW",
+            "slug": "nsfw",
+            "name_en": "NSFW"
+        },
+        {
+            "name": "Cartoony",
+            "slug": "cartoony",
+            "name_en": "Cartoony"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Hentai",
+            "slug": "hentai",
+            "name_en": "Hentai"
+        },
+        {
+            "name": "Rhythm",
+            "slug": "rhythm",
+            "name_en": "Rhythm"
+        },
+        {
+            "name": "Match3",
+            "slug": "match-three",
+            "name_en": "Match3"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 18,
+        "positive_review_count": 8,
+        "positive_percentage": 44.44,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 18,
+        "reviews_with_rating": 18,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

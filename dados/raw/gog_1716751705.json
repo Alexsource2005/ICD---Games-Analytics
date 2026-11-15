@@ -1,0 +1,144 @@
+{
+    "id": 1716751705,
+    "title": "TUNIC",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/tunic",
+    "slug": "tunic",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "bl": "български",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "da": "Dansk",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "fi": "suomi",
+        "fr": "français",
+        "gk": "Ελληνικά",
+        "hu": "magyar",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "nl": "nederlands",
+        "no": "norsk",
+        "pl": "polski",
+        "ro": "română",
+        "ru": "русский",
+        "sv": "svenska",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/tunic",
+        "product_card": "https://www.gog.com/game/tunic",
+        "support": "https://www.gog.com/support/tunic",
+        "forum": "https://www.gog.com/forum/tunic"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-03-16T17:55:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/e97d074016a9d04324a2ceebe5fc1fbddcc384cb578cfc5b77ae94cd6ca304c9.jpg",
+        "logo": "//images-2.gog-statics.com/7894e9890a7240f85219dbd4d243a909ebc64ba14cedf13cd4a4eca80fa16709_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/7894e9890a7240f85219dbd4d243a909ebc64ba14cedf13cd4a4eca80fa16709_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/d5ed59128a133581443f5274b0e8547ff489e5309c66a22bf726193cacc47cbf_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/d5ed59128a133581443f5274b0e8547ff489e5309c66a22bf726193cacc47cbf_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/d5ed59128a133581443f5274b0e8547ff489e5309c66a22bf726193cacc47cbf_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/d5ed59128a133581443f5274b0e8547ff489e5309c66a22bf726193cacc47cbf_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/d5ed59128a133581443f5274b0e8547ff489e5309c66a22bf726193cacc47cbf.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1624575010,
+                "link": "https://api.gog.com/products/1624575010",
+                "expanded_link": "https://api.gog.com/products/1624575010"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1624575010",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1624575010"
+    },
+    "price": {
+        "final": "R$ 57,99",
+        "base": "R$ 57,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "57.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "57.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Aconchegante",
+            "slug": "cozy",
+            "name_en": "Cozy"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 177,
+        "positive_review_count": 155,
+        "positive_percentage": 87.57,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 177,
+        "reviews_with_rating": 177,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

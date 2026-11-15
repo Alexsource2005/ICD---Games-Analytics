@@ -1,0 +1,177 @@
+{
+    "id": 1207666523,
+    "title": "Tales of Maj'Eyal",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/tales_of_majeyal",
+    "slug": "tales_of_majeyal",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/tales_of_majeyal",
+        "product_card": "https://www.gog.com/game/tales_of_majeyal",
+        "support": "https://www.gog.com/support/tales_of_majeyal",
+        "forum": "https://www.gog.com/forum/tales_of_majeyal"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-11-04T08:00:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/9d64d01726af3499298ce8035e748e12c87d93c7b89f7af4a0d60263604bd907.jpg",
+        "logo": "//images-4.gog-statics.com/99cdc5d3e0e6fb0bb96ef28dd9ed11f648c25e0967946cb30b62160dfea3dd6e_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/99cdc5d3e0e6fb0bb96ef28dd9ed11f648c25e0967946cb30b62160dfea3dd6e_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/e33679940d0ffc68bceadcaf9750d30a1a08619f5898c995b199e95e288e4d80_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/e33679940d0ffc68bceadcaf9750d30a1a08619f5898c995b199e95e288e4d80_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/e33679940d0ffc68bceadcaf9750d30a1a08619f5898c995b199e95e288e4d80_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/e33679940d0ffc68bceadcaf9750d30a1a08619f5898c995b199e95e288e4d80_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/e33679940d0ffc68bceadcaf9750d30a1a08619f5898c995b199e95e288e4d80.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1074122773,
+                "link": "https://api.gog.com/products/1074122773",
+                "expanded_link": "https://api.gog.com/products/1074122773"
+            },
+            {
+                "id": 1207666753,
+                "link": "https://api.gog.com/products/1207666753",
+                "expanded_link": "https://api.gog.com/products/1207666753"
+            },
+            {
+                "id": 1455036958,
+                "link": "https://api.gog.com/products/1455036958",
+                "expanded_link": "https://api.gog.com/products/1455036958"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1074122773,1207666753,1455036958",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1074122773,1207666753,1455036958"
+    },
+    "price": {
+        "final": "R$ 13,99",
+        "base": "R$ 13,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "13.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "13.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 89,
+        "positive_review_count": 75,
+        "positive_percentage": 84.27,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 89,
+        "reviews_with_rating": 89,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

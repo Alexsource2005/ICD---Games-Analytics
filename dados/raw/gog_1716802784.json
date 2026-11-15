@@ -1,0 +1,145 @@
+{
+    "id": 1716802784,
+    "title": "Gamma Bros",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/gamma_bros",
+    "slug": "gamma_bros",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/gamma_bros",
+        "product_card": "https://www.gog.com/game/gamma_bros",
+        "support": "https://www.gog.com/support/gamma_bros",
+        "forum": "https://www.gog.com/forum/gamma_bros"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-07-23T18:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/6a0a275f1386aa1e849eac84cc80ce86eb0cc3f283e89139d1b3f051a6810771.jpg",
+        "logo": "//images-3.gog-statics.com/3ce39e9bcc40fa496852bbe8380005fdaeb91f421377a652aed6ac3cc832bc17_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/3ce39e9bcc40fa496852bbe8380005fdaeb91f421377a652aed6ac3cc832bc17_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/2faa5765e54e065a5a6129757b3605e61421e6c51ca793a0ea6c5417924846c7_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/2faa5765e54e065a5a6129757b3605e61421e6c51ca793a0ea6c5417924846c7_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/2faa5765e54e065a5a6129757b3605e61421e6c51ca793a0ea6c5417924846c7_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/2faa5765e54e065a5a6129757b3605e61421e6c51ca793a0ea6c5417924846c7_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/2faa5765e54e065a5a6129757b3605e61421e6c51ca793a0ea6c5417924846c7.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2000721224,
+                "link": "https://api.gog.com/products/2000721224",
+                "expanded_link": "https://api.gog.com/products/2000721224"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2000721224",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2000721224"
+    },
+    "price": {
+        "final": "R$ 0,00",
+        "base": "R$ 0,00",
+        "discount": null,
+        "finalMoney": {
+            "amount": "0.00",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "0.00",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Shoot 'em Up",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot 'em Up"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 1,
+        "positive_percentage": 100.0,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

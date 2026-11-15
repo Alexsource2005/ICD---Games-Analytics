@@ -47,13 +47,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 59,99",
+        "final": "R$ 17,99",
         "base": "R$ 59,99",
-        "discount": null,
+        "discount": "-70%",
         "finalMoney": {
-            "amount": "59.99",
+            "amount": "17.99",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "42.00"
         },
         "baseMoney": {
             "amount": "59.99",
@@ -78,80 +78,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        },
-        {
-            "name": "Survival Horror",
-            "slug": "survival-horror"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 11,
-        "positive_review_count": 8,
-        "positive_percentage": 72.73,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 11,
-        "reviews_with_rating": 11,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -227,5 +153,17 @@
             "slug": "survival-horror",
             "name_en": "Survival Horror"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 11,
+        "positive_review_count": 8,
+        "positive_percentage": 72.73,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 11,
+        "reviews_with_rating": 11,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

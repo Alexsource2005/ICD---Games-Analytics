@@ -78,88 +78,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Romance",
-            "slug": "romance"
-        },
-        {
-            "name": "Modern",
-            "slug": "modern"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 17,
-        "positive_review_count": 7,
-        "positive_percentage": 41.18,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 17,
-        "reviews_with_rating": 17,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -244,5 +162,17 @@
             "slug": "short",
             "name_en": "Short"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 17,
+        "positive_review_count": 7,
+        "positive_percentage": 41.18,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 17,
+        "reviews_with_rating": 17,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -83,72 +83,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        },
-        {
-            "name": "Hidden Object",
-            "slug": "hidden-object"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 30,
-        "positive_review_count": 21,
-        "positive_percentage": 70.0,
-        "average_rating": 3.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 30,
-        "reviews_with_rating": 30,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -213,5 +147,17 @@
             "slug": "hidden-object",
             "name_en": "Hidden Object"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 30,
+        "positive_review_count": 21,
+        "positive_percentage": 70.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 30,
+        "reviews_with_rating": 30,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

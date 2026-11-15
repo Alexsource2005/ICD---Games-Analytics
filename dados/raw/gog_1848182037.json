@@ -80,52 +80,6 @@
     "tags": [
         {
             "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Shooter",
-            "slug": "shooter"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Arcade",
-            "slug": "arcade"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        },
-        {
-            "name": "Shoot'EmUp",
-            "slug": "shoot-em-up"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 5,
-        "positive_review_count": 5,
-        "positive_percentage": 100.0,
-        "average_rating": 4.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 5,
-        "reviews_with_rating": 5,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "2D",
             "slug": "two-dimensional",
             "name_en": "2D"
         },
@@ -164,5 +118,17 @@
             "slug": "shoot-em-up",
             "name_en": "Shoot'EmUp"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 5,
+        "positive_percentage": 100.0,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

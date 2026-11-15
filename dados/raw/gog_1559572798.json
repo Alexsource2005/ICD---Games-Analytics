@@ -1,0 +1,159 @@
+{
+    "id": 1559572798,
+    "title": "Fury Unleashed",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/fury_unleashed",
+    "slug": "fury_unleashed",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/fury_unleashed",
+        "product_card": "https://www.gog.com/game/fury_unleashed",
+        "support": "https://www.gog.com/support/fury_unleashed",
+        "forum": "https://www.gog.com/forum/fury_unleashed"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-07-29T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/3047b33e83b0ec6333f8da83263e5291b0855a87ebbc3d62f0aded799ff5b7b5.jpg",
+        "logo": "//images-3.gog-statics.com/ecc3c2ff4ea5b6fff88fe3fdb23e4de5ec713db059436b5cb57752fec961b389_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/ecc3c2ff4ea5b6fff88fe3fdb23e4de5ec713db059436b5cb57752fec961b389_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/6066619961e154cc0531934c39851ce85204e3a844e71b10b06cbc4e38f128ca_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/6066619961e154cc0531934c39851ce85204e3a844e71b10b06cbc4e38f128ca_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/6066619961e154cc0531934c39851ce85204e3a844e71b10b06cbc4e38f128ca_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/6066619961e154cc0531934c39851ce85204e3a844e71b10b06cbc4e38f128ca_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/6066619961e154cc0531934c39851ce85204e3a844e71b10b06cbc4e38f128ca.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1150943490,
+                "link": "https://api.gog.com/products/1150943490",
+                "expanded_link": "https://api.gog.com/products/1150943490"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1150943490",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1150943490"
+    },
+    "price": {
+        "final": "R$ 3,79",
+        "base": "R$ 37,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "3.79",
+            "currency": "BRL",
+            "discount": "34.20"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 40,
+        "positive_review_count": 35,
+        "positive_percentage": 87.5,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 40,
+        "reviews_with_rating": 40,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

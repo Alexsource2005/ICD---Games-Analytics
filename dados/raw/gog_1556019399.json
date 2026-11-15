@@ -1,0 +1,187 @@
+{
+    "id": 1556019399,
+    "title": "As Far As The Eye",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/as_far_as_the_eye",
+    "slug": "as_far_as_the_eye",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "pl": "polski",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/as_far_as_the_eye",
+        "product_card": "https://www.gog.com/game/as_far_as_the_eye",
+        "support": "https://www.gog.com/support/as_far_as_the_eye",
+        "forum": "https://www.gog.com/forum/as_far_as_the_eye"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-09-10T17:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/8d0bce82ffdf8ec87d056cd8e82dece0c3acf9503d0c407366502f09ff3eb43e.jpg",
+        "logo": "//images-3.gog-statics.com/88b27ed76a46bf32dda8bb16685a43cb24f759cb2ff1ebdf52b579331316aaaf_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/88b27ed76a46bf32dda8bb16685a43cb24f759cb2ff1ebdf52b579331316aaaf_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/dbe973c935571fb7be0c5ab32a77dc0932491221563e6c5e00862155da8aede0_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/dbe973c935571fb7be0c5ab32a77dc0932491221563e6c5e00862155da8aede0_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/dbe973c935571fb7be0c5ab32a77dc0932491221563e6c5e00862155da8aede0_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/dbe973c935571fb7be0c5ab32a77dc0932491221563e6c5e00862155da8aede0_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/dbe973c935571fb7be0c5ab32a77dc0932491221563e6c5e00862155da8aede0.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1251030113,
+                "link": "https://api.gog.com/products/1251030113",
+                "expanded_link": "https://api.gog.com/products/1251030113"
+            },
+            {
+                "id": 2038816590,
+                "link": "https://api.gog.com/products/2038816590",
+                "expanded_link": "https://api.gog.com/products/2038816590"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1251030113,2038816590",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1251030113,2038816590"
+    },
+    "price": {
+        "final": "R$ 11,85",
+        "base": "R$ 47,49",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "11.85",
+            "currency": "BRL",
+            "discount": "35.64"
+        },
+        "baseMoney": {
+            "amount": "47.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        },
+        {
+            "name": "Board Game",
+            "slug": "board-game",
+            "name_en": "Board Game"
+        },
+        {
+            "name": "Tabletop",
+            "slug": "tabletop",
+            "name_en": "Tabletop"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 18,
+        "positive_review_count": 8,
+        "positive_percentage": 44.44,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 18,
+        "reviews_with_rating": 18,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

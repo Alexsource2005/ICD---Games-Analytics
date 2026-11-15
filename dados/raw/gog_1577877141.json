@@ -1,0 +1,136 @@
+{
+    "id": 1577877141,
+    "title": "Red Faction: Armageddon",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/red_faction_armageddon",
+    "slug": "red_faction_armageddon",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/red_faction_armageddon",
+        "product_card": "https://www.gog.com/game/red_faction_armageddon",
+        "support": "https://www.gog.com/support/red_faction_armageddon",
+        "forum": "https://www.gog.com/forum/red_faction_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-10-18T14:54:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/726af31f3563d61343bfc020712dee613f9023f09a3550e051e823d8c1ac767f.jpg",
+        "logo": "//images-2.gog-statics.com/e4d9e05b50d87590ac44dda17d652d81f57a5a8b0df88e1b3c2cb75fc1521ee5_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/e4d9e05b50d87590ac44dda17d652d81f57a5a8b0df88e1b3c2cb75fc1521ee5_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/d8bb8f0f8e5e95280440866a77f20005c277bc6c742156909336baf306c7d3da_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/d8bb8f0f8e5e95280440866a77f20005c277bc6c742156909336baf306c7d3da_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/d8bb8f0f8e5e95280440866a77f20005c277bc6c742156909336baf306c7d3da_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/d8bb8f0f8e5e95280440866a77f20005c277bc6c742156909336baf306c7d3da_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/d8bb8f0f8e5e95280440866a77f20005c277bc6c742156909336baf306c7d3da.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1189065674,
+                "link": "https://api.gog.com/products/1189065674",
+                "expanded_link": "https://api.gog.com/products/1189065674"
+            },
+            {
+                "id": 1543460982,
+                "link": "https://api.gog.com/products/1543460982",
+                "expanded_link": "https://api.gog.com/products/1543460982"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1189065674,1543460982",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1189065674,1543460982"
+    },
+    "price": {
+        "final": "R$ 9,89",
+        "base": "R$ 99,00",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "9.89",
+            "currency": "BRL",
+            "discount": "89.11"
+        },
+        "baseMoney": {
+            "amount": "99.00",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 36,
+        "positive_review_count": 14,
+        "positive_percentage": 38.89,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 36,
+        "reviews_with_rating": 36,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

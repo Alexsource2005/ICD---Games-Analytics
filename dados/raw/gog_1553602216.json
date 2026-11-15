@@ -115,92 +115,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Romance",
-            "slug": "romance"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Dating Sim",
-            "slug": "dating-sim"
-        },
-        {
-            "name": "Comedy",
-            "slug": "comedy"
-        },
-        {
-            "name": "Dark Comedy",
-            "slug": "dark-comedy"
-        },
-        {
-            "name": "Text-Based",
-            "slug": "text-based"
-        },
-        {
-            "name": "Typing",
-            "slug": "typing"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 8,
-        "positive_review_count": 6,
-        "positive_percentage": 75.0,
-        "average_rating": 3.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 8,
-        "reviews_with_rating": 8,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -290,5 +204,17 @@
             "slug": "typing",
             "name_en": "Typing"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 8,
+        "positive_review_count": 6,
+        "positive_percentage": 75.0,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 8,
+        "reviews_with_rating": 8,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -1,0 +1,150 @@
+{
+    "id": 1965027070,
+    "title": "Shadow Empire",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/shadow_empire",
+    "slug": "shadow_empire",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/shadow_empire",
+        "product_card": "https://www.gog.com/game/shadow_empire",
+        "support": "https://www.gog.com/support/shadow_empire",
+        "forum": "https://www.gog.com/forum/shadow_empire"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-06-15T14:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/b4b0f97f26cccb4a38014adeff9f59c672a33bc78db6c1b692845aa3cb7f5ee9.jpg",
+        "logo": "//images-2.gog-statics.com/3b749603f88391d00bf79e766e733ee7227ef016b178cda1d5c9dc7f2971f5ce_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/3b749603f88391d00bf79e766e733ee7227ef016b178cda1d5c9dc7f2971f5ce_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/067df3e77695422231438022579103d8c3f5f634c34346741997a978232b4c07_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/067df3e77695422231438022579103d8c3f5f634c34346741997a978232b4c07_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/067df3e77695422231438022579103d8c3f5f634c34346741997a978232b4c07_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/067df3e77695422231438022579103d8c3f5f634c34346741997a978232b4c07_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/067df3e77695422231438022579103d8c3f5f634c34346741997a978232b4c07.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1946898127,
+                "link": "https://api.gog.com/products/1946898127",
+                "expanded_link": "https://api.gog.com/products/1946898127"
+            },
+            {
+                "id": 1960235282,
+                "link": "https://api.gog.com/products/1960235282",
+                "expanded_link": "https://api.gog.com/products/1960235282"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1946898127,1960235282",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1946898127,1960235282"
+    },
+    "price": {
+        "final": "R$ 75,49",
+        "base": "R$ 75,49",
+        "discount": null,
+        "finalMoney": {
+            "amount": "75.49",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "75.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Grand Strategy",
+            "slug": "grand-strategy",
+            "name_en": "Grand Strategy"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 55,
+        "positive_review_count": 42,
+        "positive_percentage": 76.36,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 55,
+        "reviews_with_rating": 55,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

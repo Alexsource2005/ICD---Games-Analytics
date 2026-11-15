@@ -1,0 +1,167 @@
+{
+    "id": 1452776767,
+    "title": "Moon Hunters",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/moon_hunters",
+    "slug": "moon_hunters",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/moon_hunters",
+        "product_card": "https://www.gog.com/game/moon_hunters",
+        "support": "https://www.gog.com/support/moon_hunters",
+        "forum": "https://www.gog.com/forum/moon_hunters"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-04-04T15:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/4693b443c1093d09c6a5c9022d1c7e46d346362f65315db1269c02447b14e386.jpg",
+        "logo": "//images-1.gog-statics.com/80e1afb1e1c27847883c2ea5e4c68a979957ad1ddd84a25ca62a2d5d439e6879_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/80e1afb1e1c27847883c2ea5e4c68a979957ad1ddd84a25ca62a2d5d439e6879_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/d76c120e84924db8b3dab56e36f068e6e91f8d029824f9d802d5aa4f05320c4b_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/d76c120e84924db8b3dab56e36f068e6e91f8d029824f9d802d5aa4f05320c4b_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/d76c120e84924db8b3dab56e36f068e6e91f8d029824f9d802d5aa4f05320c4b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/d76c120e84924db8b3dab56e36f068e6e91f8d029824f9d802d5aa4f05320c4b_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/d76c120e84924db8b3dab56e36f068e6e91f8d029824f9d802d5aa4f05320c4b.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 14,
+        "positive_review_count": 7,
+        "positive_percentage": 50.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 14,
+        "reviews_with_rating": 14,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

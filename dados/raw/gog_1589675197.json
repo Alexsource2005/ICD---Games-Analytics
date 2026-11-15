@@ -1,0 +1,182 @@
+{
+    "id": 1589675197,
+    "title": "Space Haven",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/space_haven",
+    "slug": "space_haven",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/space_haven",
+        "product_card": "https://www.gog.com/game/space_haven",
+        "support": "https://www.gog.com/support/space_haven",
+        "forum": "https://www.gog.com/forum/space_haven"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-05-21T18:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/34f7c712002a84e1f3a86d6b2ad8d00c28221ebbbd0ea0354117af2e712db6ec.jpg",
+        "logo": "//images-2.gog-statics.com/47ba31d8b1bb5c5cc416f2dcacec90d86054ba34f5468c1423cc5bdbf7e8ff78_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/47ba31d8b1bb5c5cc416f2dcacec90d86054ba34f5468c1423cc5bdbf7e8ff78_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/728b7f53772679e817eae5a37e381cd740be40fad32cbf7b783ada7df13d7913_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/728b7f53772679e817eae5a37e381cd740be40fad32cbf7b783ada7df13d7913_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/728b7f53772679e817eae5a37e381cd740be40fad32cbf7b783ada7df13d7913_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/728b7f53772679e817eae5a37e381cd740be40fad32cbf7b783ada7df13d7913_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/728b7f53772679e817eae5a37e381cd740be40fad32cbf7b783ada7df13d7913.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1123251949,
+                "link": "https://api.gog.com/products/1123251949",
+                "expanded_link": "https://api.gog.com/products/1123251949"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1123251949",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1123251949"
+    },
+    "price": {
+        "final": "R$ 56,68",
+        "base": "R$ 56,68",
+        "discount": null,
+        "finalMoney": {
+            "amount": "56.68",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "56.68",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 128,
+        "positive_review_count": 101,
+        "positive_percentage": 78.91,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 128,
+        "reviews_with_rating": 128,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

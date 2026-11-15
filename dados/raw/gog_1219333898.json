@@ -1,0 +1,131 @@
+{
+    "id": 1219333898,
+    "title": "The Quest",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_quest",
+    "slug": "the_quest",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_quest",
+        "product_card": "https://www.gog.com/game/the_quest",
+        "support": "https://www.gog.com/support/the_quest",
+        "forum": "https://www.gog.com/forum/the_quest"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-02-24T14:50:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/1997ff9029bd9c733eae60893d1e6f2fdc29cea518de5cd181c2aa2107fb3c09.jpg",
+        "logo": "//images-1.gog-statics.com/016e5c2262c85b8d6a3c27dd66a542380666d8cce87021c19f47893608434dd4_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/016e5c2262c85b8d6a3c27dd66a542380666d8cce87021c19f47893608434dd4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/fc4d5f2747dabf3d7967e20c840e248881a9aac4b83d66bb0ea658409ff464e9_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/fc4d5f2747dabf3d7967e20c840e248881a9aac4b83d66bb0ea658409ff464e9_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/fc4d5f2747dabf3d7967e20c840e248881a9aac4b83d66bb0ea658409ff464e9_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/fc4d5f2747dabf3d7967e20c840e248881a9aac4b83d66bb0ea658409ff464e9_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/fc4d5f2747dabf3d7967e20c840e248881a9aac4b83d66bb0ea658409ff464e9.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1945894163,
+                "link": "https://api.gog.com/products/1945894163",
+                "expanded_link": "https://api.gog.com/products/1945894163"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1945894163",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1945894163"
+    },
+    "price": {
+        "final": "R$ 9,99",
+        "base": "R$ 19,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "9.99",
+            "currency": "BRL",
+            "discount": "10.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 21,
+        "positive_review_count": 17,
+        "positive_percentage": 80.95,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 21,
+        "reviews_with_rating": 21,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "Werther Quest"
+}

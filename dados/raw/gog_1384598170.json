@@ -1,0 +1,135 @@
+{
+    "id": 1384598170,
+    "title": "INFINITE GUITARS",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/infinite_guitars",
+    "slug": "infinite_guitars",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/infinite_guitars",
+        "product_card": "https://www.gog.com/game/infinite_guitars",
+        "support": "https://www.gog.com/support/infinite_guitars",
+        "forum": "https://www.gog.com/forum/infinite_guitars"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-04-05T14:50:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/ccd8993b57d69689236d77e7d7f10ca83627be1e68ca331e50702a492cd0a8bc.jpg",
+        "logo": "//images-3.gog-statics.com/35fde14812273ed8a49d1d37d37879e1f105c0d1e990e8b8aeab57351d615a5b_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/35fde14812273ed8a49d1d37d37879e1f105c0d1e990e8b8aeab57351d615a5b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/061e0749d0faa122ef80f0adc7ff7cc7a5547328ba5ea2a8a507d9d176f5fc77_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/061e0749d0faa122ef80f0adc7ff7cc7a5547328ba5ea2a8a507d9d176f5fc77_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/061e0749d0faa122ef80f0adc7ff7cc7a5547328ba5ea2a8a507d9d176f5fc77_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/061e0749d0faa122ef80f0adc7ff7cc7a5547328ba5ea2a8a507d9d176f5fc77_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/061e0749d0faa122ef80f0adc7ff7cc7a5547328ba5ea2a8a507d9d176f5fc77.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2098266457,
+                "link": "https://api.gog.com/products/2098266457",
+                "expanded_link": "https://api.gog.com/products/2098266457"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2098266457",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2098266457"
+    },
+    "price": {
+        "final": "R$ 59,99",
+        "base": "R$ 59,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "59.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        },
+        {
+            "name": "Rhythm",
+            "slug": "rhythm",
+            "name_en": "Rhythm"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 1,
+        "positive_percentage": 50.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

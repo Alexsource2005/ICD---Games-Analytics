@@ -1,0 +1,174 @@
+{
+    "id": 1645340422,
+    "title": "TSIOQUE",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/tsioque",
+    "slug": "tsioque",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/tsioque",
+        "product_card": "https://www.gog.com/game/tsioque",
+        "support": "https://www.gog.com/support/tsioque",
+        "forum": "https://www.gog.com/forum/tsioque"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-11-07T19:40:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/5c741d4572a6a706685e107114f18caae4db97ba766f6adbf342928cabcc2d97.jpg",
+        "logo": "//images-4.gog-statics.com/630a44d553aeb83f0cf09b5a6b01b1eefa0db0f02f919efca74b01e7bda6bc0d_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/630a44d553aeb83f0cf09b5a6b01b1eefa0db0f02f919efca74b01e7bda6bc0d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/302df06591814e5bec631b1a1019d1d77dd61013453beda2006fa75a911d8adf_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/302df06591814e5bec631b1a1019d1d77dd61013453beda2006fa75a911d8adf_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/302df06591814e5bec631b1a1019d1d77dd61013453beda2006fa75a911d8adf_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/302df06591814e5bec631b1a1019d1d77dd61013453beda2006fa75a911d8adf_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/302df06591814e5bec631b1a1019d1d77dd61013453beda2006fa75a911d8adf.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1886272431,
+                "link": "https://api.gog.com/products/1886272431",
+                "expanded_link": "https://api.gog.com/products/1886272431"
+            },
+            {
+                "id": 1960315993,
+                "link": "https://api.gog.com/products/1960315993",
+                "expanded_link": "https://api.gog.com/products/1960315993"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1886272431,1960315993",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1886272431,1960315993"
+    },
+    "price": {
+        "final": "R$ 15,35",
+        "base": "R$ 27,89",
+        "discount": "-45%",
+        "finalMoney": {
+            "amount": "15.35",
+            "currency": "BRL",
+            "discount": "12.54"
+        },
+        "baseMoney": {
+            "amount": "27.89",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 44,
+        "positive_review_count": 37,
+        "positive_percentage": 84.09,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 44,
+        "reviews_with_rating": 44,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

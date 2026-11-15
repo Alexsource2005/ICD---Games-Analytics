@@ -1,0 +1,148 @@
+{
+    "id": 1110071253,
+    "title": "Battle vs Chess",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/battle_vs_chess",
+    "slug": "battle_vs_chess",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "hu": "magyar",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/battle_vs_chess",
+        "product_card": "https://www.gog.com/game/battle_vs_chess",
+        "support": "https://www.gog.com/support/battle_vs_chess",
+        "forum": "https://www.gog.com/forum/battle_vs_chess"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-04-30T14:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/c019c69f912dddbfbff0f493caffb94ac37db8f9d4e7b1bafbacc00d09eacd41.jpg",
+        "logo": "//images-3.gog-statics.com/e5c61a6041736b8e8cd3c72dc94abb61c4d4b878a11d25900f3d78708e99e4e1_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/e5c61a6041736b8e8cd3c72dc94abb61c4d4b878a11d25900f3d78708e99e4e1_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/2ef11ee3660ac804e5f3e734e10580f027ae11f7a3f299d498c0e8eb81ec999a_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/2ef11ee3660ac804e5f3e734e10580f027ae11f7a3f299d498c0e8eb81ec999a_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/2ef11ee3660ac804e5f3e734e10580f027ae11f7a3f299d498c0e8eb81ec999a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/2ef11ee3660ac804e5f3e734e10580f027ae11f7a3f299d498c0e8eb81ec999a_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/2ef11ee3660ac804e5f3e734e10580f027ae11f7a3f299d498c0e8eb81ec999a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1265699402,
+                "link": "https://api.gog.com/products/1265699402",
+                "expanded_link": "https://api.gog.com/products/1265699402"
+            },
+            {
+                "id": 1769716566,
+                "link": "https://api.gog.com/products/1769716566",
+                "expanded_link": "https://api.gog.com/products/1769716566"
+            },
+            {
+                "id": 2127708751,
+                "link": "https://api.gog.com/products/2127708751",
+                "expanded_link": "https://api.gog.com/products/2127708751"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1265699402,1769716566,2127708751",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1265699402,1769716566,2127708751"
+    },
+    "price": {
+        "final": "R$ 36,99",
+        "base": "R$ 73,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "36.99",
+            "currency": "BRL",
+            "discount": "37.00"
+        },
+        "baseMoney": {
+            "amount": "73.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Chess",
+            "slug": "chess",
+            "name_en": "Chess"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Board Game",
+            "slug": "board-game",
+            "name_en": "Board Game"
+        },
+        {
+            "name": "Chess",
+            "slug": "chess",
+            "name_en": "Chess"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 4,
+        "positive_percentage": 66.67,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

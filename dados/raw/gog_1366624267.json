@@ -78,104 +78,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "War",
-            "slug": "war"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Combat",
-            "slug": "combat"
-        },
-        {
-            "name": "Military",
-            "slug": "military"
-        },
-        {
-            "name": "Tactical RPG",
-            "slug": "tactical-rpg"
-        },
-        {
-            "name": "Tanks",
-            "slug": "tanks"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 48,
-        "positive_review_count": 42,
-        "positive_percentage": 87.5,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 48,
-        "reviews_with_rating": 48,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -280,5 +182,17 @@
             "slug": "tanks",
             "name_en": "Tanks"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 48,
+        "positive_review_count": 42,
+        "positive_percentage": 87.5,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 48,
+        "reviews_with_rating": 48,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

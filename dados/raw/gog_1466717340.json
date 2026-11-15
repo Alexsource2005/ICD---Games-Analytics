@@ -83,64 +83,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "JRPG",
-            "slug": "jrpg"
-        },
-        {
-            "name": "NSFW",
-            "slug": "nsfw"
-        },
-        {
-            "name": "Hentai",
-            "slug": "hentai"
-        },
-        {
-            "name": "Text-Based",
-            "slug": "text-based"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 7,
-        "positive_review_count": 3,
-        "positive_percentage": 42.86,
-        "average_rating": 3.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 7,
-        "reviews_with_rating": 7,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -155,14 +97,14 @@
             "name_en": "2D"
         },
         {
-            "name": "Point&Click",
-            "slug": "point-and-click",
-            "name_en": "Point&Click"
-        },
-        {
             "name": "Mature",
             "slug": "mature",
             "name_en": "Mature"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
         },
         {
             "name": "Sexual Content",
@@ -194,5 +136,17 @@
             "slug": "text-based",
             "name_en": "Text-Based"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 7,
+        "positive_review_count": 3,
+        "positive_percentage": 42.86,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 7,
+        "reviews_with_rating": 7,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

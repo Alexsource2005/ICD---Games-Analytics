@@ -71,76 +71,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Medieval",
-            "slug": "medieval"
-        },
-        {
-            "name": "Tactical RPG",
-            "slug": "tactical-rpg"
-        },
-        {
-            "name": "CRPG",
-            "slug": "crpg"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 7,
-        "positive_review_count": 7,
-        "positive_percentage": 100.0,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 7,
-        "reviews_with_rating": 7,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -209,5 +139,17 @@
             "slug": "crpg",
             "name_en": "CRPG"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 7,
+        "positive_review_count": 7,
+        "positive_percentage": 100.0,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 7,
+        "reviews_with_rating": 7,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

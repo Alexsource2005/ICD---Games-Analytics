@@ -117,72 +117,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        },
-        {
-            "name": "Lovecraftian",
-            "slug": "lovecraftian"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 187,
-        "positive_review_count": 128,
-        "positive_percentage": 68.45,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 187,
-        "reviews_with_rating": 187,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -246,5 +180,17 @@
             "slug": "lovecraftian",
             "name_en": "Lovecraftian"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 187,
+        "positive_review_count": 128,
+        "positive_percentage": 68.45,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 187,
+        "reviews_with_rating": 187,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -1,0 +1,153 @@
+{
+    "id": 1615438017,
+    "title": "Devilated",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/devilated",
+    "slug": "devilated",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "vi": "Tiếng Việt"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/devilated",
+        "product_card": "https://www.gog.com/game/devilated",
+        "support": "https://www.gog.com/support/devilated",
+        "forum": "https://www.gog.com/forum/devilated"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-10-29T14:58:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/ab9bf508c6c08992a9ce122ae6f41a2f32c504560f11e3feb47049209e751951.jpg",
+        "logo": "//images-4.gog-statics.com/fb4917b133bb02cc148257d48ece5e87f60ad157be98208879774fdc9bbb2976_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/fb4917b133bb02cc148257d48ece5e87f60ad157be98208879774fdc9bbb2976_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/c0111c9026939da5e208eedcbe7fcf6e54e676564db1a5d1153cdbd9c8002888_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/c0111c9026939da5e208eedcbe7fcf6e54e676564db1a5d1153cdbd9c8002888_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/c0111c9026939da5e208eedcbe7fcf6e54e676564db1a5d1153cdbd9c8002888_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/c0111c9026939da5e208eedcbe7fcf6e54e676564db1a5d1153cdbd9c8002888_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/c0111c9026939da5e208eedcbe7fcf6e54e676564db1a5d1153cdbd9c8002888.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1282702287,
+                "link": "https://api.gog.com/products/1282702287",
+                "expanded_link": "https://api.gog.com/products/1282702287"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1282702287",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1282702287"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 59,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "30.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "FPS",
+            "slug": "fps",
+            "name_en": "FPS"
+        },
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        },
+        {
+            "name": "Hidden Object",
+            "slug": "hidden-object",
+            "name_en": "Hidden Object"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 3,
+        "positive_percentage": 60.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,150 @@
+{
+    "id": 1467789790,
+    "title": "Mainlining",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/mainlining",
+    "slug": "mainlining",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/mainlining",
+        "product_card": "https://www.gog.com/game/mainlining",
+        "support": "https://www.gog.com/support/mainlining",
+        "forum": "https://www.gog.com/forum/mainlining"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-01-26T17:55:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/880592da8740eaed653d4e9af53569dae980c227281d63fd1a7b782202879ccf.jpg",
+        "logo": "//images-1.gog-statics.com/7795ed0e5de2e5dea1ebf5af49e1ef8c11d7bba6814d6a7377ee09d554357263_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/7795ed0e5de2e5dea1ebf5af49e1ef8c11d7bba6814d6a7377ee09d554357263_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/05b885887b84cce3867e17fc268f26e8cf1b56b27b2ea62311a071ab4c9f6336_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/05b885887b84cce3867e17fc268f26e8cf1b56b27b2ea62311a071ab4c9f6336_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/05b885887b84cce3867e17fc268f26e8cf1b56b27b2ea62311a071ab4c9f6336_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/05b885887b84cce3867e17fc268f26e8cf1b56b27b2ea62311a071ab4c9f6336_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/05b885887b84cce3867e17fc268f26e8cf1b56b27b2ea62311a071ab4c9f6336.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1152604209,
+                "link": "https://api.gog.com/products/1152604209",
+                "expanded_link": "https://api.gog.com/products/1152604209"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1152604209",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1152604209"
+    },
+    "price": {
+        "final": "R$ 19,99",
+        "base": "R$ 19,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Dark Comedy",
+            "slug": "dark-comedy",
+            "name_en": "Dark Comedy"
+        },
+        {
+            "name": "Typing",
+            "slug": "typing",
+            "name_en": "Typing"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 2,
+        "positive_percentage": 20.0,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

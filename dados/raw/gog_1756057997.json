@@ -93,80 +93,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Survival Horror",
-            "slug": "survival-horror"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 13,
-        "positive_review_count": 7,
-        "positive_percentage": 53.85,
-        "average_rating": 3.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 13,
-        "reviews_with_rating": 13,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -241,5 +167,17 @@
             "slug": "psychological-horror",
             "name_en": "Psychological Horror"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 13,
+        "positive_review_count": 7,
+        "positive_percentage": 53.85,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 13,
+        "reviews_with_rating": 13,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

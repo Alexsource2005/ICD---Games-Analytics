@@ -1,0 +1,126 @@
+{
+    "id": 1460891791,
+    "title": "The Lost Crown",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_lost_crown",
+    "slug": "the_lost_crown",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_lost_crown",
+        "product_card": "https://www.gog.com/game/the_lost_crown",
+        "support": "https://www.gog.com/support/the_lost_crown",
+        "forum": "https://www.gog.com/forum/the_lost_crown"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-07-01T14:59:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/bad552a3b306116d4353b121412a9b7135f39444d02e42a9e0040c3fda205496.jpg",
+        "logo": "//images-4.gog-statics.com/be20a121f11d9424889c4d5be6e37bd8850df7ab03cef881e915543d38bc1ea4_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/be20a121f11d9424889c4d5be6e37bd8850df7ab03cef881e915543d38bc1ea4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/314794d59234fad4940e3edd2bc30471b42c00c41b22ea2c4846bec59642a699_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/314794d59234fad4940e3edd2bc30471b42c00c41b22ea2c4846bec59642a699_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/314794d59234fad4940e3edd2bc30471b42c00c41b22ea2c4846bec59642a699_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/314794d59234fad4940e3edd2bc30471b42c00c41b22ea2c4846bec59642a699_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/314794d59234fad4940e3edd2bc30471b42c00c41b22ea2c4846bec59642a699.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1626114554,
+                "link": "https://api.gog.com/products/1626114554",
+                "expanded_link": "https://api.gog.com/products/1626114554"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1626114554",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1626114554"
+    },
+    "price": {
+        "final": "R$ 13,59",
+        "base": "R$ 33,99",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "13.59",
+            "currency": "BRL",
+            "discount": "20.40"
+        },
+        "baseMoney": {
+            "amount": "33.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Supernatural",
+            "slug": "supernatural",
+            "name_en": "Supernatural"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 5,
+        "positive_percentage": 100.0,
+        "average_rating": 4.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

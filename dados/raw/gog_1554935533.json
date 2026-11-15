@@ -1,0 +1,148 @@
+{
+    "id": 1554935533,
+    "title": "The House of Da Vinci",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_house_of_da_vinci",
+    "slug": "the_house_of_da_vinci",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "sk": "slovenský",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_house_of_da_vinci",
+        "product_card": "https://www.gog.com/game/the_house_of_da_vinci",
+        "support": "https://www.gog.com/support/the_house_of_da_vinci",
+        "forum": "https://www.gog.com/forum/the_house_of_da_vinci"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-11-30T14:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/0fbe7de66401620167e90dceb517de6531137f5124ba0b368ee984e2fd2fedaf.jpg",
+        "logo": "//images-1.gog-statics.com/36f85a0af23a3c04ebf2000fe1587eae758092a189437be71bb66c1863ae0440_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/36f85a0af23a3c04ebf2000fe1587eae758092a189437be71bb66c1863ae0440_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/be7db5d3e229afbbf6a4580664ac445979a6bfe1710f73cc2c249653b6a89ea4_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/be7db5d3e229afbbf6a4580664ac445979a6bfe1710f73cc2c249653b6a89ea4_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/be7db5d3e229afbbf6a4580664ac445979a6bfe1710f73cc2c249653b6a89ea4_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/be7db5d3e229afbbf6a4580664ac445979a6bfe1710f73cc2c249653b6a89ea4_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/be7db5d3e229afbbf6a4580664ac445979a6bfe1710f73cc2c249653b6a89ea4.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1622300938,
+                "link": "https://api.gog.com/products/1622300938",
+                "expanded_link": "https://api.gog.com/products/1622300938"
+            },
+            {
+                "id": 1878164348,
+                "link": "https://api.gog.com/products/1878164348",
+                "expanded_link": "https://api.gog.com/products/1878164348"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1622300938,1878164348",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1622300938,1878164348"
+    },
+    "price": {
+        "final": "R$ 12,59",
+        "base": "R$ 59,99",
+        "discount": "-79%",
+        "finalMoney": {
+            "amount": "12.59",
+            "currency": "BRL",
+            "discount": "47.40"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Hidden Object",
+            "slug": "hidden-object",
+            "name_en": "Hidden Object"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 42,
+        "positive_review_count": 25,
+        "positive_percentage": 59.52,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 42,
+        "reviews_with_rating": 42,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

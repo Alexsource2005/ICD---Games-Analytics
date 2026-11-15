@@ -1,0 +1,618 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "disableNewAddons": false,
+    "pageTheme": {
+        "light": {
+            "_type": "Epic Store Page Theme Selection"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection"
+        }
+    },
+    "modMarketplaceEnabled": false,
+    "namespace": "641243a8260e40d1b4599b7e329fce49",
+    "_title": "the-guild-3",
+    "theme": {
+        "_type": "Diesel Theme"
+    },
+    "_noIndex": false,
+    "reviewOptOut": false,
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/the-guild-3",
+    "_slug": "the-guild-3",
+    "_activeDate": "2022-06-13T17:00:30.016Z",
+    "lastModified": "2022-06-14T16:13:14.027Z",
+    "_locale": "pt-BR",
+    "_id": "5b90b478-69a3-43d3-a9b8-cf6a490d8675",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "disableNewAddons": false,
+            "pageTheme": {
+                "light": {
+                    "_type": "Epic Store Page Theme Selection"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection"
+                }
+            },
+            "modMarketplaceEnabled": false,
+            "namespace": "641243a8260e40d1b4599b7e329fce49",
+            "_title": "home",
+            "theme": {
+                "_type": "Diesel Theme"
+            },
+            "_noIndex": false,
+            "reviewOptOut": false,
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/the-guild-3/home",
+            "_slug": "home",
+            "_activeDate": "2022-06-13T16:46:23.728Z",
+            "lastModified": "2022-06-14T16:18:02.453Z",
+            "_locale": "pt-BR",
+            "_id": "c9cf2695-f870-4068-a1ef-53aa964cf808",
+            "_templateName": "productDetail",
+            "offer": {
+                "regionRestrictions": {
+                    "_type": "Store Region Filtering"
+                },
+                "_type": "Diesel Offer",
+                "namespace": "641243a8260e40d1b4599b7e329fce49",
+                "id": "1e78a3552c3b477693aca2581ef6fdbf",
+                "hasOffer": true
+            },
+            "item": {
+                "_type": "Diesel Product Item",
+                "hasItem": false
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/THQNordic",
+                    "linkTwitch": "https://www.twitch.tv/thqnordic",
+                    "linkFacebook": "https://www.facebook.com/THQNordic/",
+                    "linkYoutube": "https://www.youtube.com/thqnordic",
+                    "_type": "Diesel Social Links",
+                    "linkDiscord": "https://discord.com/invite/theguild"
+                },
+                "requirements": {
+                    "languages": [
+                        "Áudio: inglês, alemão",
+                        "Texto: inglês, alemão, italiano, espanhol (Espanha), francês, chinês simplificado, japonês, polonês, coreano, russo"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "Windows 7, 8, Windows 10 (64 bits), Windows 11 (64 bits)",
+                                    "recommended": "Windows 7, 8, Windows 10 (64 bits), Windows 11 (64 bits)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core i3 série 4000, AMD FX série 6000",
+                                    "recommended": "Intel Core i7-4790, AMD FX-8350"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "8 GB",
+                                    "recommended": "16 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "8 GB",
+                                    "recommended": "8 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "DirectX",
+                                    "minimum": "macOS 11",
+                                    "recommended": "macOS 11"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "Placa de vídeo dedicada com 4 GB (GeForce GTX 970 ou Radeon RX570)",
+                                    "recommended": "Placa de vídeo dedicada com 8 GB (GeForce GTX 1050 Ti ou Radeon RX570)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Outros",
+                                    "minimum": "Placa de som compatível com DirectX",
+                                    "recommended": "Placa de som compatível com DirectX"
+                                }
+                            ]
+                        }
+                    ],
+                    "accountRequirements": "NO_REQUIREMENTS",
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "navOrder": 1,
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© 2017 - 2022 by THQ Nordic GmbH, Austria. Developed by Purple Lamp Studios, Austria & GolemLabs, Canada. Published by THQ Nordic GmbH. The Guild & Die Gilde are registered trademarks of THQ Nordic AB, Sweden. All other brands, product names and logos are trademarks or registered trademarks of their respective owners.",
+                    "privacyPolicyLink": {
+                        "src": "https://thqnordic.com/legal/privacy",
+                        "_type": "Diesel Link"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Purple Lamp",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "THQ Nordic",
+                    "description": "Nos encontramos na Europa central do ano de 1400. A obscura Idade Média, outrora dominada por nobres e clérigos, termina, dando lugar a uma nova era: a era das cidades livres, do comércio e do pensamento livre!\nEm The Guild 3 você cria uma dinastia familiar que pode durar séculos. Enquanto o mundo ao seu redor e sua dinastia se reorganizam continuamente — todos os personagens não-jogadores tomam suas próprias decisões —, você precisa provar suas habilidades em manufatura e comércio, em ocasiões sociais e, por fim, na política e em intrigas maliciosas. \n\nThe Guild 3 é uma mistura única de simulação econômica, jogo de estratégia, simulação de vida histórica e RPG 3D em tempo real, com dublagem atmosférica e trilha sonora medieval.\n\n- Guie seu avatar e a família dele para adquirir riqueza e influência\n- Torne-se um artesão honesto, negocie, comece romances, suborne funcionários ou jogue bombas e envenene seus inimigos — é você quem escolhe como acumular cada vez mais poder\n- Adquira títulos, ocupe cargos em conselhos da cidade e junte-se a uma guilda\n- Profissões variadas, uma árvore de habilidades complexa e muitas ações e bônus desbloqueáveis",
+                    "shortDescription": "The Guild 3 é uma fascinante simulação de comércio e de vida que ocorre durante o final da Idade Média. Assuma o papel de um cidadão, adquira negócios e mansões, produza bens e negocie-os, inicie intrigas na política e na sociedade!",
+                    "title": "The Guild 3",
+                    "developerLogo": {
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    }
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-ic1-400x300-e35e5a78bf87.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-s2-1200x1600-18cd079e875a.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-s1-2560x1440-01e19be09cae.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-00-1920x1080-d1d59e79d746.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-01-1920x1080-fcd4a7ed800d.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-02-1920x1080-17d2405abe35.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-03-1920x1080-e27a4e8feb74.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-04-1920x1080-e0468ee92a1f.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-05-1920x1080-cb6dfb534135.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-06-1920x1080-974ab2853171.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-07-1920x1080-260360ca9dff.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-08-1920x1080-60fb443d0459.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-09-1920x1080-4173bbd34b12.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-10-1920x1080-b1301b817745.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-11-1920x1080-3447cde1fb79.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-12-1920x1080-99c7533b5de3.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-13-1920x1080-25d6182b8165.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-14-1920x1080-e9f1d52db67d.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-15-1920x1080-afdefe7eabbf.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-16-1920x1080-f38771623060.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-17-1920x1080-c020c88634bd.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-18-1920x1080-0551b47e99f4.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-19-1920x1080-ed446d6699df.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "_type": "Epic Store Meta",
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    }
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "regionRestrictions": {
+                            "_type": "Store Region Filtering"
+                        },
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "twitter": {
+                        "_type": "SEO Twitter Metadata"
+                    },
+                    "_type": "Epic Store Product SEO",
+                    "og": {
+                        "_type": "SEO OG Metadata"
+                    }
+                },
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "The Guild 3"
+            },
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-08-1920x1080-60fb443d0459.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-13-1920x1080-25d6182b8165.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-09-1920x1080-4173bbd34b12.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-10-1920x1080-b1301b817745.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-18-1920x1080-0551b47e99f4.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-15-1920x1080-afdefe7eabbf.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-06-1920x1080-974ab2853171.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-s1-2560x1440-01e19be09cae.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-03-1920x1080-e27a4e8feb74.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-17-1920x1080-c020c88634bd.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-16-1920x1080-f38771623060.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-s2-1200x1600-18cd079e875a.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-00-1920x1080-d1d59e79d746.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-07-1920x1080-260360ca9dff.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-11-1920x1080-3447cde1fb79.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-12-1920x1080-99c7533b5de3.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-01-1920x1080-fcd4a7ed800d.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-19-1920x1080-ed446d6699df.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-04-1920x1080-e0468ee92a1f.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-ic1-400x300-e35e5a78bf87.png",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-05-1920x1080-cb6dfb534135.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-14-1920x1080-e9f1d52db67d.jpg",
+                "https://cdn2.unrealengine.com/egs-theguild3-purplelamp-g1a-02-1920x1080-17d2405abe35.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 5599,
+            "originalPrice": 5599,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 55,99",
+                "discountPrice": "R$ 55,99",
+                "intermediatePrice": "R$ 55,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "The Guild 3",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.17,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "641243a8260e40d1b4599b7e329fce49",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

@@ -91,68 +91,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "NSFW",
-            "slug": "nsfw"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "Combat",
-            "slug": "combat"
-        },
-        {
-            "name": "Hentai",
-            "slug": "hentai"
-        },
-        {
-            "name": "Zombies",
-            "slug": "zombies"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 32,
-        "positive_review_count": 23,
-        "positive_percentage": 71.88,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 32,
-        "reviews_with_rating": 32,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -212,5 +150,17 @@
             "slug": "zombies",
             "name_en": "Zombies"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 32,
+        "positive_review_count": 23,
+        "positive_percentage": 71.88,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 32,
+        "reviews_with_rating": 32,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

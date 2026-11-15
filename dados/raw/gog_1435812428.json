@@ -86,76 +86,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Demo",
-            "slug": "demo"
-        },
-        {
-            "name": "Rhythm",
-            "slug": "rhythm"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 3,
-        "positive_review_count": 2,
-        "positive_percentage": 66.67,
-        "average_rating": 4.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 3,
-        "reviews_with_rating": 3,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -225,5 +155,17 @@
             "slug": "rhythm",
             "name_en": "Rhythm"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 3,
+        "positive_review_count": 2,
+        "positive_percentage": 66.67,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 3,
+        "reviews_with_rating": 3,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -1,0 +1,171 @@
+{
+    "id": 1112775722,
+    "title": "Atomicrops",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/atomicrops",
+    "slug": "atomicrops",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "ar": "العربية",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "it": "italiano",
+        "ko": "한국어",
+        "pl": "polski",
+        "pt": "português",
+        "ru": "русский",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/atomicrops",
+        "product_card": "https://www.gog.com/game/atomicrops",
+        "support": "https://www.gog.com/support/atomicrops",
+        "forum": "https://www.gog.com/forum/atomicrops"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-09-17T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/d916cf240d0017458d2a3fb78a89bee33af50d271c55d51674a4728541931bbf.jpg",
+        "logo": "//images-3.gog-statics.com/511ba9006a5fc6ddae031e428a31d6a014b18f727dac29ff31223674c5b2965d_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/511ba9006a5fc6ddae031e428a31d6a014b18f727dac29ff31223674c5b2965d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/ffa231870c38f1bd7bf9491903ffe3b9122742a9446aab6a487cd73f81b18913_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/ffa231870c38f1bd7bf9491903ffe3b9122742a9446aab6a487cd73f81b18913_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/ffa231870c38f1bd7bf9491903ffe3b9122742a9446aab6a487cd73f81b18913_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/ffa231870c38f1bd7bf9491903ffe3b9122742a9446aab6a487cd73f81b18913_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/ffa231870c38f1bd7bf9491903ffe3b9122742a9446aab6a487cd73f81b18913.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1408649938,
+                "link": "https://api.gog.com/products/1408649938",
+                "expanded_link": "https://api.gog.com/products/1408649938"
+            },
+            {
+                "id": 1612170745,
+                "link": "https://api.gog.com/products/1612170745",
+                "expanded_link": "https://api.gog.com/products/1612170745"
+            },
+            {
+                "id": 1932983108,
+                "link": "https://api.gog.com/products/1932983108",
+                "expanded_link": "https://api.gog.com/products/1932983108"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1408649938,1612170745,1932983108",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1408649938,1612170745,1932983108"
+    },
+    "price": {
+        "final": "R$ 5,79",
+        "base": "R$ 28,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "5.79",
+            "currency": "BRL",
+            "discount": "23.20"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        },
+        {
+            "name": "Cats",
+            "slug": "cats",
+            "name_en": "Cats"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 21,
+        "positive_review_count": 18,
+        "positive_percentage": 85.71,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 21,
+        "reviews_with_rating": 21,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

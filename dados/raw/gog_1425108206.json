@@ -1,0 +1,206 @@
+{
+    "id": 1425108206,
+    "title": "UnReal World",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/unreal_world",
+    "slug": "unreal_world",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/unreal_world",
+        "product_card": "https://www.gog.com/game/unreal_world",
+        "support": "https://www.gog.com/support/unreal_world",
+        "forum": "https://www.gog.com/forum/unreal_world"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2025-10-20T14:59:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/01af0f05b2e5dd33148be1a477b1bfdf47e2f65d287402e7ef6b920a566d8ae8.jpg",
+        "logo": "//images-4.gog-statics.com/a45563b6dc93bfe5a16dcc286108dff6f96c466ca303d6338b87e5460a7b7635_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/a45563b6dc93bfe5a16dcc286108dff6f96c466ca303d6338b87e5460a7b7635_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/6d54b270ab1e632ae112797a0605e4cf8b2eb88d838e326d83bf9d7f16707f5a_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/6d54b270ab1e632ae112797a0605e4cf8b2eb88d838e326d83bf9d7f16707f5a_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/6d54b270ab1e632ae112797a0605e4cf8b2eb88d838e326d83bf9d7f16707f5a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/6d54b270ab1e632ae112797a0605e4cf8b2eb88d838e326d83bf9d7f16707f5a_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/6d54b270ab1e632ae112797a0605e4cf8b2eb88d838e326d83bf9d7f16707f5a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1425752723,
+                "link": "https://api.gog.com/products/1425752723",
+                "expanded_link": "https://api.gog.com/products/1425752723"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1425752723",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1425752723"
+    },
+    "price": {
+        "final": "R$ 13,49",
+        "base": "R$ 44,95",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "13.49",
+            "currency": "BRL",
+            "discount": "31.46"
+        },
+        "baseMoney": {
+            "amount": "44.95",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Realistic",
+            "slug": "realistic",
+            "name_en": "Realistic"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Nature",
+            "slug": "nature",
+            "name_en": "Nature"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        },
+        {
+            "name": "Mythology",
+            "slug": "mythology",
+            "name_en": "Mythology"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 20,
+        "positive_review_count": 18,
+        "positive_percentage": 90.0,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 20,
+        "reviews_with_rating": 20,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "UnReal World"
+}

@@ -90,72 +90,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "FPS",
-            "slug": "fps"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        },
-        {
-            "name": "Base Building",
-            "slug": "base-building"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 60,
-        "positive_review_count": 39,
-        "positive_percentage": 65.0,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 60,
-        "reviews_with_rating": 60,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -220,5 +154,17 @@
             "slug": "base-building",
             "name_en": "Base Building"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 60,
+        "positive_review_count": 39,
+        "positive_percentage": 65.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 60,
+        "reviews_with_rating": 60,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

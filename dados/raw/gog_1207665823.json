@@ -1,0 +1,149 @@
+{
+    "id": 1207665823,
+    "title": "Shadowgate",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/shadowgate",
+    "slug": "shadowgate",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/shadowgate",
+        "product_card": "https://www.gog.com/game/shadowgate",
+        "support": "https://www.gog.com/support/shadowgate",
+        "forum": "https://www.gog.com/forum/shadowgate"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-09-16T02:59:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/b0c508932310d23d6d6bccaf647e548d4e3d38d8363c857c900a998c72b8ae89.jpg",
+        "logo": "//images-3.gog-statics.com/457e52099dc4c64ee7febc2e95cb8ed10a105f03790e0766e6fe20c0c79f1cab_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/457e52099dc4c64ee7febc2e95cb8ed10a105f03790e0766e6fe20c0c79f1cab_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/3ee07fdf513809e4991d932c4fb55c8a1611482a27aa15603613c74054357377_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/3ee07fdf513809e4991d932c4fb55c8a1611482a27aa15603613c74054357377_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/3ee07fdf513809e4991d932c4fb55c8a1611482a27aa15603613c74054357377_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/3ee07fdf513809e4991d932c4fb55c8a1611482a27aa15603613c74054357377_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/3ee07fdf513809e4991d932c4fb55c8a1611482a27aa15603613c74054357377.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1207665833,
+                "link": "https://api.gog.com/products/1207665833",
+                "expanded_link": "https://api.gog.com/products/1207665833"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1207665833",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1207665833"
+    },
+    "price": {
+        "final": "R$ 5,59",
+        "base": "R$ 27,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "5.59",
+            "currency": "BRL",
+            "discount": "22.40"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Remake",
+            "slug": "remake",
+            "name_en": "Remake"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 38,
+        "positive_review_count": 24,
+        "positive_percentage": 63.16,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 38,
+        "reviews_with_rating": 38,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

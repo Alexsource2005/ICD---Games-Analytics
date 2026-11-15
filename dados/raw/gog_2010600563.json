@@ -1,0 +1,159 @@
+{
+    "id": 2010600563,
+    "title": "Even the Ocean",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/even_the_ocean",
+    "slug": "even_the_ocean",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/even_the_ocean",
+        "product_card": "https://www.gog.com/game/even_the_ocean",
+        "support": "https://www.gog.com/support/even_the_ocean",
+        "forum": "https://www.gog.com/forum/even_the_ocean"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-11-16T17:50:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/8345ac5052ae93f10f6c46878926379762de9699c44ffe916dbc164adecbd8d4.jpg",
+        "logo": "//images-1.gog-statics.com/dee7859480039afdcd493abe8b4d8a833352e3c2acacd4bba656a1601cdb3e73_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/dee7859480039afdcd493abe8b4d8a833352e3c2acacd4bba656a1601cdb3e73_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/4f8e14a99e64e50535a3a56e45453e097c65ad92911b5fd106d479f501a604f9_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/4f8e14a99e64e50535a3a56e45453e097c65ad92911b5fd106d479f501a604f9_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/4f8e14a99e64e50535a3a56e45453e097c65ad92911b5fd106d479f501a604f9_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/4f8e14a99e64e50535a3a56e45453e097c65ad92911b5fd106d479f501a604f9_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/4f8e14a99e64e50535a3a56e45453e097c65ad92911b5fd106d479f501a604f9.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1892942880,
+                "link": "https://api.gog.com/products/1892942880",
+                "expanded_link": "https://api.gog.com/products/1892942880"
+            },
+            {
+                "id": 1926382789,
+                "link": "https://api.gog.com/products/1926382789",
+                "expanded_link": "https://api.gog.com/products/1926382789"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1892942880,1926382789",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1892942880,1926382789"
+    },
+    "price": {
+        "final": "R$ 23,99",
+        "base": "R$ 59,99",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "23.99",
+            "currency": "BRL",
+            "discount": "36.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "LGBTQ+",
+            "slug": "lgbtq-plus",
+            "name_en": "LGBTQ+"
+        },
+        {
+            "name": "Nature",
+            "slug": "nature",
+            "name_en": "Nature"
+        },
+        {
+            "name": "Philosophical",
+            "slug": "philosophical",
+            "name_en": "Philosophical"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 11,
+        "positive_review_count": 8,
+        "positive_percentage": 72.73,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 11,
+        "reviews_with_rating": 11,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

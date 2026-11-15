@@ -1,0 +1,154 @@
+{
+    "id": 1948334236,
+    "title": "Death's Door",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/deaths_door",
+    "slug": "deaths_door",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/deaths_door",
+        "product_card": "https://www.gog.com/game/deaths_door",
+        "support": "https://www.gog.com/support/deaths_door",
+        "forum": "https://www.gog.com/forum/deaths_door"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-07-20T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/561a454b65062661bc9ac5840cf97841d12609765c3077fea82375003fed8eaa.jpg",
+        "logo": "//images-2.gog-statics.com/1229c4528a17f3b744aaa95bf64d61688317afa3925ddcf8b37eb36a9d1a0391_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/1229c4528a17f3b744aaa95bf64d61688317afa3925ddcf8b37eb36a9d1a0391_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/0c8a8ba3650f5ff185740dcce8ca64a10f335fe7a775f3db67558386718e5784_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/0c8a8ba3650f5ff185740dcce8ca64a10f335fe7a775f3db67558386718e5784_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/0c8a8ba3650f5ff185740dcce8ca64a10f335fe7a775f3db67558386718e5784_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/0c8a8ba3650f5ff185740dcce8ca64a10f335fe7a775f3db67558386718e5784_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/0c8a8ba3650f5ff185740dcce8ca64a10f335fe7a775f3db67558386718e5784.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1514537042,
+                "link": "https://api.gog.com/products/1514537042",
+                "expanded_link": "https://api.gog.com/products/1514537042"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1514537042",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1514537042"
+    },
+    "price": {
+        "final": "R$ 12,49",
+        "base": "R$ 49,95",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "12.49",
+            "currency": "BRL",
+            "discount": "37.46"
+        },
+        "baseMoney": {
+            "amount": "49.95",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Aconchegante",
+            "slug": "cozy",
+            "name_en": "Cozy"
+        },
+        {
+            "name": "Souls-like",
+            "slug": "souls-like",
+            "name_en": "Souls-like"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 113,
+        "positive_review_count": 101,
+        "positive_percentage": 89.38,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 113,
+        "reviews_with_rating": 113,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

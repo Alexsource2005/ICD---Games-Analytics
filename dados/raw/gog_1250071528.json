@@ -70,48 +70,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Remake",
-            "slug": "remake"
-        },
-        {
-            "name": "Free Game",
-            "slug": "freegame"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 49,
-        "positive_review_count": 31,
-        "positive_percentage": 63.27,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 49,
-        "reviews_with_rating": 49,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -146,5 +104,17 @@
             "slug": "freegame",
             "name_en": "Free Game"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 49,
+        "positive_review_count": 31,
+        "positive_percentage": 63.27,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 49,
+        "reviews_with_rating": 49,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

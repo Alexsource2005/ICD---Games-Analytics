@@ -1,0 +1,164 @@
+{
+    "id": 2056667973,
+    "title": "Stoneshard",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/stoneshard",
+    "slug": "stoneshard",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es_mx": "Español (AL)",
+        "it": "italiano",
+        "jp": "日本語",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/stoneshard",
+        "product_card": "https://www.gog.com/game/stoneshard",
+        "support": "https://www.gog.com/support/stoneshard",
+        "forum": "https://www.gog.com/forum/stoneshard"
+    },
+    "in_development": {
+        "active": true,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-04-30T14:54:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/55c191b71839f1e460e277869cf8753e5fd2dc42f6f22f03245a09d0bc18074a.jpg",
+        "logo": "//images-3.gog-statics.com/73ca7709792e2c300f05a71c9a76d93e6d836aa1a7d0d6b9ab8f9b50a600d707_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/73ca7709792e2c300f05a71c9a76d93e6d836aa1a7d0d6b9ab8f9b50a600d707_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/18eaddec05e8fdb493b8f492fdedbc68bec17b50f28280b601ddc1e33bad3def_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/18eaddec05e8fdb493b8f492fdedbc68bec17b50f28280b601ddc1e33bad3def_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/18eaddec05e8fdb493b8f492fdedbc68bec17b50f28280b601ddc1e33bad3def_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/18eaddec05e8fdb493b8f492fdedbc68bec17b50f28280b601ddc1e33bad3def_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/18eaddec05e8fdb493b8f492fdedbc68bec17b50f28280b601ddc1e33bad3def.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1411869440,
+                "link": "https://api.gog.com/products/1411869440",
+                "expanded_link": "https://api.gog.com/products/1411869440"
+            },
+            {
+                "id": 1998643040,
+                "link": "https://api.gog.com/products/1998643040",
+                "expanded_link": "https://api.gog.com/products/1998643040"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1411869440,1998643040",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1411869440,1998643040"
+    },
+    "price": {
+        "final": "R$ 34,99",
+        "base": "R$ 49,99",
+        "discount": "-30%",
+        "finalMoney": {
+            "amount": "34.99",
+            "currency": "BRL",
+            "discount": "15.00"
+        },
+        "baseMoney": {
+            "amount": "49.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Tabletop",
+            "slug": "tabletop",
+            "name_en": "Tabletop"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 181,
+        "positive_review_count": 135,
+        "positive_percentage": 74.59,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 181,
+        "reviews_with_rating": 181,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -83,64 +83,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        },
-        {
-            "name": "Managerial",
-            "slug": "managerial"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "Physics",
-            "slug": "physics"
-        },
-        {
-            "name": "Zombies",
-            "slug": "zombies"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 6,
-        "positive_review_count": 1,
-        "positive_percentage": 16.67,
-        "average_rating": 2.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 6,
-        "reviews_with_rating": 6,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -194,5 +136,17 @@
             "slug": "zombies",
             "name_en": "Zombies"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 1,
+        "positive_percentage": 16.67,
+        "average_rating": 2.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

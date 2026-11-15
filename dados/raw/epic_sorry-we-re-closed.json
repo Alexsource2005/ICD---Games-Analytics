@@ -126,9 +126,6 @@
     ],
     "categories": [
         {
-            "path": "freegames"
-        },
-        {
             "path": "games/edition/base"
         },
         {
@@ -140,31 +137,23 @@
     ],
     "price": {
         "totalPrice": {
-            "discountPrice": 0,
+            "discountPrice": 6699,
             "originalPrice": 6699,
             "voucherDiscount": 0,
-            "discount": 6699,
+            "discount": 0,
             "currencyCode": "BRL",
             "currencyInfo": {
                 "decimals": 2
             },
             "fmtPrice": {
                 "originalPrice": "R$ 66,99",
-                "discountPrice": "0",
-                "intermediatePrice": "0"
+                "discountPrice": "R$ 66,99",
+                "intermediatePrice": "R$ 66,99"
             }
         },
         "lineOffers": [
             {
-                "appliedRules": [
-                    {
-                        "id": "d069d1bf9bae4af990a677ec9f6210b9",
-                        "endDate": "2026-11-05T16:00:00.000Z",
-                        "discountSetting": {
-                            "discountType": "PERCENTAGE"
-                        }
-                    }
-                ]
+                "appliedRules": []
             }
         ]
     },

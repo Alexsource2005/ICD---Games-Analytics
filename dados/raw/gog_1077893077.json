@@ -116,84 +116,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        },
-        {
-            "name": "LifeSim",
-            "slug": "lifesim"
-        },
-        {
-            "name": "Petting Dogs",
-            "slug": "petting-dogs"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 85,
-        "positive_review_count": 58,
-        "positive_percentage": 68.24,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 85,
-        "reviews_with_rating": 85,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -273,5 +195,17 @@
             "slug": "petting-dogs",
             "name_en": "Petting Dogs"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 85,
+        "positive_review_count": 58,
+        "positive_percentage": 68.24,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 85,
+        "reviews_with_rating": 85,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

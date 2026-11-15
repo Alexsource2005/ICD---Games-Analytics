@@ -80,76 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Medieval",
-            "slug": "medieval"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Philosophical",
-            "slug": "philosophical"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 8,
-        "positive_review_count": 4,
-        "positive_percentage": 50.0,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 8,
-        "reviews_with_rating": 8,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -219,5 +149,17 @@
             "slug": "philosophical",
             "name_en": "Philosophical"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 5,
+        "positive_percentage": 55.56,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

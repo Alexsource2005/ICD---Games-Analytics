@@ -99,76 +99,91 @@
     },
     "genres": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Role-playing",
-            "slug": "rpg"
+            "slug": "rpg",
+            "name_en": "Role-playing"
         },
         {
             "name": "Exploration",
-            "slug": "exploration"
+            "slug": "exploration",
+            "name_en": "Exploration"
         }
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
         },
         {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
         },
         {
             "name": "Role-playing",
-            "slug": "role-playing"
+            "slug": "role-playing",
+            "name_en": "Role-playing"
         },
         {
             "name": "Exploration",
-            "slug": "exploration"
+            "slug": "exploration",
+            "name_en": "Exploration"
         },
         {
             "name": "Horror",
-            "slug": "horror"
+            "slug": "horror",
+            "name_en": "Horror"
         },
         {
-            "name": "Open World",
-            "slug": "open-world"
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
         },
         {
             "name": "Mystery",
-            "slug": "mystery"
+            "slug": "mystery",
+            "name_en": "Mystery"
         },
         {
             "name": "Survival Horror",
-            "slug": "survival-horror"
+            "slug": "survival-horror",
+            "name_en": "Survival Horror"
         },
         {
             "name": "Psychological Horror",
-            "slug": "psychological-horror"
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
         },
         {
             "name": "Lovecraftian",
-            "slug": "lovecraftian"
+            "slug": "lovecraftian",
+            "name_en": "Lovecraftian"
         },
         {
             "name": "Fishing",
-            "slug": "fishing"
+            "slug": "fishing",
+            "name_en": "Fishing"
         }
     ],
     "gog_reviews": {
-        "review_count": 2850,
-        "positive_review_count": 2781,
+        "review_count": 2857,
+        "positive_review_count": 2788,
         "positive_percentage": 97.58,
         "average_rating": 4.8,
         "positive_threshold_stars": 3,
-        "reviews_collected": 2850,
-        "reviews_with_rating": 2850,
+        "reviews_collected": 2857,
+        "reviews_with_rating": 2857,
         "all_reviews_collected": true,
         "source": "GOG reviews API",
         "status": "calculado_com_todas_as_reviews"

@@ -79,68 +79,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        },
-        {
-            "name": "Physics",
-            "slug": "physics"
-        },
-        {
-            "name": "Sports",
-            "slug": "sports"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 52,
-        "positive_review_count": 39,
-        "positive_percentage": 75.0,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 52,
-        "reviews_with_rating": 52,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -200,5 +138,17 @@
             "slug": "sports",
             "name_en": "Sports"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 52,
+        "positive_review_count": 39,
+        "positive_percentage": 75.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 52,
+        "reviews_with_rating": 52,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

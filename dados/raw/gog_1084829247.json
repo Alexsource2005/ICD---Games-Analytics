@@ -77,52 +77,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "JRPG",
-            "slug": "jrpg"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 116,
-        "positive_review_count": 96,
-        "positive_percentage": 82.76,
-        "average_rating": 4.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 116,
-        "reviews_with_rating": 116,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -162,5 +116,17 @@
             "slug": "jrpg",
             "name_en": "JRPG"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 116,
+        "positive_review_count": 96,
+        "positive_percentage": 82.76,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 116,
+        "reviews_with_rating": 116,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

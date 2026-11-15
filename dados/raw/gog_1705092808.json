@@ -154,68 +154,6 @@
     "tags": [
         {
             "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Managerial",
-            "slug": "managerial"
-        },
-        {
-            "name": "LevelEditor",
-            "slug": "leveleditor"
-        },
-        {
-            "name": "Trains",
-            "slug": "trains"
-        },
-        {
-            "name": "Transportation",
-            "slug": "transportation"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 56,
-        "positive_review_count": 45,
-        "positive_percentage": 80.36,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 56,
-        "reviews_with_rating": 56,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Puzzle",
             "slug": "puzzle",
             "name_en": "Puzzle"
         },
@@ -274,5 +212,17 @@
             "slug": "transportation",
             "name_en": "Transportation"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 56,
+        "positive_review_count": 45,
+        "positive_percentage": 80.36,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 56,
+        "reviews_with_rating": 56,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

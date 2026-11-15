@@ -1,0 +1,140 @@
+{
+    "id": 1567381308,
+    "title": "Epic Tavern",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/epic_tavern",
+    "slug": "epic_tavern",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/epic_tavern",
+        "product_card": "https://www.gog.com/game/epic_tavern",
+        "support": "https://www.gog.com/support/epic_tavern",
+        "forum": "https://www.gog.com/forum/epic_tavern"
+    },
+    "in_development": {
+        "active": true,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-08-24T19:20:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/b9299711cfc279bd3e5f27a7526c965aacc54670bb4845ab61f98aba06fb98be.jpg",
+        "logo": "//images-3.gog-statics.com/b01438773243eff2d29cc00a523b1a1f5cdef2249646e34c4686b65bd84a24ab_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/b01438773243eff2d29cc00a523b1a1f5cdef2249646e34c4686b65bd84a24ab_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/dfa81a40b729818a56de27d11f12ca9565c58a5bc1adf2ad8d4c8f15330898d0_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/dfa81a40b729818a56de27d11f12ca9565c58a5bc1adf2ad8d4c8f15330898d0_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/dfa81a40b729818a56de27d11f12ca9565c58a5bc1adf2ad8d4c8f15330898d0_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/dfa81a40b729818a56de27d11f12ca9565c58a5bc1adf2ad8d4c8f15330898d0_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/dfa81a40b729818a56de27d11f12ca9565c58a5bc1adf2ad8d4c8f15330898d0.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 27,59",
+        "base": "R$ 45,99",
+        "discount": "-40%",
+        "finalMoney": {
+            "amount": "27.59",
+            "currency": "BRL",
+            "discount": "18.40"
+        },
+        "baseMoney": {
+            "amount": "45.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Choose Your Own Adventure",
+            "slug": "choose-your-own-adventure",
+            "name_en": "Choose Your Own Adventure"
+        },
+        {
+            "name": "Text-Based",
+            "slug": "text-based",
+            "name_en": "Text-Based"
+        },
+        {
+            "name": "Tabletop",
+            "slug": "tabletop",
+            "name_en": "Tabletop"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 26,
+        "positive_review_count": 6,
+        "positive_percentage": 23.08,
+        "average_rating": 2.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 26,
+        "reviews_with_rating": 26,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

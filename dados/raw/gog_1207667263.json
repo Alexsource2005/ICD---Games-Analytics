@@ -1,0 +1,150 @@
+{
+    "id": 1207667263,
+    "title": "NEO Scavenger",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/neo_scavenger",
+    "slug": "neo_scavenger",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/neo_scavenger",
+        "product_card": "https://www.gog.com/game/neo_scavenger",
+        "support": "https://www.gog.com/support/neo_scavenger",
+        "forum": "https://www.gog.com/forum/neo_scavenger"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-12-15T19:00:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/3ac5fcddc2b263c2b30d6f5c6a7331d93a48e6e432002e5812defb5fdc21d99a.jpg",
+        "logo": "//images-4.gog-statics.com/b3ca9ceea6df25b0f76b7fa459b5da96b78265e692f3f703599ffe7ab97acb90_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/b3ca9ceea6df25b0f76b7fa459b5da96b78265e692f3f703599ffe7ab97acb90_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/1fa857f52dd75ffa42bf1ec9eccbb07023b2572f0bd9528996c9679d1df2a99c_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/1fa857f52dd75ffa42bf1ec9eccbb07023b2572f0bd9528996c9679d1df2a99c_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/1fa857f52dd75ffa42bf1ec9eccbb07023b2572f0bd9528996c9679d1df2a99c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/1fa857f52dd75ffa42bf1ec9eccbb07023b2572f0bd9528996c9679d1df2a99c_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/1fa857f52dd75ffa42bf1ec9eccbb07023b2572f0bd9528996c9679d1df2a99c.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 6,99",
+        "base": "R$ 27,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "6.99",
+            "currency": "BRL",
+            "discount": "21.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Real-Time",
+            "slug": "real-time",
+            "name_en": "Real-Time"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 110,
+        "positive_review_count": 73,
+        "positive_percentage": 66.36,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 110,
+        "reviews_with_rating": 110,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

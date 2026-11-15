@@ -1,0 +1,160 @@
+{
+    "id": 1315129032,
+    "title": "The Hand of Merlin",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_hand_of_merlin",
+    "slug": "the_hand_of_merlin",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_hand_of_merlin",
+        "product_card": "https://www.gog.com/game/the_hand_of_merlin",
+        "support": "https://www.gog.com/support/the_hand_of_merlin",
+        "forum": "https://www.gog.com/forum/the_hand_of_merlin"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-05-11T18:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/94dd87c268254454acfdfcf5eac868e41b1d54b54ab52d390ff03044a50c7dc2.jpg",
+        "logo": "//images-3.gog-statics.com/51b26b313463825e1aa2e5b47f35e92508b3ecfe6babe1e5e92da5cba8b426a3_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/51b26b313463825e1aa2e5b47f35e92508b3ecfe6babe1e5e92da5cba8b426a3_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/07d362a4181936ab15d5b4ce53cabaae33b90932553a6c11bf0bc974b52856b8_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/07d362a4181936ab15d5b4ce53cabaae33b90932553a6c11bf0bc974b52856b8_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/07d362a4181936ab15d5b4ce53cabaae33b90932553a6c11bf0bc974b52856b8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/07d362a4181936ab15d5b4ce53cabaae33b90932553a6c11bf0bc974b52856b8_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/07d362a4181936ab15d5b4ce53cabaae33b90932553a6c11bf0bc974b52856b8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1735147429,
+                "link": "https://api.gog.com/products/1735147429",
+                "expanded_link": "https://api.gog.com/products/1735147429"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1735147429",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1735147429"
+    },
+    "price": {
+        "final": "R$ 17,49",
+        "base": "R$ 70,00",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "17.49",
+            "currency": "BRL",
+            "discount": "52.51"
+        },
+        "baseMoney": {
+            "amount": "70.00",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 2,
+        "positive_percentage": 50.0,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

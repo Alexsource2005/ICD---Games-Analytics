@@ -1,0 +1,122 @@
+{
+    "id": 1091880634,
+    "title": "Together We Live",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/together_we_live",
+    "slug": "together_we_live",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/together_we_live",
+        "product_card": "https://www.gog.com/game/together_we_live",
+        "support": "https://www.gog.com/support/together_we_live",
+        "forum": "https://www.gog.com/forum/together_we_live"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2025-05-29T14:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/3a732fad57d265c961099180c7925183787c93813cae3d4754218ed1349be315.jpg",
+        "logo": "//images-3.gog-statics.com/cc85ff06ea20bcc5e6e802d5308c36be3fcfe63b937ef247a9c3380b73b609f7_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/cc85ff06ea20bcc5e6e802d5308c36be3fcfe63b937ef247a9c3380b73b609f7_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/cb40fdebb7534faafdeb5ea0cc26d5b3ef45f2048252d728ec99ca8c7932e5ae_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/cb40fdebb7534faafdeb5ea0cc26d5b3ef45f2048252d728ec99ca8c7932e5ae_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/cb40fdebb7534faafdeb5ea0cc26d5b3ef45f2048252d728ec99ca8c7932e5ae_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/cb40fdebb7534faafdeb5ea0cc26d5b3ef45f2048252d728ec99ca8c7932e5ae_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/cb40fdebb7534faafdeb5ea0cc26d5b3ef45f2048252d728ec99ca8c7932e5ae.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1799082185,
+                "link": "https://api.gog.com/products/1799082185",
+                "expanded_link": "https://api.gog.com/products/1799082185"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1799082185",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1799082185"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 59,95",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "29.96"
+        },
+        "baseMoney": {
+            "amount": "59.95",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Thriller",
+            "slug": "thriller",
+            "name_en": "Thriller"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 1,
+        "positive_percentage": 100.0,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

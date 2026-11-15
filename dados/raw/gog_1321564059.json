@@ -93,84 +93,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 41,
-        "positive_review_count": 35,
-        "positive_percentage": 85.37,
-        "average_rating": 4.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 41,
-        "reviews_with_rating": 41,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -250,5 +172,17 @@
             "slug": "walking-simulator",
             "name_en": "Walking Simulator"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 41,
+        "positive_review_count": 35,
+        "positive_percentage": 85.37,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 41,
+        "reviews_with_rating": 41,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

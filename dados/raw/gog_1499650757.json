@@ -77,48 +77,6 @@
     ],
     "tags": [
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "Sports",
-            "slug": "sports"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 7,
-        "positive_review_count": 5,
-        "positive_percentage": 71.43,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 7,
-        "reviews_with_rating": 7,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Rico em História",
             "slug": "story-rich",
             "name_en": "Story Rich"
@@ -153,5 +111,17 @@
             "slug": "sports",
             "name_en": "Sports"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 7,
+        "positive_review_count": 5,
+        "positive_percentage": 71.43,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 7,
+        "reviews_with_rating": 7,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

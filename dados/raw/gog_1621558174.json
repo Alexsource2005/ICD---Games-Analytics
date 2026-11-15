@@ -94,88 +94,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "Supernatural",
-            "slug": "supernatural"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        },
-        {
-            "name": "Nature",
-            "slug": "nature"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 45,
-        "positive_review_count": 40,
-        "positive_percentage": 88.89,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 45,
-        "reviews_with_rating": 45,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -260,5 +178,17 @@
             "slug": "cozy",
             "name_en": "Cozy"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 45,
+        "positive_review_count": 40,
+        "positive_percentage": 88.89,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 45,
+        "reviews_with_rating": 45,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

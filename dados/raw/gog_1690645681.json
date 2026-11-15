@@ -1,0 +1,147 @@
+{
+    "id": 1690645681,
+    "title": "Between the Stars",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/between_the_stars",
+    "slug": "between_the_stars",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "es": "español"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/between_the_stars",
+        "product_card": "https://www.gog.com/game/between_the_stars",
+        "support": "https://www.gog.com/support/between_the_stars",
+        "forum": "https://www.gog.com/forum/between_the_stars"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-05-28T17:50:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/5a1d0b76f24f560fa119a4addc3393ef7742f53c57e1423bb29a7a61fc38ff6f.jpg",
+        "logo": "//images-1.gog-statics.com/8c5576ca2438561e4192bfc80ef698889bda2151a8ad43992f95141d31ed3ee6_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/8c5576ca2438561e4192bfc80ef698889bda2151a8ad43992f95141d31ed3ee6_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/23523d98f5db77fc1701e5d027e091cd233d860358464c180629ff0f1c3e44e5_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/23523d98f5db77fc1701e5d027e091cd233d860358464c180629ff0f1c3e44e5_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/23523d98f5db77fc1701e5d027e091cd233d860358464c180629ff0f1c3e44e5_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/23523d98f5db77fc1701e5d027e091cd233d860358464c180629ff0f1c3e44e5_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/23523d98f5db77fc1701e5d027e091cd233d860358464c180629ff0f1c3e44e5.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1816707749,
+                "link": "https://api.gog.com/products/1816707749",
+                "expanded_link": "https://api.gog.com/products/1816707749"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1816707749",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1816707749"
+    },
+    "price": {
+        "final": "R$ 19,15",
+        "base": "R$ 57,99",
+        "discount": "-67%",
+        "finalMoney": {
+            "amount": "19.15",
+            "currency": "BRL",
+            "discount": "38.84"
+        },
+        "baseMoney": {
+            "amount": "57.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 53,
+        "positive_review_count": 33,
+        "positive_percentage": 62.26,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 53,
+        "reviews_with_rating": 53,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

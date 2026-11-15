@@ -93,72 +93,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        },
-        {
-            "name": "Romance",
-            "slug": "romance"
-        },
-        {
-            "name": "Comedy",
-            "slug": "comedy"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 15,
-        "positive_review_count": 8,
-        "positive_percentage": 53.33,
-        "average_rating": 3.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 15,
-        "reviews_with_rating": 15,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -223,5 +157,17 @@
             "slug": "cozy",
             "name_en": "Cozy"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 15,
+        "positive_review_count": 8,
+        "positive_percentage": 53.33,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 15,
+        "reviews_with_rating": 15,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

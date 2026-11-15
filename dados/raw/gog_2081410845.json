@@ -1,0 +1,210 @@
+{
+    "id": 2081410845,
+    "title": "The Last Spell",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_last_spell",
+    "slug": "the_last_spell",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pt": "português",
+        "ru": "русский",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_last_spell",
+        "product_card": "https://www.gog.com/game/the_last_spell",
+        "support": "https://www.gog.com/support/the_last_spell",
+        "forum": "https://www.gog.com/forum/the_last_spell"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-03-09T15:50:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/c0deb8a09c5b4e17efcc58aad23b50f2610213bfd83706bdbf26276d7f0d793d.jpg",
+        "logo": "//images-4.gog-statics.com/f647c8876dd970c4c051922637f542b8df7e577698d599a05a7f50bd765e13f2_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/f647c8876dd970c4c051922637f542b8df7e577698d599a05a7f50bd765e13f2_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/2e69fdc8caffd68b31db2d8c67c508c0f859b04968547ca178aac233bf68d1d7_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/2e69fdc8caffd68b31db2d8c67c508c0f859b04968547ca178aac233bf68d1d7_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/2e69fdc8caffd68b31db2d8c67c508c0f859b04968547ca178aac233bf68d1d7_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/2e69fdc8caffd68b31db2d8c67c508c0f859b04968547ca178aac233bf68d1d7_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/2e69fdc8caffd68b31db2d8c67c508c0f859b04968547ca178aac233bf68d1d7.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1467265630,
+                "link": "https://api.gog.com/products/1467265630",
+                "expanded_link": "https://api.gog.com/products/1467265630"
+            },
+            {
+                "id": 1577814819,
+                "link": "https://api.gog.com/products/1577814819",
+                "expanded_link": "https://api.gog.com/products/1577814819"
+            },
+            {
+                "id": 1634324028,
+                "link": "https://api.gog.com/products/1634324028",
+                "expanded_link": "https://api.gog.com/products/1634324028"
+            },
+            {
+                "id": 1634338259,
+                "link": "https://api.gog.com/products/1634338259",
+                "expanded_link": "https://api.gog.com/products/1634338259"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1467265630,1577814819,1634324028,1634338259",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1467265630,1577814819,1634324028,1634338259"
+    },
+    "price": {
+        "final": "R$ 18,49",
+        "base": "R$ 73,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "18.49",
+            "currency": "BRL",
+            "discount": "55.50"
+        },
+        "baseMoney": {
+            "amount": "73.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        },
+        {
+            "name": "Tower Defense",
+            "slug": "tower-defense",
+            "name_en": "Tower Defense"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 378,
+        "positive_review_count": 352,
+        "positive_percentage": 93.12,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 378,
+        "reviews_with_rating": 378,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,172 @@
+{
+    "id": 1328246867,
+    "title": "Neversong",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/neversong",
+    "slug": "neversong",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "it": "italiano",
+        "ko": "한국어",
+        "nl": "nederlands",
+        "ru": "русский",
+        "tr": "Türkçe",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/neversong",
+        "product_card": "https://www.gog.com/game/neversong",
+        "support": "https://www.gog.com/support/neversong",
+        "forum": "https://www.gog.com/forum/neversong"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-05-20T16:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/1cd8eb0698bcce2d1e2884178ea5f6deaef8ada58a09685815cdf0172dd0fb53.jpg",
+        "logo": "//images-3.gog-statics.com/a6847ee430955eb6a2d4e80cb0a1d3418ee54ef93559c4e021bfbfdd1d326bb2_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/a6847ee430955eb6a2d4e80cb0a1d3418ee54ef93559c4e021bfbfdd1d326bb2_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/e2770e6d57eb38940736789c48039af51416bcabbb187ab7d5e81d3852a426b8_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/e2770e6d57eb38940736789c48039af51416bcabbb187ab7d5e81d3852a426b8_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/e2770e6d57eb38940736789c48039af51416bcabbb187ab7d5e81d3852a426b8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/e2770e6d57eb38940736789c48039af51416bcabbb187ab7d5e81d3852a426b8_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/e2770e6d57eb38940736789c48039af51416bcabbb187ab7d5e81d3852a426b8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1240716342,
+                "link": "https://api.gog.com/products/1240716342",
+                "expanded_link": "https://api.gog.com/products/1240716342"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1240716342",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1240716342"
+    },
+    "price": {
+        "final": "R$ 8,69",
+        "base": "R$ 28,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "8.69",
+            "currency": "BRL",
+            "discount": "20.30"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Emotional",
+            "slug": "emotional",
+            "name_en": "Emotional"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        },
+        {
+            "name": "Surreal",
+            "slug": "surreal",
+            "name_en": "Surreal"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 3,
+        "positive_percentage": 30.0,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

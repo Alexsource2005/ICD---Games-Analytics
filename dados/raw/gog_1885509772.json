@@ -1,0 +1,155 @@
+{
+    "id": 1885509772,
+    "title": "SAELIG",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/saelig",
+    "slug": "saelig",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/saelig",
+        "product_card": "https://www.gog.com/game/saelig",
+        "support": "https://www.gog.com/support/saelig",
+        "forum": "https://www.gog.com/forum/saelig"
+    },
+    "in_development": {
+        "active": true,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-07-09T15:00:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/e579839b245c15b0685aa6272dbbe4f8960f3226875cd156b728bc7dc514b556.jpg",
+        "logo": "//images-2.gog-statics.com/6df1afbdd906ce8a50e953e252838de36b687a14b9021523b88cdd3b9acd1667_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/6df1afbdd906ce8a50e953e252838de36b687a14b9021523b88cdd3b9acd1667_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/fad18b23bcaf901b69a8592dab26df20997055ce928866a0652852f6c072215d_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/fad18b23bcaf901b69a8592dab26df20997055ce928866a0652852f6c072215d_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/fad18b23bcaf901b69a8592dab26df20997055ce928866a0652852f6c072215d_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/fad18b23bcaf901b69a8592dab26df20997055ce928866a0652852f6c072215d_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/fad18b23bcaf901b69a8592dab26df20997055ce928866a0652852f6c072215d.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1797437237,
+                "link": "https://api.gog.com/products/1797437237",
+                "expanded_link": "https://api.gog.com/products/1797437237"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1797437237",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1797437237"
+    },
+    "price": {
+        "final": "R$ 42,79",
+        "base": "R$ 53,49",
+        "discount": "-20%",
+        "finalMoney": {
+            "amount": "42.79",
+            "currency": "BRL",
+            "discount": "10.70"
+        },
+        "baseMoney": {
+            "amount": "53.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Trading",
+            "slug": "trading",
+            "name_en": "Trading"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 9,
+        "positive_percentage": 100.0,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,166 @@
+{
+    "id": 1147922764,
+    "title": "The Edge of Allegoria",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_edge_of_allegoria",
+    "slug": "the_edge_of_allegoria",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_edge_of_allegoria",
+        "product_card": "https://www.gog.com/game/the_edge_of_allegoria",
+        "support": "https://www.gog.com/support/the_edge_of_allegoria",
+        "forum": "https://www.gog.com/forum/the_edge_of_allegoria"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2025-01-24T14:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/5744a356ae2b0147b4dcec8498b39fb9efa362ad8b5e4781616b2a0689ff6d82.jpg",
+        "logo": "//images-3.gog-statics.com/bf2d83464a26986bdca7c0b4c04eb2822a4af46fcaf30c9f06e15417cf341224_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/bf2d83464a26986bdca7c0b4c04eb2822a4af46fcaf30c9f06e15417cf341224_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/a9ad9f6595a86de15fd5206eb3a656f9c06554fbeb0b5fb1d68065ad1ddf6e92_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/a9ad9f6595a86de15fd5206eb3a656f9c06554fbeb0b5fb1d68065ad1ddf6e92_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/a9ad9f6595a86de15fd5206eb3a656f9c06554fbeb0b5fb1d68065ad1ddf6e92_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/a9ad9f6595a86de15fd5206eb3a656f9c06554fbeb0b5fb1d68065ad1ddf6e92_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/a9ad9f6595a86de15fd5206eb3a656f9c06554fbeb0b5fb1d68065ad1ddf6e92.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1444028383,
+                "link": "https://api.gog.com/products/1444028383",
+                "expanded_link": "https://api.gog.com/products/1444028383"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1444028383",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1444028383"
+    },
+    "price": {
+        "final": "R$ 17,99",
+        "base": "R$ 59,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "17.99",
+            "currency": "BRL",
+            "discount": "42.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Comedy",
+            "slug": "comedy",
+            "name_en": "Comedy"
+        },
+        {
+            "name": "Dark Comedy",
+            "slug": "dark-comedy",
+            "name_en": "Dark Comedy"
+        },
+        {
+            "name": "Parody",
+            "slug": "parody",
+            "name_en": "Parody"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 3,
+        "positive_percentage": 75.0,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

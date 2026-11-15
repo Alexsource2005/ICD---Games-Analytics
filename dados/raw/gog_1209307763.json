@@ -78,100 +78,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Cyberpunk",
-            "slug": "cyberpunk"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        },
-        {
-            "name": "Philosophical",
-            "slug": "philosophical"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 91,
-        "positive_review_count": 65,
-        "positive_percentage": 71.43,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 91,
-        "reviews_with_rating": 91,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -271,5 +177,17 @@
             "slug": "philosophical",
             "name_en": "Philosophical"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 91,
+        "positive_review_count": 65,
+        "positive_percentage": 71.43,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 91,
+        "reviews_with_rating": 91,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

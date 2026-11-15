@@ -89,92 +89,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Metroidvania",
-            "slug": "metroidvania"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 2504,
-        "positive_review_count": 2273,
-        "positive_percentage": 90.77,
-        "average_rating": 4.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 2504,
-        "reviews_with_rating": 2504,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -264,5 +178,17 @@
             "slug": "souls-like",
             "name_en": "Souls-like"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 2504,
+        "positive_review_count": 2273,
+        "positive_percentage": 90.77,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2504,
+        "reviews_with_rating": 2504,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

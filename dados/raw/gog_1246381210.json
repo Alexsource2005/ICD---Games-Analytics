@@ -90,80 +90,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Puzzle Platformer",
-            "slug": "puzzle-platformer"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 43,
-        "positive_review_count": 41,
-        "positive_percentage": 95.35,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 43,
-        "reviews_with_rating": 43,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -238,5 +164,17 @@
             "slug": "dystopian",
             "name_en": "Dystopian"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 43,
+        "positive_review_count": 41,
+        "positive_percentage": 95.35,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 43,
+        "reviews_with_rating": 43,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -70,76 +70,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Historical",
-            "slug": "historical"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Arcade",
-            "slug": "arcade"
-        },
-        {
-            "name": "Shoot'EmUp",
-            "slug": "shoot-em-up"
-        },
-        {
-            "name": "Bullet Hell",
-            "slug": "bullet-hell"
-        },
-        {
-            "name": "Flight",
-            "slug": "flight"
-        },
-        {
-            "name": "World War II",
-            "slug": "world-war-ii"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 35,
-        "positive_review_count": 16,
-        "positive_percentage": 45.71,
-        "average_rating": 3.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 35,
-        "reviews_with_rating": 35,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -190,24 +120,36 @@
             "name_en": "Arcade"
         },
         {
-            "name": "Shoot'EmUp",
-            "slug": "shoot-em-up",
-            "name_en": "Shoot'EmUp"
-        },
-        {
             "name": "Bullet Hell",
             "slug": "bullet-hell",
             "name_en": "Bullet Hell"
         },
         {
-            "name": "Flight",
-            "slug": "flight",
-            "name_en": "Flight"
+            "name": "Shoot'EmUp",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot'EmUp"
         },
         {
             "name": "World War II",
             "slug": "world-war-ii",
             "name_en": "World War II"
+        },
+        {
+            "name": "Flight",
+            "slug": "flight",
+            "name_en": "Flight"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 35,
+        "positive_review_count": 16,
+        "positive_percentage": 45.71,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 35,
+        "reviews_with_rating": 35,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

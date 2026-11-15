@@ -1,0 +1,161 @@
+{
+    "id": 1183804253,
+    "title": "Aegis Defenders",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/aegis_defenders",
+    "slug": "aegis_defenders",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/aegis_defenders",
+        "product_card": "https://www.gog.com/game/aegis_defenders",
+        "support": "https://www.gog.com/support/aegis_defenders",
+        "forum": "https://www.gog.com/forum/aegis_defenders"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-04-12T14:59:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/2db70f4da12a28d9ca79986bf0b13f168ca9c86eb6657f413b187a3a7e71ec32.jpg",
+        "logo": "//images-4.gog-statics.com/fda8e60259060068308030eddda3812bc7bf4af59537028f69b234085d903acb_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/fda8e60259060068308030eddda3812bc7bf4af59537028f69b234085d903acb_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/43c2bb3896032a0fae4d3a1a68b6e99c76844d0713e5a6d1d77cb377f782e513_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/43c2bb3896032a0fae4d3a1a68b6e99c76844d0713e5a6d1d77cb377f782e513_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/43c2bb3896032a0fae4d3a1a68b6e99c76844d0713e5a6d1d77cb377f782e513_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/43c2bb3896032a0fae4d3a1a68b6e99c76844d0713e5a6d1d77cb377f782e513_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/43c2bb3896032a0fae4d3a1a68b6e99c76844d0713e5a6d1d77cb377f782e513.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1317930150,
+                "link": "https://api.gog.com/products/1317930150",
+                "expanded_link": "https://api.gog.com/products/1317930150"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1317930150",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1317930150"
+    },
+    "price": {
+        "final": "R$ 36,99",
+        "base": "R$ 36,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "36.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Local Multiplayer",
+            "slug": "local-multiplayer",
+            "name_en": "Local Multiplayer"
+        },
+        {
+            "name": "Tower Defense",
+            "slug": "tower-defense",
+            "name_en": "Tower Defense"
+        },
+        {
+            "name": "Split Screen",
+            "slug": "split-screen",
+            "name_en": "Split Screen"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 2,
+        "positive_percentage": 33.33,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

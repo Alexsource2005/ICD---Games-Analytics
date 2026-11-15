@@ -99,80 +99,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        },
-        {
-            "name": "Hidden Object",
-            "slug": "hidden-object"
-        },
-        {
-            "name": "Cats",
-            "slug": "cats"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 20,
-        "positive_review_count": 16,
-        "positive_percentage": 80.0,
-        "average_rating": 4.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 20,
-        "reviews_with_rating": 20,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -247,5 +173,17 @@
             "slug": "cats",
             "name_en": "Cats"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 20,
+        "positive_review_count": 16,
+        "positive_percentage": 80.0,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 20,
+        "reviews_with_rating": 20,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

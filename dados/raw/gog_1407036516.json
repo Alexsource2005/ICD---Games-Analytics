@@ -1,0 +1,132 @@
+{
+    "id": 1407036516,
+    "title": "Serious Sam 4",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/serious_sam_4",
+    "slug": "serious_sam_4",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/serious_sam_4",
+        "product_card": "https://www.gog.com/game/serious_sam_4",
+        "support": "https://www.gog.com/support/serious_sam_4",
+        "forum": "https://www.gog.com/forum/serious_sam_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-09-24T14:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/0ef256802e7235f5aed4e86099cca3b8798648e1edd5459df4b87b253632d146.jpg",
+        "logo": "//images-1.gog-statics.com/a25168844c857344d9c6a04f675317ffe7238a9ba4ba127da90f4afe23a2ebc9_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/a25168844c857344d9c6a04f675317ffe7238a9ba4ba127da90f4afe23a2ebc9_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/e8ee37f2afd2a119ce69bd5d1e83755f02a637211b2cc3703195a3b99d7e33fe_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/e8ee37f2afd2a119ce69bd5d1e83755f02a637211b2cc3703195a3b99d7e33fe_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/e8ee37f2afd2a119ce69bd5d1e83755f02a637211b2cc3703195a3b99d7e33fe_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/e8ee37f2afd2a119ce69bd5d1e83755f02a637211b2cc3703195a3b99d7e33fe_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/e8ee37f2afd2a119ce69bd5d1e83755f02a637211b2cc3703195a3b99d7e33fe.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1535606458,
+                "link": "https://api.gog.com/products/1535606458",
+                "expanded_link": "https://api.gog.com/products/1535606458"
+            },
+            {
+                "id": 2130736648,
+                "link": "https://api.gog.com/products/2130736648",
+                "expanded_link": "https://api.gog.com/products/2130736648"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1535606458,2130736648",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1535606458,2130736648"
+    },
+    "price": {
+        "final": "R$ 75,49",
+        "base": "R$ 75,49",
+        "discount": null,
+        "finalMoney": {
+            "amount": "75.49",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "75.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 131,
+        "positive_review_count": 96,
+        "positive_percentage": 73.28,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 131,
+        "reviews_with_rating": 131,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

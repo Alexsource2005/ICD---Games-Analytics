@@ -163,23 +163,31 @@
     ],
     "price": {
         "totalPrice": {
-            "discountPrice": 23490,
+            "discountPrice": 5872,
             "originalPrice": 23490,
             "voucherDiscount": 0,
-            "discount": 0,
+            "discount": 17618,
             "currencyCode": "BRL",
             "currencyInfo": {
                 "decimals": 2
             },
             "fmtPrice": {
                 "originalPrice": "R$ 234,90",
-                "discountPrice": "R$ 234,90",
-                "intermediatePrice": "R$ 234,90"
+                "discountPrice": "R$ 58,72",
+                "intermediatePrice": "R$ 58,72"
             }
         },
         "lineOffers": [
             {
-                "appliedRules": []
+                "appliedRules": [
+                    {
+                        "id": "a425ed477aa54bdaadb74fe9cd3b5089",
+                        "endDate": "2026-11-16T16:00:00.000Z",
+                        "discountSetting": {
+                            "discountType": "PERCENTAGE"
+                        }
+                    }
+                ]
             }
         ]
     },

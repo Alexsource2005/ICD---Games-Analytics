@@ -53,13 +53,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1429024794"
     },
     "price": {
-        "final": "R$ 24,99",
+        "final": "R$ 2,49",
         "base": "R$ 24,99",
-        "discount": null,
+        "discount": "-90%",
         "finalMoney": {
-            "amount": "24.99",
+            "amount": "2.49",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "22.50"
         },
         "baseMoney": {
             "amount": "24.99",
@@ -84,76 +84,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Combat",
-            "slug": "combat"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 38,
-        "positive_review_count": 22,
-        "positive_percentage": 57.89,
-        "average_rating": 3.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 38,
-        "reviews_with_rating": 38,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Ação",
             "slug": "action",
@@ -224,5 +154,17 @@
             "slug": "short",
             "name_en": "Short"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 38,
+        "positive_review_count": 22,
+        "positive_percentage": 57.89,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 38,
+        "reviews_with_rating": 38,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

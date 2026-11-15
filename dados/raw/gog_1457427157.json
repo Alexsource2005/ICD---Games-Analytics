@@ -1,0 +1,143 @@
+{
+    "id": 1457427157,
+    "title": "Lumo",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/lumo",
+    "slug": "lumo",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fi": "suomi",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/lumo",
+        "product_card": "https://www.gog.com/game/lumo",
+        "support": "https://www.gog.com/support/lumo",
+        "forum": "https://www.gog.com/forum/lumo"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-05-24T10:30:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/8d03f756bbf83adc38e8c5791ff3f00024f9c61e178ed7f3372c925d4eed88c3.jpg",
+        "logo": "//images-3.gog-statics.com/d9b6bda72a1573fb4d1023894b3e3aac72cb11b758cdf50ac29b75164cedb49d_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/d9b6bda72a1573fb4d1023894b3e3aac72cb11b758cdf50ac29b75164cedb49d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/a6c89023a861c47c8016ff86e32a875da3b520a4f791db96985ed51c4804d5f3_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/a6c89023a861c47c8016ff86e32a875da3b520a4f791db96985ed51c4804d5f3_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/a6c89023a861c47c8016ff86e32a875da3b520a4f791db96985ed51c4804d5f3_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/a6c89023a861c47c8016ff86e32a875da3b520a4f791db96985ed51c4804d5f3_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/a6c89023a861c47c8016ff86e32a875da3b520a4f791db96985ed51c4804d5f3.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2064699943,
+                "link": "https://api.gog.com/products/2064699943",
+                "expanded_link": "https://api.gog.com/products/2064699943"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2064699943",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2064699943"
+    },
+    "price": {
+        "final": "R$ 18,49",
+        "base": "R$ 36,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "18.49",
+            "currency": "BRL",
+            "discount": "18.50"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 15,
+        "positive_review_count": 7,
+        "positive_percentage": 46.67,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 15,
+        "reviews_with_rating": 15,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -91,92 +91,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Modern",
-            "slug": "modern"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        },
-        {
-            "name": "Parody",
-            "slug": "parody"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 32,
-        "positive_review_count": 26,
-        "positive_percentage": 81.25,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 32,
-        "reviews_with_rating": 32,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -266,5 +180,17 @@
             "slug": "parody",
             "name_en": "Parody"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 32,
+        "positive_review_count": 26,
+        "positive_percentage": 81.25,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 32,
+        "reviews_with_rating": 32,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

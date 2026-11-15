@@ -1,0 +1,198 @@
+{
+    "id": 1153685570,
+    "title": "Ad Infinitum",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/ad_infinitum",
+    "slug": "ad_infinitum",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "th": "ไทย",
+        "tr": "Türkçe",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/ad_infinitum",
+        "product_card": "https://www.gog.com/game/ad_infinitum",
+        "support": "https://www.gog.com/support/ad_infinitum",
+        "forum": "https://www.gog.com/forum/ad_infinitum"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-02-22T14:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/1cddce379b2f990e0a558b4e5bd6be1ef47a40a7a630564781524c706f8b7043.jpg",
+        "logo": "//images-1.gog-statics.com/0fc8c5c8544d920a07326f23d58157d0ab52f3cd0523f63a6c802342e0170156_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/0fc8c5c8544d920a07326f23d58157d0ab52f3cd0523f63a6c802342e0170156_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/0f30a92c3848362a7eab6b2e1238d37cfb86d296f76f5899f2d484c626dfd74c_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/0f30a92c3848362a7eab6b2e1238d37cfb86d296f76f5899f2d484c626dfd74c_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/0f30a92c3848362a7eab6b2e1238d37cfb86d296f76f5899f2d484c626dfd74c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/0f30a92c3848362a7eab6b2e1238d37cfb86d296f76f5899f2d484c626dfd74c_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/0f30a92c3848362a7eab6b2e1238d37cfb86d296f76f5899f2d484c626dfd74c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1140726862,
+                "link": "https://api.gog.com/products/1140726862",
+                "expanded_link": "https://api.gog.com/products/1140726862"
+            },
+            {
+                "id": 2094248817,
+                "link": "https://api.gog.com/products/2094248817",
+                "expanded_link": "https://api.gog.com/products/2094248817"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1140726862,2094248817",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1140726862,2094248817"
+    },
+    "price": {
+        "final": "R$ 10,79",
+        "base": "R$ 107,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "10.79",
+            "currency": "BRL",
+            "discount": "97.20"
+        },
+        "baseMoney": {
+            "amount": "107.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Survival Horror",
+            "slug": "survival-horror",
+            "name_en": "Survival Horror"
+        },
+        {
+            "name": "World War I",
+            "slug": "world-war-i",
+            "name_en": "World War I"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 19,
+        "positive_review_count": 13,
+        "positive_percentage": 68.42,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 19,
+        "reviews_with_rating": 19,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,141 @@
+{
+    "id": 1083038978,
+    "title": "Carmageddon: Rogue Shift",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/carmageddon_rogue_shift",
+    "slug": "carmageddon_rogue_shift",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/carmageddon_rogue_shift",
+        "product_card": "https://www.gog.com/game/carmageddon_rogue_shift",
+        "support": "https://www.gog.com/support/carmageddon_rogue_shift",
+        "forum": "https://www.gog.com/forum/carmageddon_rogue_shift"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-03-06T14:55:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/040f52a311ce9009aa4305727bc9b2d357beedee573281ca542870d2296f7b3f.jpg",
+        "logo": "//images-4.gog-statics.com/cd60111f387e01918fc279f9c0cb54705ed2b8faf4ed8934ced9ee8d2b72fe9a_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/cd60111f387e01918fc279f9c0cb54705ed2b8faf4ed8934ced9ee8d2b72fe9a_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/57c633c944ed86dc35afa7cec90a4d7579609bd1f1f3fe4f99924102f09da1f4_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/57c633c944ed86dc35afa7cec90a4d7579609bd1f1f3fe4f99924102f09da1f4_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/57c633c944ed86dc35afa7cec90a4d7579609bd1f1f3fe4f99924102f09da1f4_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/57c633c944ed86dc35afa7cec90a4d7579609bd1f1f3fe4f99924102f09da1f4_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/57c633c944ed86dc35afa7cec90a4d7579609bd1f1f3fe4f99924102f09da1f4.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1555330007,
+                "link": "https://api.gog.com/products/1555330007",
+                "expanded_link": "https://api.gog.com/products/1555330007"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1555330007",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1555330007"
+    },
+    "price": {
+        "final": "R$ 75,59",
+        "base": "R$ 107,99",
+        "discount": "-30%",
+        "finalMoney": {
+            "amount": "75.59",
+            "currency": "BRL",
+            "discount": "32.40"
+        },
+        "baseMoney": {
+            "amount": "107.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Corrida",
+            "slug": "racing",
+            "name_en": "Racing"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Realistic",
+            "slug": "realistic",
+            "name_en": "Realistic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 5,
+        "positive_percentage": 55.56,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

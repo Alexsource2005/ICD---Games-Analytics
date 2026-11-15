@@ -1,0 +1,208 @@
+{
+    "id": 1771607985,
+    "title": "UBOAT",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/uboat",
+    "slug": "uboat",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe",
+        "uk": "yкраїнська"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/uboat",
+        "product_card": "https://www.gog.com/game/uboat",
+        "support": "https://www.gog.com/support/uboat",
+        "forum": "https://www.gog.com/forum/uboat"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-08-13T14:54:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/e2734a9254e193832f53019379a00886cc27ab9968ba6983f538086fb9616cda.jpg",
+        "logo": "//images-2.gog-statics.com/dfe72a6cc19d69704f3d0974a4213e4d85d260ad6080f5c13c47cc984925a0f3_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/dfe72a6cc19d69704f3d0974a4213e4d85d260ad6080f5c13c47cc984925a0f3_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/1b78fc5cc065f4778ea55efb13501bf8d05023645853cf649582404fcd2ad716_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/1b78fc5cc065f4778ea55efb13501bf8d05023645853cf649582404fcd2ad716_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/1b78fc5cc065f4778ea55efb13501bf8d05023645853cf649582404fcd2ad716_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/1b78fc5cc065f4778ea55efb13501bf8d05023645853cf649582404fcd2ad716_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/1b78fc5cc065f4778ea55efb13501bf8d05023645853cf649582404fcd2ad716.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1084125970,
+                "link": "https://api.gog.com/products/1084125970",
+                "expanded_link": "https://api.gog.com/products/1084125970"
+            },
+            {
+                "id": 1549950472,
+                "link": "https://api.gog.com/products/1549950472",
+                "expanded_link": "https://api.gog.com/products/1549950472"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1084125970,1549950472",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1084125970,1549950472"
+    },
+    "price": {
+        "final": "R$ 88,99",
+        "base": "R$ 88,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "88.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "88.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Real-Time",
+            "slug": "real-time",
+            "name_en": "Real-Time"
+        },
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Realistic",
+            "slug": "realistic",
+            "name_en": "Realistic"
+        },
+        {
+            "name": "RTS",
+            "slug": "rts",
+            "name_en": "RTS"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Military",
+            "slug": "military",
+            "name_en": "Military"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        },
+        {
+            "name": "World War II",
+            "slug": "world-war-ii",
+            "name_en": "World War II"
+        },
+        {
+            "name": "Naval",
+            "slug": "naval",
+            "name_en": "Naval"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 146,
+        "positive_review_count": 101,
+        "positive_percentage": 69.18,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 146,
+        "reviews_with_rating": 146,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "UBOAT"
+}

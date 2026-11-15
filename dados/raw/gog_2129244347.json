@@ -172,48 +172,6 @@
     ],
     "tags": [
         {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "City builder",
-            "slug": "city-builder"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 169,
-        "positive_review_count": 105,
-        "positive_percentage": 62.13,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 169,
-        "reviews_with_rating": 169,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Estratégia",
             "slug": "strategy",
             "name_en": "Strategy"
@@ -248,5 +206,17 @@
             "slug": "city-builder",
             "name_en": "City builder"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 169,
+        "positive_review_count": 105,
+        "positive_percentage": 62.13,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 169,
+        "reviews_with_rating": 169,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

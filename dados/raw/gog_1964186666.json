@@ -1,0 +1,201 @@
+{
+    "id": 1964186666,
+    "title": "dotAGE",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dotage",
+    "slug": "dotage",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/dotage",
+        "product_card": "https://www.gog.com/game/dotage",
+        "support": "https://www.gog.com/support/dotage",
+        "forum": "https://www.gog.com/forum/dotage"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-04-29T14:55:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/4e4bea9b37e5e07d3d1560eb7d295f015917925198ddaa2afb143195c6cfb64d.jpg",
+        "logo": "//images-1.gog-statics.com/a4361400783f619870c491e786d24f8c1f258718a0b0368b36d6473ee5a3e9de_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/a4361400783f619870c491e786d24f8c1f258718a0b0368b36d6473ee5a3e9de_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/be1069931f7a87c38c49ea32eca990b6adc6de86f3cdb33d99fbbc86238c3768_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/be1069931f7a87c38c49ea32eca990b6adc6de86f3cdb33d99fbbc86238c3768_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/be1069931f7a87c38c49ea32eca990b6adc6de86f3cdb33d99fbbc86238c3768_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/be1069931f7a87c38c49ea32eca990b6adc6de86f3cdb33d99fbbc86238c3768_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/be1069931f7a87c38c49ea32eca990b6adc6de86f3cdb33d99fbbc86238c3768.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1428444939,
+                "link": "https://api.gog.com/products/1428444939",
+                "expanded_link": "https://api.gog.com/products/1428444939"
+            },
+            {
+                "id": 1473435515,
+                "link": "https://api.gog.com/products/1473435515",
+                "expanded_link": "https://api.gog.com/products/1473435515"
+            },
+            {
+                "id": 2147122080,
+                "link": "https://api.gog.com/products/2147122080",
+                "expanded_link": "https://api.gog.com/products/2147122080"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1428444939,1473435515,2147122080",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1428444939,1473435515,2147122080"
+    },
+    "price": {
+        "final": "R$ 43,99",
+        "base": "R$ 54,99",
+        "discount": "-20%",
+        "finalMoney": {
+            "amount": "43.99",
+            "currency": "BRL",
+            "discount": "11.00"
+        },
+        "baseMoney": {
+            "amount": "54.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Board Game",
+            "slug": "board-game",
+            "name_en": "Board Game"
+        },
+        {
+            "name": "Tabletop",
+            "slug": "tabletop",
+            "name_en": "Tabletop"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 22,
+        "positive_review_count": 20,
+        "positive_percentage": 90.91,
+        "average_rating": 4.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 22,
+        "reviews_with_rating": 22,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "dotAGE"
+}

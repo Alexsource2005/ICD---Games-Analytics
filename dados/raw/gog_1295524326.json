@@ -80,72 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Historical",
-            "slug": "historical"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Medieval",
-            "slug": "medieval"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Romance",
-            "slug": "romance"
-        },
-        {
-            "name": "Nature",
-            "slug": "nature"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 3,
-        "positive_review_count": 2,
-        "positive_percentage": 66.67,
-        "average_rating": 3.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 3,
-        "reviews_with_rating": 3,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Rico em História",
             "slug": "story-rich",
             "name_en": "Story Rich"
@@ -210,5 +144,17 @@
             "slug": "nature",
             "name_en": "Nature"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 3,
+        "positive_review_count": 2,
+        "positive_percentage": 66.67,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 3,
+        "reviews_with_rating": 3,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

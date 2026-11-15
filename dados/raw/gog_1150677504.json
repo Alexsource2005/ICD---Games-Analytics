@@ -1,0 +1,147 @@
+{
+    "id": 1150677504,
+    "title": "They Always Run",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/they_always_run",
+    "slug": "they_always_run",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/they_always_run",
+        "product_card": "https://www.gog.com/game/they_always_run",
+        "support": "https://www.gog.com/support/they_always_run",
+        "forum": "https://www.gog.com/forum/they_always_run"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-10-20T16:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/4133b220c4f48d3a917782949d8dc50d1260ba50206cfcb48cacdd7c4dd64116.jpg",
+        "logo": "//images-1.gog-statics.com/0922e2ce4619fb162d7df08e3a822170adcc55afadba86ba81c7157cd2f7e9ce_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/0922e2ce4619fb162d7df08e3a822170adcc55afadba86ba81c7157cd2f7e9ce_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/8609cc8a4df5cba47b7df7f8ddd40b5bc471170a873aec6e915412456ae5dd3c_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/8609cc8a4df5cba47b7df7f8ddd40b5bc471170a873aec6e915412456ae5dd3c_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/8609cc8a4df5cba47b7df7f8ddd40b5bc471170a873aec6e915412456ae5dd3c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/8609cc8a4df5cba47b7df7f8ddd40b5bc471170a873aec6e915412456ae5dd3c_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/8609cc8a4df5cba47b7df7f8ddd40b5bc471170a873aec6e915412456ae5dd3c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1784236378,
+                "link": "https://api.gog.com/products/1784236378",
+                "expanded_link": "https://api.gog.com/products/1784236378"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1784236378",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1784236378"
+    },
+    "price": {
+        "final": "R$ 4,95",
+        "base": "R$ 32,99",
+        "discount": "-85%",
+        "finalMoney": {
+            "amount": "4.95",
+            "currency": "BRL",
+            "discount": "28.04"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Ninja",
+            "slug": "ninja",
+            "name_en": "Ninja"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 22,
+        "positive_review_count": 13,
+        "positive_percentage": 59.09,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 22,
+        "reviews_with_rating": 22,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

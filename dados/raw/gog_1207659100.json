@@ -1,0 +1,111 @@
+{
+    "id": 1207659100,
+    "title": "Startopia",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/startopia",
+    "slug": "startopia",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/startopia",
+        "product_card": "https://www.gog.com/game/startopia",
+        "support": "https://www.gog.com/support/startopia",
+        "forum": "https://www.gog.com/forum/startopia"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-01-19T14:50:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/15e5bf1f73d0515716b809ad3c82b9695cf853d979419e7d93825ead7ccaeff5.jpg",
+        "logo": "//images-2.gog-statics.com/bcf00f8f7f5c758596b26a51318cc2f86ad80b59b2ece511a247c42905bd5eaf_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/bcf00f8f7f5c758596b26a51318cc2f86ad80b59b2ece511a247c42905bd5eaf_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/76443606f218c492217b3cec3f49b18fb469ad7bde4e64e8dc97ca0c17961d1a_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/76443606f218c492217b3cec3f49b18fb469ad7bde4e64e8dc97ca0c17961d1a_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/76443606f218c492217b3cec3f49b18fb469ad7bde4e64e8dc97ca0c17961d1a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/76443606f218c492217b3cec3f49b18fb469ad7bde4e64e8dc97ca0c17961d1a_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/76443606f218c492217b3cec3f49b18fb469ad7bde4e64e8dc97ca0c17961d1a.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 12,99",
+        "base": "R$ 12,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "12.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "12.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 101,
+        "positive_review_count": 92,
+        "positive_percentage": 91.09,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 101,
+        "reviews_with_rating": 101,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "Startopia"
+}

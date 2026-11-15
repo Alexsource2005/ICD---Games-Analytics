@@ -1,0 +1,149 @@
+{
+    "id": 1432894004,
+    "title": "Massive Chalice",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/massive_chalice",
+    "slug": "massive_chalice",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/massive_chalice",
+        "product_card": "https://www.gog.com/game/massive_chalice",
+        "support": "https://www.gog.com/support/massive_chalice",
+        "forum": "https://www.gog.com/forum/massive_chalice"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2015-06-01T20:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/e290282cb1d5fe7da9bf4e5967c75d32baea1afcccdc615ea9627751830e9739.jpg",
+        "logo": "//images-4.gog-statics.com/5ca35df9e482589c2ae0e0a9653b4ab2e8acbc1127ee2b22562e068fe3545a24_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/5ca35df9e482589c2ae0e0a9653b4ab2e8acbc1127ee2b22562e068fe3545a24_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/a74c3f524f3d50629b50ab9fcbbcb96eb2f852473ff9277e45a9d59d4b0a5d50_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/a74c3f524f3d50629b50ab9fcbbcb96eb2f852473ff9277e45a9d59d4b0a5d50_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/a74c3f524f3d50629b50ab9fcbbcb96eb2f852473ff9277e45a9d59d4b0a5d50_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/a74c3f524f3d50629b50ab9fcbbcb96eb2f852473ff9277e45a9d59d4b0a5d50_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/a74c3f524f3d50629b50ab9fcbbcb96eb2f852473ff9277e45a9d59d4b0a5d50.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1433148949,
+                "link": "https://api.gog.com/products/1433148949",
+                "expanded_link": "https://api.gog.com/products/1433148949"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1433148949",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1433148949"
+    },
+    "price": {
+        "final": "R$ 36,99",
+        "base": "R$ 36,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "36.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 25,
+        "positive_review_count": 12,
+        "positive_percentage": 48.0,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 25,
+        "reviews_with_rating": 25,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

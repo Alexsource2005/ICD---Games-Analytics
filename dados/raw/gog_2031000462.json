@@ -1,0 +1,194 @@
+{
+    "id": 2031000462,
+    "title": "Galacticare",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/galacticare",
+    "slug": "galacticare",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/galacticare",
+        "product_card": "https://www.gog.com/game/galacticare",
+        "support": "https://www.gog.com/support/galacticare",
+        "forum": "https://www.gog.com/forum/galacticare"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-05-23T15:55:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/f78f78d6108b4a3631014880c50bc76a788598c09737698842518b428d1a83d0.jpg",
+        "logo": "//images-1.gog-statics.com/6e335f02074d7c9209305f01e805167f8ffee6869056480847f6370bd74e2e8c_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/6e335f02074d7c9209305f01e805167f8ffee6869056480847f6370bd74e2e8c_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/1f2a3b6f0077cca856dbbc1a2a130fb48fe99db24b2c2eb9b5d7f01dfcfd070c_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/1f2a3b6f0077cca856dbbc1a2a130fb48fe99db24b2c2eb9b5d7f01dfcfd070c_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/1f2a3b6f0077cca856dbbc1a2a130fb48fe99db24b2c2eb9b5d7f01dfcfd070c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/1f2a3b6f0077cca856dbbc1a2a130fb48fe99db24b2c2eb9b5d7f01dfcfd070c_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/1f2a3b6f0077cca856dbbc1a2a130fb48fe99db24b2c2eb9b5d7f01dfcfd070c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1616468069,
+                "link": "https://api.gog.com/products/1616468069",
+                "expanded_link": "https://api.gog.com/products/1616468069"
+            },
+            {
+                "id": 1632184329,
+                "link": "https://api.gog.com/products/1632184329",
+                "expanded_link": "https://api.gog.com/products/1632184329"
+            },
+            {
+                "id": 1712948186,
+                "link": "https://api.gog.com/products/1712948186",
+                "expanded_link": "https://api.gog.com/products/1712948186"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1616468069,1632184329,1712948186",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1616468069,1632184329,1712948186"
+    },
+    "price": {
+        "final": "R$ 58,75",
+        "base": "R$ 88,99",
+        "discount": "-34%",
+        "finalMoney": {
+            "amount": "58.75",
+            "currency": "BRL",
+            "discount": "30.24"
+        },
+        "baseMoney": {
+            "amount": "88.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Cartoony",
+            "slug": "cartoony",
+            "name_en": "Cartoony"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Dark Comedy",
+            "slug": "dark-comedy",
+            "name_en": "Dark Comedy"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 3,
+        "positive_percentage": 60.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

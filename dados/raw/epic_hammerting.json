@@ -1,0 +1,540 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "disableNewAddons": false,
+    "modMarketplaceEnabled": false,
+    "_title": "hammerting",
+    "regionBlock": "",
+    "_noIndex": false,
+    "productName": "Hammerting",
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#48ffff"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#48ffff"
+        }
+    },
+    "namespace": "942b65a56ff448f6be529cd07b407bb0",
+    "theme": {
+        "_type": "Diesel Theme"
+    },
+    "reviewOptOut": false,
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/hammerting",
+    "_slug": "hammerting",
+    "_activeDate": "2020-10-12T17:03:59.285Z",
+    "lastModified": "2020-10-20T20:57:43.899Z",
+    "_locale": "pt-BR",
+    "_id": "8d0776cc-16cf-4bcd-94e1-6a292c9c774a",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "disableNewAddons": false,
+            "modMarketplaceEnabled": false,
+            "_title": "home",
+            "regionBlock": "",
+            "_noIndex": false,
+            "productName": "Hammerting",
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#48ffff"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#48ffff"
+                }
+            },
+            "namespace": "942b65a56ff448f6be529cd07b407bb0",
+            "theme": {
+                "buttonPrimaryBg": "#48ffff",
+                "accentColor": "#48ffff",
+                "_type": "Diesel Theme",
+                "colorScheme": "dark"
+            },
+            "reviewOptOut": false,
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/hammerting/home",
+            "_slug": "home",
+            "_activeDate": "2020-10-12T17:05:43.967Z",
+            "lastModified": "2021-11-16T16:00:00.196Z",
+            "_locale": "pt-BR",
+            "_id": "266e1a36-9487-4e03-8b8d-802e86e679df",
+            "_templateName": "productDetail",
+            "offer": {
+                "regionRestrictions": {
+                    "_type": "Store Region Filtering"
+                },
+                "_type": "Diesel Offer",
+                "namespace": "942b65a56ff448f6be529cd07b407bb0",
+                "id": "687b64a3e1194e69992f9caea70d77c4",
+                "hasOffer": true
+            },
+            "item": {
+                "_type": "Diesel Product Item",
+                "hasItem": false
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/warpzonestudios",
+                    "linkTwitch": "https://www.twitch.tv/team17ltd",
+                    "linkFacebook": "https://www.facebook.com/warpzonestudios/",
+                    "_type": "Diesel Social Links",
+                    "linkDiscord": "https://discord.gg/JGv72RE",
+                    "title": "Siga Hammerting",
+                    "linkHomepage": "https://www.team17.com/games/hammerting/"
+                },
+                "requirements": {
+                    "languages": [
+                        "ÁUDIO: inglês",
+                        "TEXTO: inglês, italiano, espanhol (Espanha), japonês, chinês simplificado, francês, alemão, russo"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "Windows 10",
+                                    "recommended": "Windows 10"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core i5-2300 | AMD Phenom II X6 1090T",
+                                    "recommended": "Intel Core i5-6600 | AMD Ryzen 3 1300X"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "4 GB",
+                                    "recommended": "4 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "2 GB",
+                                    "recommended": "4 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "Nvidia GeForce GTX 660, 2 GB | AMD Radeon R7 360, 2 GB",
+                                    "recommended": "Nvidia GeForce GTX 780, 3 GB | AMD Radeon R9 290, 4 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Outros",
+                                    "minimum": "A placa de vídeo deve ser compatível com Vulkan 1.1",
+                                    "recommended": "A placa de vídeo deve ser compatível com Vulkan 1.1"
+                                }
+                            ]
+                        }
+                    ],
+                    "accountRequirements": "EPIC_ACCOUNT",
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "navOrder": 1,
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "Hammerting © 2019 Warpzone Studios, Published under licence by TEAM17 Digital Limited.",
+                    "privacyPolicyLink": {
+                        "src": "https://www.team17.com/privacy-policy/",
+                        "_type": "Diesel Link",
+                        "title": "Política de Privacidade da Team17"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s2-1200x1600-a9f0034dd760.jpg",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Warpzone Studios",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Team17 Digital Ltd",
+                    "description": "\n# SOBRE ESTE JOGO\n\n**Hammerting é um simulador de colônia de mineração de anões com elementos de RPG.**\n\nGerencie um clã de anões pitorescos, estabeleça uma operação de mineração épica, fabrique espadas lendárias e mergulhe fundo em busca de maior glória, riquezas... e perigo.\n\n![Hammerting Image](https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-17-1920x1080-252757251.jpg)\n\nCom um conflito arrasando a superfície, os anões empenham-se em escavar profundamente e, como mestres artesãos, produzirão os suprimentos necessários para apoiar os aliados. No princípio, você terá um pequeno punhado de anões que precisam organizar suas operações rapidamente. Ao progredir, seu pequeno clã crescerá e se tornará conhecido em toda Superfície por sua habilidade e maestria artesã.\n\n# Fabricando a vitória\n\nOs aliados na superfície farão toda sorte de pedidos. Pode ser que os anões precisem fabricar uma infinidade de espadas de prata contra um exército vampírico que se aproxima. Ou então, para a coroação de uma princesa elfa, eles podem precisar fabricar nada menos do que uma Coroa de Ouro Lendária do Poder Divino Incrustada de Diamantes +3.\n\nCom a Superfície precisando de ajuda, cada entrega de sucesso deixa você mais perto do triunfo. Conforme seus anões desenvolvem as habilidades e sua base aumenta, construa correias transportadoras e elevadores para libertá-los do trabalho braçal.\n\n![Hammerting Image](https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-18-1920x1080-252757447.jpg)\n\n# Personalidades pitorescas\n\nSerá que a linhagem extravagante de Åglöf entra em conflito com a criação humilde de Vargskreva? O seu explorador tem medo do escuro? O seu artesão-mestre já alcançou o Pico de Ballmer dele? Busque o sucesso explorando os pontos fortes e fracos de seus anões. Cada anão é definido de forma rica e exclusiva por seus atributos, linhagem enânica, características, habilidades, equipamentos, conjunto de movimentos e muito mais à medida que são moldados pelos eventos de suas vidas.\n\n# Artesãos habilidosos\n\nQualquer um é capaz de criar uma espada de ferro, mas só os anões conseguem fazer uma Dragoa da Caverna de Cristal vender seu Sopro de Plasma ardente, lançá-lo em uma Forja da Perdição de Andthril e usá-lo para fabricar a... Espada de ferro +2.\n\nA cada martelada na bigorna, um anão habilidoso tem mais chances de conseguir um resultado crítico e oferecer-lhe equipamentos melhores.\n\n![Hammerting Image](https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g2-02-1920x1080-252757811.jpg)\n\n# Caverna viva\n\nÉ como dizem: \"A sorte favorece os audazes\", e somente nas maiores profundezas você encontrará os materiais mais poderosos, o magma mais quente e os tesouros mais raros, mas também as condições mais perigosas.\n\nDescobrir a rota mais rápida e segura para descer — e subir de volta — é a preocupação principal, mas você terá muitos mecanismos enânicos exclusivos para ajudar nisso.\nHammerting apresenta uma mecânica líquida e física para bombear lava escaldante para seus fornos, fazer cerveja, lançar tochas ardentes pelos poços para iluminar o desconhecido e muito mais!\n\n![Hammerting Image](https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g2-03-1920x1080-252757603.jpg)\n\n# Mensagem final\n\nAdicione o jogo à Lista de Desejos e fique à vontade para se juntar a nós no Discord e, é claro, nos seguir no Twitter!",
+                    "shortDescription": "Gerencie uma colônia de mineração enânica nas inexploradas montanhas de Mara. Conforme a guerra arrasa a Superfície, você precisará fabricar, explorar e lutar para entregar as melhores armas e equipamento aos seus aliados e ajudar na luta contra o mal.",
+                    "title": "",
+                    "developerLogo": {
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    }
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-ic1-400x234-6c971ffe9130.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s2-1200x1600-a9f0034dd760.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s3-2560x1440-583b0014a81d.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1c-00-1920x1080-a58395a560a2.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "epicStillDurationSeconds": 3,
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/0b787866703141ccae5b9b103bc1625e/0b787866703141ccae5b9b103bc1625e.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s3-2560x1440-583b0014a81d.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"c3ba9fd223ba4d698a18a03e9f626e6e\"\n    },\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/e93f9a0768944c0a88c86a66ba57d621/e93f9a0768944c0a88c86a66ba57d621.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s3-2560x1440-583b0014a81d.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"38af717d767e4ff8a26309f24d6e68f3\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/592f7a514d864a86835867fac1915618/592f7a514d864a86835867fac1915618.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s3-2560x1440-583b0014a81d.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"b02652470b264ae3965abf5c7d94df5e\"\n    }\n  ]\n}",
+                                "epicStillType": "OVERLAY_BR",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "title": "Hammerting Trailer",
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-01-1920x1080-da4622106832.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-02-1920x1080-3192e68041da.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-03-1920x1080-eafde1d19deb.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-04-1920x1080-82956444efd4.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-05-1920x1080-c365cfeb3aa1.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-06-1920x1080-bf3a5bcd258d.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-07-1920x1080-4e10ed84b346.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-08-1920x1080-76575c4b43e5.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-09-1920x1080-6d264447b23e.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-10-1920x1080-dd4cd257dc6a.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "releaseDate": "2020-10-27T15:00:00.000Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Team17 Digital Ltd"
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Warpzone Studios"
+                    ],
+                    "customReleaseDate": "",
+                    "platform": [
+                        "Windows"
+                    ],
+                    "tags": [
+                        "EARLY_ACCESS",
+                        "SIMULATION",
+                        "RPG"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "regionRestrictions": {
+                            "_type": "Store Region Filtering"
+                        },
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "twitter": {
+                        "_type": "SEO Twitter Metadata"
+                    },
+                    "_type": "Epic Store Product SEO",
+                    "og": {
+                        "_type": "SEO OG Metadata"
+                    },
+                    "title": "Hammerting"
+                },
+                "productSections": [
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "GALLERY",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "Hammerting"
+            },
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-06-1920x1080-bf3a5bcd258d.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-07-1920x1080-4e10ed84b346.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-10-1920x1080-dd4cd257dc6a.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-04-1920x1080-82956444efd4.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-ic1-400x234-6c971ffe9130.png",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-09-1920x1080-6d264447b23e.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1c-00-1920x1080-a58395a560a2.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-02-1920x1080-3192e68041da.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-01-1920x1080-da4622106832.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-03-1920x1080-eafde1d19deb.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s2-1200x1600-a9f0034dd760.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-05-1920x1080-c365cfeb3aa1.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-g1a-08-1920x1080-76575c4b43e5.jpg",
+                "https://cdn2.unrealengine.com/egs-hammerting-warpzonestudios-s3-2560x1440-583b0014a81d.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 5990,
+            "originalPrice": 5990,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 59,90",
+                "discountPrice": "R$ 59,90",
+                "intermediatePrice": "R$ 59,90"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Hammerting",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.26,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "942b65a56ff448f6be529cd07b407bb0",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

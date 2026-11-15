@@ -49,13 +49,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 15,15",
+        "final": "R$ 101,00",
         "base": "R$ 101,00",
-        "discount": "-85%",
+        "discount": null,
         "finalMoney": {
-            "amount": "15.15",
+            "amount": "101.00",
             "currency": "BRL",
-            "discount": "85.85"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "101.00",
@@ -80,44 +80,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Puzzle Platformer",
-            "slug": "puzzle-platformer"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 385,
-        "positive_review_count": 356,
-        "positive_percentage": 92.47,
-        "average_rating": 4.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 385,
-        "reviews_with_rating": 385,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -148,5 +110,17 @@
             "slug": "puzzle-platformer",
             "name_en": "Puzzle Platformer"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 385,
+        "positive_review_count": 356,
+        "positive_percentage": 92.47,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 385,
+        "reviews_with_rating": 385,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -87,72 +87,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Combat",
-            "slug": "combat"
-        },
-        {
-            "name": "Metroidvania",
-            "slug": "metroidvania"
-        },
-        {
-            "name": "Robots",
-            "slug": "robots"
-        },
-        {
-            "name": "Beat 'em up",
-            "slug": "beat-em-up"
-        },
-        {
-            "name": "LevelEditor",
-            "slug": "leveleditor"
-        },
-        {
-            "name": "Superhero",
-            "slug": "superhero"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 31,
-        "positive_review_count": 30,
-        "positive_percentage": 96.77,
-        "average_rating": 4.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 31,
-        "reviews_with_rating": 31,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -217,5 +151,17 @@
             "slug": "superhero",
             "name_en": "Superhero"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 31,
+        "positive_review_count": 30,
+        "positive_percentage": 96.77,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 31,
+        "reviews_with_rating": 31,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

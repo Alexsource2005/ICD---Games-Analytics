@@ -1,0 +1,141 @@
+{
+    "id": 2035204465,
+    "title": "The Glitch Fairy",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_glitch_fairy",
+    "slug": "the_glitch_fairy",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "fr": "français"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_glitch_fairy",
+        "product_card": "https://www.gog.com/game/the_glitch_fairy",
+        "support": "https://www.gog.com/support/the_glitch_fairy",
+        "forum": "https://www.gog.com/forum/the_glitch_fairy"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2025-02-14T14:59:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/1aa41f479273c0d8d01f1f5c9087705f4cbb36cac44b166bccba4f28cdb8bbf7.jpg",
+        "logo": "//images-1.gog-statics.com/5b5cd1cbdd765233d48503522be7316e3a0477e4a1c36503a04bac26b559acd4_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/5b5cd1cbdd765233d48503522be7316e3a0477e4a1c36503a04bac26b559acd4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/24579add3ecc6c4eb6bf970d5d976695272df334f8dcdb4670f1bc658df09fb5_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/24579add3ecc6c4eb6bf970d5d976695272df334f8dcdb4670f1bc658df09fb5_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/24579add3ecc6c4eb6bf970d5d976695272df334f8dcdb4670f1bc658df09fb5_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/24579add3ecc6c4eb6bf970d5d976695272df334f8dcdb4670f1bc658df09fb5_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/24579add3ecc6c4eb6bf970d5d976695272df334f8dcdb4670f1bc658df09fb5.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1094321913,
+                "link": "https://api.gog.com/products/1094321913",
+                "expanded_link": "https://api.gog.com/products/1094321913"
+            },
+            {
+                "id": 1100537781,
+                "link": "https://api.gog.com/products/1100537781",
+                "expanded_link": "https://api.gog.com/products/1100537781"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1094321913,1100537781",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1094321913,1100537781"
+    },
+    "price": {
+        "final": "R$ 21,45",
+        "base": "R$ 35,79",
+        "discount": "-40%",
+        "finalMoney": {
+            "amount": "21.45",
+            "currency": "BRL",
+            "discount": "14.34"
+        },
+        "baseMoney": {
+            "amount": "35.79",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 2,
+        "positive_percentage": 100.0,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

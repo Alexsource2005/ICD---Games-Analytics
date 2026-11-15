@@ -86,9 +86,6 @@
             "id": "9547"
         },
         {
-            "id": "29899"
-        },
-        {
             "id": "1393"
         },
         {
@@ -160,31 +157,23 @@
     ],
     "price": {
         "totalPrice": {
-            "discountPrice": 7249,
+            "discountPrice": 14499,
             "originalPrice": 14499,
             "voucherDiscount": 0,
-            "discount": 7250,
+            "discount": 0,
             "currencyCode": "BRL",
             "currencyInfo": {
                 "decimals": 2
             },
             "fmtPrice": {
                 "originalPrice": "R$ 144,99",
-                "discountPrice": "R$ 72,49",
-                "intermediatePrice": "R$ 72,49"
+                "discountPrice": "R$ 144,99",
+                "intermediatePrice": "R$ 144,99"
             }
         },
         "lineOffers": [
             {
-                "appliedRules": [
-                    {
-                        "id": "17381c028a4047fc860d5f90aae604b3",
-                        "endDate": "2026-11-03T16:00:00.000Z",
-                        "discountSetting": {
-                            "discountType": "PERCENTAGE"
-                        }
-                    }
-                ]
+                "appliedRules": []
             }
         ]
     },

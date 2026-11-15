@@ -70,36 +70,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Good Old Game",
-            "slug": "good-old-game"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 65,
-        "positive_review_count": 52,
-        "positive_percentage": 80.0,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 65,
-        "reviews_with_rating": 65,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -119,5 +89,17 @@
             "slug": "good-old-game",
             "name_en": "Good Old Game"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 67,
+        "positive_review_count": 52,
+        "positive_percentage": 77.61,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 67,
+        "reviews_with_rating": 67,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

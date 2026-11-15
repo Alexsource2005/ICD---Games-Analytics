@@ -1,0 +1,165 @@
+{
+    "id": 1888064208,
+    "title": "Iconoclasts",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/iconoclasts",
+    "slug": "iconoclasts",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/iconoclasts",
+        "product_card": "https://www.gog.com/game/iconoclasts",
+        "support": "https://www.gog.com/support/iconoclasts",
+        "forum": "https://www.gog.com/forum/iconoclasts"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-01-23T08:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/7284326761851ff50c3c4bd170821725436297e83b8fbcca80eac7425addfb0f.jpg",
+        "logo": "//images-4.gog-statics.com/da1c2dd057fbc05e1b422a9318ae936fd3caa5929a275fda606f196375da43a0_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/da1c2dd057fbc05e1b422a9318ae936fd3caa5929a275fda606f196375da43a0_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/86ae48e0404f55a46a17f5e85e1498a4007514e0ddafce9227bb923ff564f500_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/86ae48e0404f55a46a17f5e85e1498a4007514e0ddafce9227bb923ff564f500_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/86ae48e0404f55a46a17f5e85e1498a4007514e0ddafce9227bb923ff564f500_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/86ae48e0404f55a46a17f5e85e1498a4007514e0ddafce9227bb923ff564f500_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/86ae48e0404f55a46a17f5e85e1498a4007514e0ddafce9227bb923ff564f500.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1102181266,
+                "link": "https://api.gog.com/products/1102181266",
+                "expanded_link": "https://api.gog.com/products/1102181266"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1102181266",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1102181266"
+    },
+    "price": {
+        "final": "R$ 12,95",
+        "base": "R$ 38,09",
+        "discount": "-66%",
+        "finalMoney": {
+            "amount": "12.95",
+            "currency": "BRL",
+            "discount": "25.14"
+        },
+        "baseMoney": {
+            "amount": "38.09",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 80,
+        "positive_review_count": 59,
+        "positive_percentage": 73.75,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 80,
+        "reviews_with_rating": 80,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -106,48 +106,6 @@
     "tags": [
         {
             "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 99,
-        "positive_review_count": 83,
-        "positive_percentage": 83.84,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 99,
-        "reviews_with_rating": 99,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Fantasy",
             "slug": "fantasy",
             "name_en": "Fantasy"
         },
@@ -181,5 +139,17 @@
             "slug": "dungeon-crawler",
             "name_en": "Dungeon Crawler"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 99,
+        "positive_review_count": 83,
+        "positive_percentage": 83.84,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 99,
+        "reviews_with_rating": 99,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

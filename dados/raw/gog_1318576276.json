@@ -1,0 +1,165 @@
+{
+    "id": 1318576276,
+    "title": "Cheap Golf",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/cheap_golf",
+    "slug": "cheap_golf",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/cheap_golf",
+        "product_card": "https://www.gog.com/game/cheap_golf",
+        "support": "https://www.gog.com/support/cheap_golf",
+        "forum": "https://www.gog.com/forum/cheap_golf"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-07-23T18:00:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/36168744602160775568faf89bf7b3e8dfa240a3d39307158d616f431b19a036.jpg",
+        "logo": "//images-4.gog-statics.com/7995bde3044caa2ca142fad6c9497217359669e133bbc1c5fc43c7b9794be542_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/7995bde3044caa2ca142fad6c9497217359669e133bbc1c5fc43c7b9794be542_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/50a40d85f759a5511ce50aa94a7745d859adabda6a6bbbbf1ab6791d575e6c53_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/50a40d85f759a5511ce50aa94a7745d859adabda6a6bbbbf1ab6791d575e6c53_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/50a40d85f759a5511ce50aa94a7745d859adabda6a6bbbbf1ab6791d575e6c53_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/50a40d85f759a5511ce50aa94a7745d859adabda6a6bbbbf1ab6791d575e6c53_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/50a40d85f759a5511ce50aa94a7745d859adabda6a6bbbbf1ab6791d575e6c53.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1900257945,
+                "link": "https://api.gog.com/products/1900257945",
+                "expanded_link": "https://api.gog.com/products/1900257945"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1900257945",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1900257945"
+    },
+    "price": {
+        "final": "R$ 8,49",
+        "base": "R$ 16,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "8.49",
+            "currency": "BRL",
+            "discount": "8.50"
+        },
+        "baseMoney": {
+            "amount": "16.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        },
+        {
+            "name": "Surreal",
+            "slug": "surreal",
+            "name_en": "Surreal"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        },
+        {
+            "name": "Psychological",
+            "slug": "psychological",
+            "name_en": "Psychological"
+        },
+        {
+            "name": "Dystopian",
+            "slug": "dystopian",
+            "name_en": "Dystopian"
+        },
+        {
+            "name": "LevelEditor",
+            "slug": "leveleditor",
+            "name_en": "LevelEditor"
+        },
+        {
+            "name": "Sports",
+            "slug": "sports",
+            "name_en": "Sports"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 2,
+        "positive_percentage": 100.0,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

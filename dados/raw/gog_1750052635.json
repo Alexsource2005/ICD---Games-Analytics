@@ -1,0 +1,186 @@
+{
+    "id": 1750052635,
+    "title": "Primal Planet",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/primal_planet",
+    "slug": "primal_planet",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "ar": "العربية",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fi": "suomi",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "pt": "português",
+        "ru": "русский",
+        "th": "ไทย",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/primal_planet",
+        "product_card": "https://www.gog.com/game/primal_planet",
+        "support": "https://www.gog.com/support/primal_planet",
+        "forum": "https://www.gog.com/forum/primal_planet"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2025-07-28T15:59:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/1176c5564f3415c8970b293f977d55678626020096a695e212c08c19771377d0.jpg",
+        "logo": "//images-4.gog-statics.com/7b4699a14a36da502ba472a7c524f0d6a33999c3f2baa7d6950ce45b8e8855b7_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/7b4699a14a36da502ba472a7c524f0d6a33999c3f2baa7d6950ce45b8e8855b7_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/e5cda0edc209b605e4f91b8be791d4666618c055ba35ff00fa19923e948da42c_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/e5cda0edc209b605e4f91b8be791d4666618c055ba35ff00fa19923e948da42c_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/e5cda0edc209b605e4f91b8be791d4666618c055ba35ff00fa19923e948da42c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/e5cda0edc209b605e4f91b8be791d4666618c055ba35ff00fa19923e948da42c_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/e5cda0edc209b605e4f91b8be791d4666618c055ba35ff00fa19923e948da42c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2047963125,
+                "link": "https://api.gog.com/products/2047963125",
+                "expanded_link": "https://api.gog.com/products/2047963125"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2047963125",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2047963125"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 59,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "30.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Emotional",
+            "slug": "emotional",
+            "name_en": "Emotional"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        },
+        {
+            "name": "Nature",
+            "slug": "nature",
+            "name_en": "Nature"
+        },
+        {
+            "name": "Dinosaurs",
+            "slug": "dinosaurs",
+            "name_en": "Dinosaurs"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 24,
+        "positive_review_count": 21,
+        "positive_percentage": 87.5,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 24,
+        "reviews_with_rating": 24,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

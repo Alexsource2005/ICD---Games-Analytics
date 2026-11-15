@@ -45,13 +45,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 20,79",
+        "final": "R$ 21,45",
         "base": "R$ 32,99",
-        "discount": "-37%",
+        "discount": "-35%",
         "finalMoney": {
-            "amount": "20.79",
+            "amount": "21.45",
             "currency": "BRL",
-            "discount": "12.20"
+            "discount": "11.54"
         },
         "baseMoney": {
             "amount": "32.99",
@@ -76,56 +76,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "FPS",
-            "slug": "fps"
-        },
-        {
-            "name": "Shooter",
-            "slug": "shooter"
-        },
-        {
-            "name": "Bullet Hell",
-            "slug": "bullet-hell"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 58,
-        "positive_review_count": 39,
-        "positive_percentage": 67.24,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 58,
-        "reviews_with_rating": 58,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Ação",
             "slug": "action",
@@ -171,5 +121,17 @@
             "slug": "bullet-hell",
             "name_en": "Bullet Hell"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 58,
+        "positive_review_count": 39,
+        "positive_percentage": 67.24,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 58,
+        "reviews_with_rating": 58,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -82,92 +82,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Dating Sim",
-            "slug": "dating-sim"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        },
-        {
-            "name": "Comedy",
-            "slug": "comedy"
-        },
-        {
-            "name": "LifeSim",
-            "slug": "lifesim"
-        },
-        {
-            "name": "Zombies",
-            "slug": "zombies"
-        },
-        {
-            "name": "Vampire",
-            "slug": "vampire"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 35,
-        "positive_review_count": 20,
-        "positive_percentage": 57.14,
-        "average_rating": 3.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 35,
-        "reviews_with_rating": 35,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -256,5 +170,17 @@
             "slug": "vampire",
             "name_en": "Vampire"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 35,
+        "positive_review_count": 20,
+        "positive_percentage": 57.14,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 35,
+        "reviews_with_rating": 35,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

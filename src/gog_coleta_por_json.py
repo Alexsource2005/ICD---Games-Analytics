@@ -1,4 +1,3 @@
-
 import json
 import os
 import re
@@ -9,7 +8,12 @@ from logger_utils import ativar_logger
 
 ativar_logger("gog_log.txt")
 
-os.makedirs("dados/raw", exist_ok=True)
+DIRETORIO_SRC = os.path.dirname(os.path.abspath(__file__))
+PASTA_RAIZ = os.path.dirname(DIRETORIO_SRC)
+DIRETORIO_DADOS = os.path.join(PASTA_RAIZ, "dados", "raw")
+ARQUIVO_SAVESTATE = os.path.join(DIRETORIO_DADOS, "gog_savestate.json")
+
+os.makedirs(DIRETORIO_DADOS, exist_ok=True)
 
 headers = {
     "User-Agent": (
@@ -18,56 +22,6 @@ headers = {
         "Chrome/120.0.0.0 Safari/537.36"
     )
 }
-
-pasta_raw = "dados/raw"
-nomes_jogos = set()
-
-print(
-    "🔄 Lendo nomes de jogos coletados anteriormente "
-    "nas pastas locais (Steam e Epic)..."
-)
-
-for arquivo in os.listdir(pasta_raw):
-    if arquivo.endswith(".json") and (
-        arquivo.startswith("steam_") or arquivo.startswith("epic_")
-    ):
-        caminho = os.path.join(pasta_raw, arquivo)
-
-        try:
-            with open(caminho, "r", encoding="utf-8") as f:
-                data = json.load(f)
-
-                nome_jogo = None
-
-                if "steam_" in arquivo:
-                    for key, val in data.items():
-                        if isinstance(val, dict) and "data" in val:
-                            nome_jogo = val["data"].get("name")
-                            break
-
-                elif "epic_" in arquivo:
-                    nome_jogo = data.get("title") or data.get("appName")
-
-                if nome_jogo:
-                    nome_limpo = re.sub(r"[™®©]", "", nome_jogo).strip()
-
-                    if nome_limpo:
-                        nomes_jogos.add(nome_limpo)
-
-        except Exception:
-            continue
-
-print(
-    f"✅ Total de jogos únicos extraídos para busca "
-    f"na GOG: {len(nomes_jogos)}"
-)
-
-
-def limpar_nome(nome):
-    nome_limpo = re.sub(r"[™®©]", "", nome)
-    nome_limpo = re.sub(r"[^\w\s\-\']", "", nome_limpo)
-    return nome_limpo.strip()
-
 
 MAPA_TAGS = {
     "Action": "Ação",
@@ -87,11 +41,115 @@ MAPA_TAGS = {
     "Survival": "Sobrevivência",
 }
 
+
+def limpar_nome(nome):
+    nome_limpo = re.sub(r"[™®©]", "", nome)
+    nome_limpo = re.sub(r"[^\w\s\-\']", "", nome_limpo)
+    return nome_limpo.strip()
+
+
+def gerar_chave_normalizada(nome):
+    """Gera uma chave normalizada para comparar nomes de jogos com segurança."""
+    if not nome:
+        return ""
+    limpo = re.sub(r"[™®©]", "", str(nome)).lower()
+    limpo = re.sub(r"[\W_]+", " ", limpo)
+    return " ".join(limpo.split())
+
+
+def salvar_json_atomico(caminho, dados):
+    """Salva um arquivo JSON de forma atômica para evitar corrupção em interrupções."""
+    caminho_tmp = f"{caminho}.tmp"
+    with open(caminho_tmp, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=4)
+    os.replace(caminho_tmp, caminho)
+
+
+def carregar_e_sincronizar_savestate():
+    """
+    Carrega o savestate existente e o sincroniza com os arquivos gog_*.json
+    presentes em DIRETORIO_DADOS.
+    """
+    savestate = {
+        "encontrados": {},
+        "nao_encontrados": []
+    }
+
+    if os.path.exists(ARQUIVO_SAVESTATE):
+        try:
+            with open(ARQUIVO_SAVESTATE, "r", encoding="utf-8") as f:
+                dados_salvos = json.load(f)
+            if isinstance(dados_salvos, dict):
+                savestate["encontrados"] = dados_salvos.get("encontrados", {})
+                savestate["nao_encontrados"] = dados_salvos.get("nao_encontrados", [])
+        except Exception as e:
+            print(f"⚠️ Não foi possível ler '{ARQUIVO_SAVESTATE}', recriando a partir dos JSONs locais: {e}")
+
+    arquivos_gog_existentes = {
+        arq for arq in os.listdir(DIRETORIO_DADOS)
+        if arq.startswith("gog_") and arq.endswith(".json") and arq != os.path.basename(ARQUIVO_SAVESTATE)
+    }
+
+    # Remove do savestate entradas cujo arquivo gog_*.json foi apagado do disco
+    savestate["encontrados"] = {
+        nome_jogo: nome_arq
+        for nome_jogo, nome_arq in savestate["encontrados"].items()
+        if nome_arq in arquivos_gog_existentes
+    }
+
+    chaves_ja_analisadas = set()
+
+    # Indexa todos os arquivos gog_*.json já presentes no diretório
+    for arq in arquivos_gog_existentes:
+        caminho_arq = os.path.join(DIRETORIO_DADOS, arq)
+        try:
+            with open(caminho_arq, "r", encoding="utf-8") as f:
+                conteudo = json.load(f)
+
+            titulo = conteudo.get("title")
+            termo_origem = conteudo.get("termo_busca_origem")
+
+            if titulo:
+                chaves_ja_analisadas.add(gerar_chave_normalizada(titulo))
+            if termo_origem:
+                chaves_ja_analisadas.add(gerar_chave_normalizada(termo_origem))
+                savestate["encontrados"].setdefault(termo_origem, arq)
+            elif titulo:
+                savestate["encontrados"].setdefault(titulo, arq)
+
+        except Exception as e:
+            print(f"⚠️ Erro ao ler arquivo existente '{arq}': {e}")
+
+    # Garante que todas as entradas válidas do savestate estejam no conjunto de pulo
+    for nome_jogo in savestate["encontrados"]:
+        chaves_ja_analisadas.add(gerar_chave_normalizada(nome_jogo))
+
+    # Filtra nao_encontrados caso algum jogo tenha sido coletado posteriormente
+    nao_encontrados_filtrados = []
+    for nome_jogo in savestate["nao_encontrados"]:
+        chave = gerar_chave_normalizada(nome_jogo)
+        if chave not in chaves_ja_analisadas:
+            chaves_ja_analisadas.add(chave)
+            nao_encontrados_filtrados.append(nome_jogo)
+
+    savestate["nao_encontrados"] = nao_encontrados_filtrados
+    chaves_ja_analisadas.discard("")
+
+    salvar_json_atomico(ARQUIVO_SAVESTATE, savestate)
+
+    print(
+        f"💾 Savestate sincronizado: {len(arquivos_gog_existentes)} arquivos GOG locais, "
+        f"{len(savestate['nao_encontrados'])} marcados como não encontrados."
+    )
+
+    return savestate, chaves_ja_analisadas
+
+
 def traduzir_estrutura(lista_itens):
     """Traduz o campo 'name' em listas de tags ou gêneros retornadas pela GOG."""
     if not isinstance(lista_itens, list):
         return lista_itens
-    
+
     itens_traduzidos = []
     for item in lista_itens:
         if isinstance(item, dict):
@@ -103,8 +161,9 @@ def traduzir_estrutura(lista_itens):
             itens_traduzidos.append(item_copia)
         else:
             itens_traduzidos.append(item)
-            
+
     return itens_traduzidos
+
 
 def buscar_jogo_gog(nome_original):
     nome_busca = limpar_nome(nome_original)
@@ -260,7 +319,6 @@ def localizar_lista_reviews(payload):
     return listas_vazias[0] if listas_vazias else []
 
 
-
 def extrair_nota_individual(review):
     """Extrai e normaliza a nota de uma avaliação individual."""
 
@@ -302,6 +360,7 @@ def obter_chave_review(review):
         ensure_ascii=False
     )
 
+
 def fazer_requisicao_com_retry(url, params=None, headers=None, timeout=20, max_tentativas=3):
     """Realiza uma requisição HTTP com re-tentativas automáticas em caso de erro de conexão ou timeout"""
     for tentativa in range(1, max_tentativas + 1):
@@ -311,11 +370,12 @@ def fazer_requisicao_com_retry(url, params=None, headers=None, timeout=20, max_t
             return resposta
         except requests.RequestException as e:
             if tentativa < max_tentativas:
-                tempo_espera = tentativa*3
+                tempo_espera = tentativa * 3
                 print(f"⚠️ Instabilidade (tentativa {tentativa}/{max_tentativas}) na URL... Aguardando {tempo_espera}s: {e}")
                 time.sleep(tempo_espera)
             else:
                 raise e
+
 
 def coletar_reviews_gog(prod_id, produto_gog=None, detalhes_json=None):
     """
@@ -350,7 +410,7 @@ def coletar_reviews_gog(prod_id, produto_gog=None, detalhes_json=None):
     erro_consulta = None
 
     try:
-        resposta = fazer_requisicao_com_retry(url, params={**params_base, "page":1}, headers=headers, timeout=20)
+        resposta = fazer_requisicao_com_retry(url, params={**params_base, "page": 1}, headers=headers, timeout=20)
 
         primeira_pagina = resposta.json()
 
@@ -411,7 +471,7 @@ def coletar_reviews_gog(prod_id, produto_gog=None, detalhes_json=None):
 
             else:
                 try:
-                    resp_pagina = fazer_requisicao_com_retry(url, params={**params_base, "page":pagina}, headers=headers, timeout=20)
+                    resp_pagina = fazer_requisicao_com_retry(url, params={**params_base, "page": pagina}, headers=headers, timeout=20)
                     dados_pagina = resp_pagina.json()
 
                 except (requests.RequestException, ValueError) as erro:
@@ -598,82 +658,177 @@ def coletar_reviews_gog(prod_id, produto_gog=None, detalhes_json=None):
     return resultado
 
 
-# ---------------------------------------------------------
-# COLETA DOS JOGOS NA GOG
-# ---------------------------------------------------------
+def coletar_gog_por_json():
+    nomes_jogos = set()
 
-for indice, nome in enumerate(sorted(nomes_jogos), start=1):
+    arquivos_origem = [
+        arq for arq in os.listdir(DIRETORIO_DADOS)
+        if arq.endswith(".json") and (arq.startswith("steam_") or arq.startswith("epic_"))
+    ]
 
-    print(
-        f"\n[{indice}/{len(nomes_jogos)}] "
-        f"pesquisando na GOG: {nome}"
-    )
+    print(f"📂 Lendo {len(arquivos_origem)} arquivos locais (Steam e Epic) em '{DIRETORIO_DADOS}'...")
 
-    produto_gog = buscar_jogo_gog(nome)
-
-    if produto_gog:
-
-        prod_id = produto_gog.get("id")
-        titulo_gog = produto_gog.get("title")
-
-        detalhes_url = (
-            f"https://api.gog.com/products/{prod_id}?locale=en_US"
-        )
+    for i, arquivo in enumerate(arquivos_origem, start=1):
+        caminho = os.path.join(DIRETORIO_DADOS, arquivo)
 
         try:
-            resp_detalhes = requests.get(
-                detalhes_url,
-                headers=headers,
-                timeout=10
+            with open(caminho, "r", encoding="utf-8") as f:
+                data = json.load(f)
+
+            nome_jogo = None
+
+            if arquivo.startswith("steam_"):
+                for key, val in data.items():
+                    if isinstance(val, dict) and "data" in val:
+                        nome_jogo = val["data"].get("name")
+                        break
+
+            elif arquivo.startswith("epic_"):
+                nome_jogo = data.get("title") or data.get("appName")
+
+            if nome_jogo:
+                nome_limpo = re.sub(r"[™®©]", "", nome_jogo).strip()
+
+                if nome_limpo:
+                    nomes_jogos.add(nome_limpo)
+
+        except Exception as e:
+            print(f"⚠️ Ignorando '{arquivo}' por erro de leitura: {e}")
+            continue
+
+        if i % 2000 == 0:
+            print(f"   ↳ {i}/{len(arquivos_origem)} arquivos verificados...")
+
+    print(
+        f"✅ Total de jogos únicos extraídos para busca "
+        f"na GOG: {len(nomes_jogos)}"
+    )
+
+    savestate, chaves_ja_analisadas = carregar_e_sincronizar_savestate()
+
+    jogos_ordenados = sorted(nomes_jogos)
+    total_jogos = len(jogos_ordenados)
+    pendentes = sum(
+        1 for nome in jogos_ordenados
+        if gerar_chave_normalizada(nome) not in chaves_ja_analisadas
+    )
+
+    print(
+        f"📊 Resumo da fila: {total_jogos - pendentes} já analisados (serão pulados) | "
+        f"{pendentes} pendentes."
+    )
+
+    # ---------------------------------------------------------
+    # COLETA DOS JOGOS NA GOG
+    # ---------------------------------------------------------
+
+    try:
+        for indice, nome in enumerate(jogos_ordenados, start=1):
+            chave_nome = gerar_chave_normalizada(nome)
+
+            if chave_nome in chaves_ja_analisadas:
+                print(
+                    f"[{indice}/{total_jogos}] "
+                    f"⏭️ Pulando (já analisado): {nome}"
+                )
+                continue
+
+            print(
+                f"\n[{indice}/{total_jogos}] "
+                f"Pesquisando na GOG: {nome}"
             )
 
-            if resp_detalhes.status_code == 200:
-                detalhes_json = resp_detalhes.json()
+            produto_gog = buscar_jogo_gog(nome)
 
-                detalhes_json["price"] = produto_gog.get("price")
+            if produto_gog:
+                prod_id = produto_gog.get("id")
+                titulo_gog = produto_gog.get("title")
+                nome_arquivo_saida = f"gog_{prod_id}.json"
+                caminho_saida = os.path.join(DIRETORIO_DADOS, nome_arquivo_saida)
+
+                # Caso o gog_<id>.json já exista no disco (ex: título na GOG difere do nome na Steam/Epic)
+                if os.path.exists(caminho_saida):
+                    print(
+                        f"   ⏭️ Arquivo '{nome_arquivo_saida}' já existe no disco ({titulo_gog}). "
+                        f"Registrando no savestate e pulando..."
+                    )
+                    savestate["encontrados"][nome] = nome_arquivo_saida
+                    chaves_ja_analisadas.add(chave_nome)
+                    if titulo_gog:
+                        chaves_ja_analisadas.add(gerar_chave_normalizada(titulo_gog))
+                    salvar_json_atomico(ARQUIVO_SAVESTATE, savestate)
+                    time.sleep(0.5)
+                    continue
+
+                detalhes_url = (
+                    f"https://api.gog.com/products/{prod_id}?locale=en_US"
+                )
+
+                try:
+                    resp_detalhes = requests.get(
+                        detalhes_url,
+                        headers=headers,
+                        timeout=10
+                    )
+
+                    if resp_detalhes.status_code == 200:
+                        detalhes_json = resp_detalhes.json()
+                        detalhes_json["price"] = produto_gog.get("price")
+                    else:
+                        detalhes_json = produto_gog
+
+                except Exception:
+                    detalhes_json = produto_gog
+
+                detalhes_json["genres"] = (
+                    detalhes_json.get("genres")
+                    or produto_gog.get("genres", [])
+                )
+
+                detalhes_json["tags"] = (
+                    detalhes_json.get("tags")
+                    or produto_gog.get("tags", [])
+                )
+
+                # Consulta total de avaliações, percentual positivo e nota média.
+                detalhes_json["gog_reviews"] = coletar_reviews_gog(
+                    prod_id=prod_id,
+                    produto_gog=produto_gog,
+                    detalhes_json=detalhes_json
+                )
+
+                detalhes_json["genres"] = traduzir_estrutura(detalhes_json.get("genres", []))
+                detalhes_json["tags"] = traduzir_estrutura(detalhes_json.get("tags", []))
+                detalhes_json["termo_busca_origem"] = nome
+
+                salvar_json_atomico(caminho_saida, detalhes_json)
+
+                savestate["encontrados"][nome] = nome_arquivo_saida
+                chaves_ja_analisadas.add(chave_nome)
+                if titulo_gog:
+                    chaves_ja_analisadas.add(gerar_chave_normalizada(titulo_gog))
+                salvar_json_atomico(ARQUIVO_SAVESTATE, savestate)
+
+                print(
+                    f"   💾 Salvo com sucesso: "
+                    f"{nome_arquivo_saida} ({titulo_gog})"
+                )
 
             else:
-                detalhes_json = produto_gog
+                print("   ❌ Jogo não encontrado na GOG.")
+                savestate["nao_encontrados"].append(nome)
+                chaves_ja_analisadas.add(chave_nome)
+                salvar_json_atomico(ARQUIVO_SAVESTATE, savestate)
 
-        except Exception:
-            detalhes_json = produto_gog
+            time.sleep(0.5)
 
-        detalhes_json["genres"] = (
-            detalhes_json.get("genres")
-            or produto_gog.get("genres", [])
-        )
-
-        detalhes_json["tags"] = (
-            detalhes_json.get("tags")
-            or produto_gog.get("tags", [])
-        )
-
-        # Consulta total de avaliações, percentual positivo e nota média.
-        detalhes_json["gog_reviews"] = coletar_reviews_gog(
-            prod_id=prod_id,
-            produto_gog=produto_gog,
-            detalhes_json=detalhes_json
-        )
-
-        detalhes_json["genres"] = traduzir_estrutura(detalhes_json.get("genres", []))
-        detalhes_json["tages"] = traduzir_estrutura(detalhes_json.get("tags", []))
-
-        caminho_saida = f"dados/raw/gog_{prod_id}.json"
-
-        with open(caminho_saida, "w", encoding="utf-8") as f:
-            json.dump(
-                detalhes_json,
-                f,
-                ensure_ascii=False,
-                indent=4
-            )
-
+    except KeyboardInterrupt:
+        salvar_json_atomico(ARQUIVO_SAVESTATE, savestate)
         print(
-            f"   💾 Salvo com sucesso: "
-            f"gog_{prod_id}.json ({titulo_gog})"
+            "\n🛑 Execução interrompida pelo usuário. "
+            f"Savestate salvo com segurança em '{ARQUIVO_SAVESTATE}'."
         )
 
-    else:
-        print("   ❌ Jogo não encontrado na GOG.")
 
-    time.sleep(0.5)
+if __name__ == "__main__":
+    coletar_gog_por_json()

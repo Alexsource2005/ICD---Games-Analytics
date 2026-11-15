@@ -42,13 +42,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 20,39",
+        "final": "R$ 59,99",
         "base": "R$ 59,99",
-        "discount": "-66%",
+        "discount": null,
         "finalMoney": {
-            "amount": "20.39",
+            "amount": "59.99",
             "currency": "BRL",
-            "discount": "39.60"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "59.99",
@@ -74,36 +74,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Puzzle Platformer",
-            "slug": "puzzle-platformer"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 15,
-        "positive_review_count": 13,
-        "positive_percentage": 86.67,
-        "average_rating": 4.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 15,
-        "reviews_with_rating": 15,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -123,5 +93,17 @@
             "slug": "puzzle-platformer",
             "name_en": "Puzzle Platformer"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 15,
+        "positive_review_count": 13,
+        "positive_percentage": 86.67,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 15,
+        "reviews_with_rating": 15,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

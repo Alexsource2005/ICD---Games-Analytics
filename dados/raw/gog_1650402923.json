@@ -91,76 +91,6 @@
     ],
     "tags": [
         {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Medieval",
-            "slug": "medieval"
-        },
-        {
-            "name": "City builder",
-            "slug": "city-builder"
-        },
-        {
-            "name": "Card Game",
-            "slug": "card-game"
-        },
-        {
-            "name": "Board Game",
-            "slug": "board-game"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 25,
-        "positive_review_count": 18,
-        "positive_percentage": 72.0,
-        "average_rating": 4.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 25,
-        "reviews_with_rating": 25,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Atmosférico",
             "slug": "atmospheric",
             "name_en": "Atmospheric"
@@ -230,5 +160,17 @@
             "slug": "board-game",
             "name_en": "Board Game"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 25,
+        "positive_review_count": 18,
+        "positive_percentage": 72.0,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 25,
+        "reviews_with_rating": 25,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

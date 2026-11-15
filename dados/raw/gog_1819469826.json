@@ -100,80 +100,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Hack and Slash",
-            "slug": "hack-and-slash"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        },
-        {
-            "name": "Card Game",
-            "slug": "card-game"
-        },
-        {
-            "name": "Deckbuilding",
-            "slug": "deckbuilding"
-        },
-        {
-            "name": "Board Game",
-            "slug": "board-game"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 31,
-        "positive_review_count": 22,
-        "positive_percentage": 70.97,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 31,
-        "reviews_with_rating": 31,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -248,5 +174,17 @@
             "slug": "board-game",
             "name_en": "Board Game"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 31,
+        "positive_review_count": 22,
+        "positive_percentage": 70.97,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 31,
+        "reviews_with_rating": 31,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

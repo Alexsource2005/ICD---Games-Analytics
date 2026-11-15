@@ -1,0 +1,181 @@
+{
+    "id": 1207664703,
+    "title": "Desktop Dungeons Enhanced Edition",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/desktop_dungeons",
+    "slug": "desktop_dungeons",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/desktop_dungeons",
+        "product_card": "https://www.gog.com/game/desktop_dungeons",
+        "support": "https://www.gog.com/support/desktop_dungeons",
+        "forum": "https://www.gog.com/forum/desktop_dungeons"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-06-10T05:00:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/d2ca9329f85407e06aa19ecf7b476c08a21bb28e3e1025d151b2e5e6ca97a71b.jpg",
+        "logo": "//images-1.gog-statics.com/c5d6901bd17a95d2678f9c02df93e6080d3f09724ee09bbb16aed1ae4b5de214_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/c5d6901bd17a95d2678f9c02df93e6080d3f09724ee09bbb16aed1ae4b5de214_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/c120a652b3a04704b43c13cc2c70eb39e2f269d2ec6651d92e5a6bca2509a188_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/c120a652b3a04704b43c13cc2c70eb39e2f269d2ec6651d92e5a6bca2509a188_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/c120a652b3a04704b43c13cc2c70eb39e2f269d2ec6651d92e5a6bca2509a188_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/c120a652b3a04704b43c13cc2c70eb39e2f269d2ec6651d92e5a6bca2509a188_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/c120a652b3a04704b43c13cc2c70eb39e2f269d2ec6651d92e5a6bca2509a188.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1207664713,
+                "link": "https://api.gog.com/products/1207664713",
+                "expanded_link": "https://api.gog.com/products/1207664713"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1207664713",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1207664713"
+    },
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 27,
+        "positive_review_count": 19,
+        "positive_percentage": 70.37,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 27,
+        "reviews_with_rating": 27,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

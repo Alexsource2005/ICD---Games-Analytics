@@ -1,0 +1,194 @@
+{
+    "id": 1921788846,
+    "title": "Megaquarium",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/megaquarium",
+    "slug": "megaquarium",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/megaquarium",
+        "product_card": "https://www.gog.com/game/megaquarium",
+        "support": "https://www.gog.com/support/megaquarium",
+        "forum": "https://www.gog.com/forum/megaquarium"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": null,
+    "images": {
+        "background": "//images-3.gog-statics.com/8208d8b2dbd98001af2e3011467814074904d9608da5f4ae3ed8ed11f60db5ce.jpg",
+        "logo": "//images-2.gog-statics.com/f9c02ef043bd3bd811d74a731c2baed44f12a76c995a4249129e2946da3bd731_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/f9c02ef043bd3bd811d74a731c2baed44f12a76c995a4249129e2946da3bd731_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/b0d8ed5abd01254360805318699ba075c2f17833a2b80d5d5fb847c24727e66d_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/b0d8ed5abd01254360805318699ba075c2f17833a2b80d5d5fb847c24727e66d_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/b0d8ed5abd01254360805318699ba075c2f17833a2b80d5d5fb847c24727e66d_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/b0d8ed5abd01254360805318699ba075c2f17833a2b80d5d5fb847c24727e66d_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/b0d8ed5abd01254360805318699ba075c2f17833a2b80d5d5fb847c24727e66d.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1106585084,
+                "link": "https://api.gog.com/products/1106585084",
+                "expanded_link": "https://api.gog.com/products/1106585084"
+            },
+            {
+                "id": 1435489787,
+                "link": "https://api.gog.com/products/1435489787",
+                "expanded_link": "https://api.gog.com/products/1435489787"
+            },
+            {
+                "id": 1664585210,
+                "link": "https://api.gog.com/products/1664585210",
+                "expanded_link": "https://api.gog.com/products/1664585210"
+            },
+            {
+                "id": 1719267209,
+                "link": "https://api.gog.com/products/1719267209",
+                "expanded_link": "https://api.gog.com/products/1719267209"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1106585084,1435489787,1664585210,1719267209",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1106585084,1435489787,1664585210,1719267209"
+    },
+    "price": {
+        "final": "R$ 83,99",
+        "base": "R$ 83,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "83.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "83.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "Aconchegante",
+            "slug": "cozy",
+            "name_en": "Cozy"
+        },
+        {
+            "name": "Fishing",
+            "slug": "fishing",
+            "name_en": "Fishing"
+        },
+        {
+            "name": "Underwater",
+            "slug": "underwater",
+            "name_en": "Underwater"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 50,
+        "positive_review_count": 41,
+        "positive_percentage": 82.0,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 50,
+        "reviews_with_rating": 50,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -57,13 +57,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1858200357,1975038674"
     },
     "price": {
-        "final": "R$ 13,29",
+        "final": "R$ 37,99",
         "base": "R$ 37,99",
-        "discount": "-65%",
+        "discount": null,
         "finalMoney": {
-            "amount": "13.29",
+            "amount": "37.99",
             "currency": "BRL",
-            "discount": "24.70"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "37.99",
@@ -88,104 +88,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Survival Horror",
-            "slug": "survival-horror"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Cyberpunk",
-            "slug": "cyberpunk"
-        },
-        {
-            "name": "Supernatural",
-            "slug": "supernatural"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 7,
-        "positive_review_count": 5,
-        "positive_percentage": 71.43,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 7,
-        "reviews_with_rating": 7,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -291,5 +193,17 @@
             "slug": "dystopian",
             "name_en": "Dystopian"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 7,
+        "positive_review_count": 5,
+        "positive_percentage": 71.43,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 7,
+        "reviews_with_rating": 7,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

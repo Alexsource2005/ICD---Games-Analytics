@@ -71,88 +71,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Procedural Generation",
-            "slug": "procedural-generation"
-        },
-        {
-            "name": "Typing",
-            "slug": "typing"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 39,
-        "positive_review_count": 33,
-        "positive_percentage": 84.62,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 39,
-        "reviews_with_rating": 39,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -236,5 +154,17 @@
             "slug": "typing",
             "name_en": "Typing"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 39,
+        "positive_review_count": 33,
+        "positive_percentage": 84.62,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 39,
+        "reviews_with_rating": 39,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

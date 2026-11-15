@@ -74,68 +74,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 4,
-        "positive_review_count": 3,
-        "positive_percentage": 75.0,
-        "average_rating": 3.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 4,
-        "reviews_with_rating": 4,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -195,5 +133,17 @@
             "slug": "crafting",
             "name_en": "Crafting"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 3,
+        "positive_percentage": 75.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

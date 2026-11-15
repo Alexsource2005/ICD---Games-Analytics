@@ -60,13 +60,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1535985598,1745467638"
     },
     "price": {
-        "final": "R$ 75,00",
+        "final": "R$ 7,49",
         "base": "R$ 75,00",
-        "discount": null,
+        "discount": "-90%",
         "finalMoney": {
-            "amount": "75.00",
+            "amount": "7.49",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "67.51"
         },
         "baseMoney": {
             "amount": "75.00",
@@ -91,60 +91,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Hack and Slash",
-            "slug": "hack-and-slash"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 9,
-        "positive_review_count": 3,
-        "positive_percentage": 33.33,
-        "average_rating": 3.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 9,
-        "reviews_with_rating": 9,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -195,5 +141,17 @@
             "slug": "dungeon-crawler",
             "name_en": "Dungeon Crawler"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 3,
+        "positive_percentage": 33.33,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

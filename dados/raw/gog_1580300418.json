@@ -1,0 +1,166 @@
+{
+    "id": 1580300418,
+    "title": "Book of Demons",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/book_of_demons",
+    "slug": "book_of_demons",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "be": "беларуская",
+        "bl": "български",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/book_of_demons",
+        "product_card": "https://www.gog.com/game/book_of_demons",
+        "support": "https://www.gog.com/support/book_of_demons",
+        "forum": "https://www.gog.com/forum/book_of_demons"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-12-13T16:50:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/ccd678d5fc317aa8e24d07cd958085c612b95cedc077c9df2188b0eec373dd26.jpg",
+        "logo": "//images-4.gog-statics.com/d9d03ff8ba239fc9bb49308ada8c734aee945b35426496d255157ab3ce37f581_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/d9d03ff8ba239fc9bb49308ada8c734aee945b35426496d255157ab3ce37f581_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/1f96e8a553248e3b741177c65c5ad339b99714083a55b7ac744f476875201c91_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/1f96e8a553248e3b741177c65c5ad339b99714083a55b7ac744f476875201c91_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/1f96e8a553248e3b741177c65c5ad339b99714083a55b7ac744f476875201c91_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/1f96e8a553248e3b741177c65c5ad339b99714083a55b7ac744f476875201c91_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/1f96e8a553248e3b741177c65c5ad339b99714083a55b7ac744f476875201c91.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2061606438,
+                "link": "https://api.gog.com/products/2061606438",
+                "expanded_link": "https://api.gog.com/products/2061606438"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2061606438",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2061606438"
+    },
+    "price": {
+        "final": "R$ 12,49",
+        "base": "R$ 49,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "12.49",
+            "currency": "BRL",
+            "discount": "37.50"
+        },
+        "baseMoney": {
+            "amount": "49.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Card Game",
+            "slug": "card-game",
+            "name_en": "Card Game"
+        },
+        {
+            "name": "Deckbuilding",
+            "slug": "deckbuilding",
+            "name_en": "Deckbuilding"
+        },
+        {
+            "name": "Zombies",
+            "slug": "zombies",
+            "name_en": "Zombies"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 129,
+        "positive_review_count": 98,
+        "positive_percentage": 75.97,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 129,
+        "reviews_with_rating": 129,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

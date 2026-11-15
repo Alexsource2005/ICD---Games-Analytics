@@ -70,56 +70,6 @@
     ],
     "tags": [
         {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Physics",
-            "slug": "physics"
-        },
-        {
-            "name": "Racing",
-            "slug": "racing"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 72,
-        "positive_review_count": 28,
-        "positive_percentage": 38.89,
-        "average_rating": 3.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 72,
-        "reviews_with_rating": 72,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Simulação",
             "slug": "simulation",
             "name_en": "Simulation"
@@ -164,5 +114,17 @@
             "slug": "racing",
             "name_en": "Racing"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 72,
+        "positive_review_count": 28,
+        "positive_percentage": 38.89,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 72,
+        "reviews_with_rating": 72,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

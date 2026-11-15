@@ -1,0 +1,162 @@
+{
+    "id": 1941108493,
+    "title": "Nine Parchments",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/nine_parchments",
+    "slug": "nine_parchments",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/nine_parchments",
+        "product_card": "https://www.gog.com/game/nine_parchments",
+        "support": "https://www.gog.com/support/nine_parchments",
+        "forum": "https://www.gog.com/forum/nine_parchments"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-12-05T16:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/b4062b73365c02d6dc1d5ac9ebe29c7628ab037f84307d81516cce91f6b4a389.jpg",
+        "logo": "//images-2.gog-statics.com/a20471877168500d899f0da9ce4989ac0dfbd5c08787b1739c6949a8fcca7f54_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/a20471877168500d899f0da9ce4989ac0dfbd5c08787b1739c6949a8fcca7f54_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/f99932bf3c099b4fc3f1655f87fec4b2b480df6a713b8afb3e2dfaccd83732c9_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/f99932bf3c099b4fc3f1655f87fec4b2b480df6a713b8afb3e2dfaccd83732c9_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/f99932bf3c099b4fc3f1655f87fec4b2b480df6a713b8afb3e2dfaccd83732c9_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/f99932bf3c099b4fc3f1655f87fec4b2b480df6a713b8afb3e2dfaccd83732c9_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/f99932bf3c099b4fc3f1655f87fec4b2b480df6a713b8afb3e2dfaccd83732c9.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1194132170,
+                "link": "https://api.gog.com/products/1194132170",
+                "expanded_link": "https://api.gog.com/products/1194132170"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1194132170",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1194132170"
+    },
+    "price": {
+        "final": "R$ 7,59",
+        "base": "R$ 37,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "7.59",
+            "currency": "BRL",
+            "discount": "30.40"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 16,
+        "positive_review_count": 8,
+        "positive_percentage": 50.0,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 16,
+        "reviews_with_rating": 16,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,166 @@
+{
+    "id": 1811173671,
+    "title": "Through the Woods",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/through_the_woods",
+    "slug": "through_the_woods",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "no": "norsk",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/through_the_woods",
+        "product_card": "https://www.gog.com/game/through_the_woods",
+        "support": "https://www.gog.com/support/through_the_woods",
+        "forum": "https://www.gog.com/forum/through_the_woods"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-10-27T18:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/14e74e37d116b1560c94a79e1732368421db391e5a3f3f0047e730372a9f6f91.jpg",
+        "logo": "//images-4.gog-statics.com/01760899ff506ba78f5258743a17fc7285d759260979ee07faec62ff737a681d_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/01760899ff506ba78f5258743a17fc7285d759260979ee07faec62ff737a681d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/65945a5a7c365e7dbfa1eaaccf329005cfb826e78c2ef6a66cb8b1a09fc12e9c_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/65945a5a7c365e7dbfa1eaaccf329005cfb826e78c2ef6a66cb8b1a09fc12e9c_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/65945a5a7c365e7dbfa1eaaccf329005cfb826e78c2ef6a66cb8b1a09fc12e9c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/65945a5a7c365e7dbfa1eaaccf329005cfb826e78c2ef6a66cb8b1a09fc12e9c_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/65945a5a7c365e7dbfa1eaaccf329005cfb826e78c2ef6a66cb8b1a09fc12e9c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1849261256,
+                "link": "https://api.gog.com/products/1849261256",
+                "expanded_link": "https://api.gog.com/products/1849261256"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1849261256",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1849261256"
+    },
+    "price": {
+        "final": "R$ 10,19",
+        "base": "R$ 67,99",
+        "discount": "-85%",
+        "finalMoney": {
+            "amount": "10.19",
+            "currency": "BRL",
+            "discount": "57.80"
+        },
+        "baseMoney": {
+            "amount": "67.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "TPP",
+            "slug": "tpp",
+            "name_en": "TPP"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Third Person",
+            "slug": "third-person",
+            "name_en": "Third Person"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        },
+        {
+            "name": "Walking Simulator",
+            "slug": "walking-simulator",
+            "name_en": "Walking Simulator"
+        },
+        {
+            "name": "Nature",
+            "slug": "nature",
+            "name_en": "Nature"
+        },
+        {
+            "name": "Mythology",
+            "slug": "mythology",
+            "name_en": "Mythology"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 30,
+        "positive_review_count": 12,
+        "positive_percentage": 40.0,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 30,
+        "reviews_with_rating": 30,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

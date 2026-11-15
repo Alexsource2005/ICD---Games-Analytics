@@ -1,0 +1,175 @@
+{
+    "id": 1397277197,
+    "title": "Depth of Extinction",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/depth_of_extinction",
+    "slug": "depth_of_extinction",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/depth_of_extinction",
+        "product_card": "https://www.gog.com/game/depth_of_extinction",
+        "support": "https://www.gog.com/support/depth_of_extinction",
+        "forum": "https://www.gog.com/forum/depth_of_extinction"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-09-27T16:58:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/9109e09288bca9b6a27d9429a249f3bcf2212ab678e1ea8b439a98dcaab63890.jpg",
+        "logo": "//images-1.gog-statics.com/4c3b240953c740a822512e7da2062fb0914271b26b4859ec88e4ff7fff5b32df_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/4c3b240953c740a822512e7da2062fb0914271b26b4859ec88e4ff7fff5b32df_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/de626da7d65643f6e8b89453c3e9bbedf26cb6d916fcf03c363818134bdd8e99_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/de626da7d65643f6e8b89453c3e9bbedf26cb6d916fcf03c363818134bdd8e99_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/de626da7d65643f6e8b89453c3e9bbedf26cb6d916fcf03c363818134bdd8e99_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/de626da7d65643f6e8b89453c3e9bbedf26cb6d916fcf03c363818134bdd8e99_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/de626da7d65643f6e8b89453c3e9bbedf26cb6d916fcf03c363818134bdd8e99.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1641983001,
+                "link": "https://api.gog.com/products/1641983001",
+                "expanded_link": "https://api.gog.com/products/1641983001"
+            },
+            {
+                "id": 2053954651,
+                "link": "https://api.gog.com/products/2053954651",
+                "expanded_link": "https://api.gog.com/products/2053954651"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1641983001,2053954651",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1641983001,2053954651"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 29,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "29.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        },
+        {
+            "name": "Cyberpunk",
+            "slug": "cyberpunk",
+            "name_en": "Cyberpunk"
+        },
+        {
+            "name": "CRPG",
+            "slug": "crpg",
+            "name_en": "CRPG"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 21,
+        "positive_review_count": 16,
+        "positive_percentage": 76.19,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 21,
+        "reviews_with_rating": 21,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

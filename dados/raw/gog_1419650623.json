@@ -1,0 +1,172 @@
+{
+    "id": 1419650623,
+    "title": "Chicken Journey",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/chicken_journey",
+    "slug": "chicken_journey",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "nl": "nederlands",
+        "pl": "polski",
+        "pt": "português",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/chicken_journey",
+        "product_card": "https://www.gog.com/game/chicken_journey",
+        "support": "https://www.gog.com/support/chicken_journey",
+        "forum": "https://www.gog.com/forum/chicken_journey"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-10-01T18:00:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/8495b96c7fdc247f76d6bc3e81a6a41fb84848163e363b100f138f96f44433a7.jpg",
+        "logo": "//images-1.gog-statics.com/bebef510ceea3d99bedb6b17c9dbb3a350ffe5cfcfc2951fc67e84c8110acd16_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/bebef510ceea3d99bedb6b17c9dbb3a350ffe5cfcfc2951fc67e84c8110acd16_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/ec8cdb31f27ca5bf5271d0ce3966c28d92948d93358550ca8c5347b72efd4cae_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/ec8cdb31f27ca5bf5271d0ce3966c28d92948d93358550ca8c5347b72efd4cae_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/ec8cdb31f27ca5bf5271d0ce3966c28d92948d93358550ca8c5347b72efd4cae_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/ec8cdb31f27ca5bf5271d0ce3966c28d92948d93358550ca8c5347b72efd4cae_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/ec8cdb31f27ca5bf5271d0ce3966c28d92948d93358550ca8c5347b72efd4cae.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2044298043,
+                "link": "https://api.gog.com/products/2044298043",
+                "expanded_link": "https://api.gog.com/products/2044298043"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2044298043",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2044298043"
+    },
+    "price": {
+        "final": "R$ 32,99",
+        "base": "R$ 32,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "32.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Nature",
+            "slug": "nature",
+            "name_en": "Nature"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 0,
+        "positive_review_count": 0,
+        "positive_percentage": null,
+        "average_rating": 5.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 0,
+        "reviews_with_rating": 0,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "sem_avaliacoes"
+    }
+}

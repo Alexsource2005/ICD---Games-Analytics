@@ -48,13 +48,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 128,98",
+        "final": "R$ 25,79",
         "base": "R$ 128,98",
-        "discount": null,
+        "discount": "-80%",
         "finalMoney": {
-            "amount": "128.98",
+            "amount": "25.79",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "103.19"
         },
         "baseMoney": {
             "amount": "128.98",
@@ -126,15 +126,15 @@
         }
     ],
     "gog_reviews": {
-        "review_count": 677,
-        "positive_review_count": null,
-        "positive_percentage": null,
+        "review_count": 679,
+        "positive_review_count": 580,
+        "positive_percentage": 85.42,
         "average_rating": 4.3,
         "positive_threshold_stars": 3,
-        "reviews_collected": 676,
-        "reviews_with_rating": 676,
-        "all_reviews_collected": false,
+        "reviews_collected": 679,
+        "reviews_with_rating": 679,
+        "all_reviews_collected": true,
         "source": "GOG reviews API",
-        "status": "dados_agregados_disponiveis_percentual_indisponivel"
+        "status": "calculado_com_todas_as_reviews"
     }
 }

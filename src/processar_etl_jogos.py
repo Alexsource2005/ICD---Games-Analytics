@@ -3,9 +3,14 @@ import os
 import re
 import pandas as pd
 
-os.makedirs("dados/processed", exist_ok=True)
+DIRETORIO_SRC = os.path.dirname(os.path.abspath(__file__))
+PASTA_RAIZ = os.path.dirname(DIRETORIO_SRC)
+DIRETORIO_DADOS = os.path.join(PASTA_RAIZ, "dados", "raw")
+DIRETORIO_PROCESSED = os.path.join(PASTA_RAIZ, "dados", "processed")
 
-pasta_raw = "dados/raw"
+os.makedirs(DIRETORIO_PROCESSED, exist_ok=True)
+
+pasta_raw = DIRETORIO_DADOS
 jogos_consolidados = {}
 
 MESES = {
@@ -692,7 +697,7 @@ df["Nota Média GOG"] = pd.to_numeric(df["Nota Média GOG"], errors="coerce").as
 
 df = df.sort_values(by="Jogo", key=lambda col: col.str.lower()).reset_index(drop=True)
 
-caminho_csv = "dados/processed/tabela_comparativa_jogos.csv"
+caminho_csv = os.path.join(DIRETORIO_DADOS, "tabela_comparativa_jogos.csv")
 df.to_csv(caminho_csv, index=False, encoding="utf-8-sig")
 
 print(f"\n🎉 Tabela criada com sucesso com {len(df)} jogos únicos! Guardada em: {caminho_csv}")

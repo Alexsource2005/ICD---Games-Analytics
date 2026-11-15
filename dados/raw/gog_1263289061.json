@@ -1,0 +1,165 @@
+{
+    "id": 1263289061,
+    "title": "Nantucket",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/nantucket",
+    "slug": "nantucket",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/nantucket",
+        "product_card": "https://www.gog.com/game/nantucket",
+        "support": "https://www.gog.com/support/nantucket",
+        "forum": "https://www.gog.com/forum/nantucket"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-07-19T14:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/a65966e28044632517c7486b67a0a5559cab10603f185b76e84745a7f95d6f19.jpg",
+        "logo": "//images-4.gog-statics.com/74786cb80e3c77b67a432e259731e09e6fa80220e4d889c1ef35f4e5d5544304_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/74786cb80e3c77b67a432e259731e09e6fa80220e4d889c1ef35f4e5d5544304_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/71196871bb2e9ab2ea394ebd4e8abf4018bebbd391d6432bdedbb695d545c6e6_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/71196871bb2e9ab2ea394ebd4e8abf4018bebbd391d6432bdedbb695d545c6e6_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/71196871bb2e9ab2ea394ebd4e8abf4018bebbd391d6432bdedbb695d545c6e6_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/71196871bb2e9ab2ea394ebd4e8abf4018bebbd391d6432bdedbb695d545c6e6_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/71196871bb2e9ab2ea394ebd4e8abf4018bebbd391d6432bdedbb695d545c6e6.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1198445554,
+                "link": "https://api.gog.com/products/1198445554",
+                "expanded_link": "https://api.gog.com/products/1198445554"
+            },
+            {
+                "id": 1656848136,
+                "link": "https://api.gog.com/products/1656848136",
+                "expanded_link": "https://api.gog.com/products/1656848136"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1198445554,1656848136",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1198445554,1656848136"
+    },
+    "price": {
+        "final": "R$ 10,49",
+        "base": "R$ 34,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "10.49",
+            "currency": "BRL",
+            "discount": "24.50"
+        },
+        "baseMoney": {
+            "amount": "34.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Choose Your Own Adventure",
+            "slug": "choose-your-own-adventure",
+            "name_en": "Choose Your Own Adventure"
+        },
+        {
+            "name": "Board Game",
+            "slug": "board-game",
+            "name_en": "Board Game"
+        },
+        {
+            "name": "Pirates",
+            "slug": "pirates",
+            "name_en": "Pirates"
+        },
+        {
+            "name": "Naval",
+            "slug": "naval",
+            "name_en": "Naval"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 31,
+        "positive_review_count": 21,
+        "positive_percentage": 67.74,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 31,
+        "reviews_with_rating": 31,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

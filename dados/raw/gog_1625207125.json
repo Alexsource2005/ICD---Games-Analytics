@@ -1,0 +1,170 @@
+{
+    "id": 1625207125,
+    "title": "Caves of Qud",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/caves_of_qud",
+    "slug": "caves_of_qud",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/caves_of_qud",
+        "product_card": "https://www.gog.com/game/caves_of_qud",
+        "support": "https://www.gog.com/support/caves_of_qud",
+        "forum": "https://www.gog.com/forum/caves_of_qud"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-07-10T17:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/e080fc30957196731d2e299c11ef8cb2776b166e5e88a2bcb6425af0449ee5a3.jpg",
+        "logo": "//images-2.gog-statics.com/423d183ed9056b1640c05a01adffdac2e1b2a4fa874229cb7b2b921e1873e2ae_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/423d183ed9056b1640c05a01adffdac2e1b2a4fa874229cb7b2b921e1873e2ae_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/aa1de7a8aa4df557cc136d2d4373fbc3ffd8af3c896b0bc57a9c3ad35c86e644_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/aa1de7a8aa4df557cc136d2d4373fbc3ffd8af3c896b0bc57a9c3ad35c86e644_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/aa1de7a8aa4df557cc136d2d4373fbc3ffd8af3c896b0bc57a9c3ad35c86e644_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/aa1de7a8aa4df557cc136d2d4373fbc3ffd8af3c896b0bc57a9c3ad35c86e644_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/aa1de7a8aa4df557cc136d2d4373fbc3ffd8af3c896b0bc57a9c3ad35c86e644.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1285962905,
+                "link": "https://api.gog.com/products/1285962905",
+                "expanded_link": "https://api.gog.com/products/1285962905"
+            },
+            {
+                "id": 1816209907,
+                "link": "https://api.gog.com/products/1816209907",
+                "expanded_link": "https://api.gog.com/products/1816209907"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1285962905,1816209907",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1285962905,1816209907"
+    },
+    "price": {
+        "final": "R$ 67,99",
+        "base": "R$ 84,99",
+        "discount": "-20%",
+        "finalMoney": {
+            "amount": "67.99",
+            "currency": "BRL",
+            "discount": "17.00"
+        },
+        "baseMoney": {
+            "amount": "84.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "LGBTQ+",
+            "slug": "lgbtq-plus",
+            "name_en": "LGBTQ+"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 144,
+        "positive_review_count": 122,
+        "positive_percentage": 84.72,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 144,
+        "reviews_with_rating": 144,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

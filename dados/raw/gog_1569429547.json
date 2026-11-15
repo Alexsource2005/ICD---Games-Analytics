@@ -1,0 +1,152 @@
+{
+    "id": 1569429547,
+    "title": "Black Mirror",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/black_mirror",
+    "slug": "black_mirror",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/black_mirror",
+        "product_card": "https://www.gog.com/game/black_mirror",
+        "support": "https://www.gog.com/support/black_mirror",
+        "forum": "https://www.gog.com/forum/black_mirror_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-11-28T18:59:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/a410342d219566d75ec8ba3e56c87b89e55052826fb33af6d555f5d0419b6dba.jpg",
+        "logo": "//images-4.gog-statics.com/05ec7bfca2179f0eb6e58b2bc65827967320aeacdbfc064ec87cdbb79fcdcec3_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/05ec7bfca2179f0eb6e58b2bc65827967320aeacdbfc064ec87cdbb79fcdcec3_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/24e1688e3221abc8515d1a5f6559b6f725146ef646d10576f53b16dc6b0560a9_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/24e1688e3221abc8515d1a5f6559b6f725146ef646d10576f53b16dc6b0560a9_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/24e1688e3221abc8515d1a5f6559b6f725146ef646d10576f53b16dc6b0560a9_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/24e1688e3221abc8515d1a5f6559b6f725146ef646d10576f53b16dc6b0560a9_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/24e1688e3221abc8515d1a5f6559b6f725146ef646d10576f53b16dc6b0560a9.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2059261950,
+                "link": "https://api.gog.com/products/2059261950",
+                "expanded_link": "https://api.gog.com/products/2059261950"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2059261950",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2059261950"
+    },
+    "price": {
+        "final": "R$ 55,99",
+        "base": "R$ 55,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "55.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "55.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        },
+        {
+            "name": "Lovecraftian",
+            "slug": "lovecraftian",
+            "name_en": "Lovecraftian"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 36,
+        "positive_review_count": 8,
+        "positive_percentage": 22.22,
+        "average_rating": 2.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 36,
+        "reviews_with_rating": 36,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

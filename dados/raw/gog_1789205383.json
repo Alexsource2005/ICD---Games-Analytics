@@ -46,13 +46,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 3,29",
+        "final": "R$ 32,99",
         "base": "R$ 32,99",
-        "discount": "-90%",
+        "discount": null,
         "finalMoney": {
-            "amount": "3.29",
+            "amount": "32.99",
             "currency": "BRL",
-            "discount": "29.70"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "32.99",
@@ -78,40 +78,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 26,
-        "positive_review_count": 20,
-        "positive_percentage": 76.92,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 26,
-        "reviews_with_rating": 26,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -136,5 +102,17 @@
             "slug": "platformer",
             "name_en": "Platformer"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 26,
+        "positive_review_count": 20,
+        "positive_percentage": 76.92,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 26,
+        "reviews_with_rating": 26,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

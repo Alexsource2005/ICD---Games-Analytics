@@ -1,0 +1,150 @@
+{
+    "id": 1207666743,
+    "title": "Lovely Planet",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/lovely_planet",
+    "slug": "lovely_planet",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/lovely_planet",
+        "product_card": "https://www.gog.com/game/lovely_planet",
+        "support": "https://www.gog.com/support/lovely_planet",
+        "forum": "https://www.gog.com/forum/lovely_planet"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": null,
+    "images": {
+        "background": "//images-2.gog-statics.com/23770fa4db61cdfc661d95f97a062a84782332062e428087a4d5deb08805d02b.jpg",
+        "logo": "//images-3.gog-statics.com/3d3ea0dfdd4aa1a3d5f1fd24d0fba20828733a6127e848e7365afd878bd21ab3_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/3d3ea0dfdd4aa1a3d5f1fd24d0fba20828733a6127e848e7365afd878bd21ab3_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/d45bf640c8dac42c5db6a89519fe7f40192843c8ba4859143f71dc7c0de22c12_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/d45bf640c8dac42c5db6a89519fe7f40192843c8ba4859143f71dc7c0de22c12_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/d45bf640c8dac42c5db6a89519fe7f40192843c8ba4859143f71dc7c0de22c12_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/d45bf640c8dac42c5db6a89519fe7f40192843c8ba4859143f71dc7c0de22c12_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/d45bf640c8dac42c5db6a89519fe7f40192843c8ba4859143f71dc7c0de22c12.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1740462583,
+                "link": "https://api.gog.com/products/1740462583",
+                "expanded_link": "https://api.gog.com/products/1740462583"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1740462583",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1740462583"
+    },
+    "price": {
+        "final": "R$ 1,99",
+        "base": "R$ 9,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "1.99",
+            "currency": "BRL",
+            "discount": "8.00"
+        },
+        "baseMoney": {
+            "amount": "9.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        },
+        {
+            "name": "FPP",
+            "slug": "fpp",
+            "name_en": "FPP"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "FPS",
+            "slug": "fps",
+            "name_en": "FPS"
+        },
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 16,
+        "positive_review_count": 10,
+        "positive_percentage": 62.5,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 16,
+        "reviews_with_rating": 16,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

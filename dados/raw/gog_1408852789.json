@@ -1,0 +1,155 @@
+{
+    "id": 1408852789,
+    "title": "Pyre",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/pyre",
+    "slug": "pyre",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/pyre",
+        "product_card": "https://www.gog.com/game/pyre",
+        "support": "https://www.gog.com/support/pyre",
+        "forum": "https://www.gog.com/forum/pyre"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-03-06T14:55:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/b2e0e58d683998d0b0766e9fe76efeef75c3d1b62bea3a0a148c33a287136842.jpg",
+        "logo": "//images-2.gog-statics.com/c205a62b2d24dddb2a3ef812ee0eab28df842b279864b8e36039cbdd49f4680f_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/c205a62b2d24dddb2a3ef812ee0eab28df842b279864b8e36039cbdd49f4680f_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/00f69c65bf0022e40cac57c8a3ad75f296731530a01ee1b26e2e3d05c019568b_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/00f69c65bf0022e40cac57c8a3ad75f296731530a01ee1b26e2e3d05c019568b_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/00f69c65bf0022e40cac57c8a3ad75f296731530a01ee1b26e2e3d05c019568b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/00f69c65bf0022e40cac57c8a3ad75f296731530a01ee1b26e2e3d05c019568b_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/00f69c65bf0022e40cac57c8a3ad75f296731530a01ee1b26e2e3d05c019568b.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1736094900,
+                "link": "https://api.gog.com/products/1736094900",
+                "expanded_link": "https://api.gog.com/products/1736094900"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1736094900",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1736094900"
+    },
+    "price": {
+        "final": "R$ 59,99",
+        "base": "R$ 59,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "59.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "Local Multiplayer",
+            "slug": "local-multiplayer",
+            "name_en": "Local Multiplayer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 60,
+        "positive_review_count": 45,
+        "positive_percentage": 75.0,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 60,
+        "reviews_with_rating": 60,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

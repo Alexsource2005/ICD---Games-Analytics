@@ -1,0 +1,130 @@
+{
+    "id": 1621938862,
+    "title": "Stellar Monarch",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/stellar_monarch",
+    "slug": "stellar_monarch",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/stellar_monarch",
+        "product_card": "https://www.gog.com/game/stellar_monarch",
+        "support": "https://www.gog.com/support/stellar_monarch",
+        "forum": "https://www.gog.com/forum/stellar_monarch"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-04-04T14:45:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/0cc3919f4a7267616bdf35ff2dcfdddd3eb7f858c3952d5b675cea9468680200.jpg",
+        "logo": "//images-1.gog-statics.com/6609898bf91af3a414c255d3a1a45a6838b4dc30243eda276d4730c7d45f80cf_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/6609898bf91af3a414c255d3a1a45a6838b4dc30243eda276d4730c7d45f80cf_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/e815920c64a38d7abcadc80e35d3654ab5be6c2812343530a58d502dbd2e9672_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/e815920c64a38d7abcadc80e35d3654ab5be6c2812343530a58d502dbd2e9672_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/e815920c64a38d7abcadc80e35d3654ab5be6c2812343530a58d502dbd2e9672_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/e815920c64a38d7abcadc80e35d3654ab5be6c2812343530a58d502dbd2e9672_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/e815920c64a38d7abcadc80e35d3654ab5be6c2812343530a58d502dbd2e9672.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1170024679,
+                "link": "https://api.gog.com/products/1170024679",
+                "expanded_link": "https://api.gog.com/products/1170024679"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1170024679",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1170024679"
+    },
+    "price": {
+        "final": "R$ 46,99",
+        "base": "R$ 46,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "46.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "46.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Grand Strategy",
+            "slug": "grand-strategy",
+            "name_en": "Grand Strategy"
+        },
+        {
+            "name": "Politics",
+            "slug": "politics",
+            "name_en": "Politics"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 1,
+        "positive_percentage": 25.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

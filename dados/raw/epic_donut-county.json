@@ -1,0 +1,453 @@
+{
+    "pageTheme": {
+        "preferredMode": "light",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#fff503"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#fff503"
+        }
+    },
+    "namespace": "kestrel",
+    "_title": "Donut County",
+    "regionBlock": "",
+    "productName": "Donut County",
+    "_urlPattern": "/pt-BR/productv2/donut-county",
+    "_slug": "donut-county",
+    "_activeDate": "2018-12-10T21:52:05.354Z",
+    "lastModified": "2019-01-08T16:02:49.124Z",
+    "_locale": "pt-BR",
+    "_id": "17dafd0e-79e9-487b-97c8-0e386dfdf075",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "pageTheme": {
+                "preferredMode": "light",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#fff503"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#fff503"
+                }
+            },
+            "namespace": "kestrel",
+            "_title": "início",
+            "regionBlock": "",
+            "productName": "Donut County",
+            "_urlPattern": "/pt-BR/productv2/donut-county/home",
+            "_slug": "home",
+            "_activeDate": "2018-12-10T21:54:31.853Z",
+            "lastModified": "2019-01-16T18:33:52.750Z",
+            "_locale": "pt-BR",
+            "_id": "ed169263-6fdf-478b-bbde-9b77f9861ccd",
+            "_templateName": "productDetail",
+            "offer": {
+                "_type": "Diesel Offer",
+                "namespace": "kestrel",
+                "id": "2ae91a1e97f848f7bd51c2cfbec61a0e",
+                "hasOffer": true
+            },
+            "item": {
+                "catalogId": "",
+                "appName": "",
+                "_type": "Diesel Product Item",
+                "hasItem": false,
+                "namespace": ""
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/donutcounty",
+                    "_type": "Diesel Social Links",
+                    "title": "Siga Donut County"
+                },
+                "requirements": {
+                    "languages": [
+                        "Inglês, Italiano, Espanhol (Espanha), Espanhol (América Latina), Japonês, Chinês Simplificado, Francês, Alemão, Coreano, Polonês, Português (Brasil), Russo"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "SO",
+                                    "minimum": "Windows 7 (64 bits)",
+                                    "recommended": "Windows 10 (64 bits)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core2 Duo E8400",
+                                    "recommended": "Intel Core i3-4170 ou superior"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "2 GB de RAM",
+                                    "recommended": "4 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de Vídeo",
+                                    "minimum": "Radeon HD 3870",
+                                    "recommended": "Nvidia GeForce GT 640 ou superior"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "DirectX",
+                                    "minimum": "Versão 9.0c",
+                                    "recommended": "Versão 11"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "500 MB de espaço disponível",
+                                    "recommended": "1 GB de espaço disponível"
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Mac",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "SO",
+                                    "minimum": "Mac OS X 10.9+ (Mavericks) (64 bits)",
+                                    "recommended": "Mac OS X 10.10+ (Yosemite) (64 bits)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core2 Duo E8400",
+                                    "recommended": "Intel Core i3-4170 ou superior"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "2 GB de RAM",
+                                    "recommended": "4 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de Vídeo",
+                                    "minimum": "Radeon HD 3870",
+                                    "recommended": "Nvidia GeForce GT 640 ou superior"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "200 MB de espaço disponível",
+                                    "recommended": "1 GB de espaço disponível"
+                                }
+                            ]
+                        }
+                    ],
+                    "legalTags": [
+                        {
+                            "countryCodes": "KR",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/all-100x117-e54ab0a1b952.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "전체이용가\t"
+                        },
+                        {
+                            "countryCodes": "DE",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fdonut-county%2Fhome%2FGermanSuggestedRating_6-390x450-c061666ea1c8af69a88276648a8e989339cbaa5d.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "SUGGESTED RATING"
+                        },
+                        {
+                            "countryCodes": "US,CA",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FESRB_DonutCounty_E-842x404-2c70939f05ca108a1ef03c26f70eade423c1b848.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "EVERYONE"
+                        }
+                    ],
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© 2019 Labyrinth Mint, LLC. Desenvolvido por Ben Esposito. Publicado por Annapurna Interactive Todos os direitos reservados.",
+                    "privacyPolicyLink": {
+                        "src": "http://annapurna.pictures/interactive/privacypolicy.html",
+                        "_type": "Diesel Link",
+                        "title": "Annapurna Privacy Policy"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FEpic_DonutCounty_PortraitPromo-1280x1420-dda4bce4c7ce88605430a037bea6d50bf67aa00c.jpg",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Ben Esposito",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Annapurna Interactive",
+                    "description": "Donut County é um jogo de enigmas de física baseado em uma história no qual você joga como um buraco no chão que está sempre crescendo. Conheça personagens fofos, roube seu lixo e jogue-os no buraco.\n\nOnde tem lixo tem luxo\nGuaxinins tomaram conta de Donut County com buracos ladrões de lixo controlados remotamente.  Você joga como BK, um guaxinim condutor de buracos que engole seus amigos e suas casas para receber prêmios idiotas. \n\nQuando BK cai em um de seus próprio buracos, ele é confrontado por sua melhor amiga, Mira, e pelos residentes de Donut County, que estão presos a 999 pés no subsolo… e estão querendo respostas!",
+                    "title": "Donut County",
+                    "developerLogo": {
+                        "_type": "Diesel Image"
+                    }
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FDonutCounty_LogoWhite_Epic-614x307-3433c26475686071d898a36299d1ced9b16c93d7.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FEpic_DonutCounty_PortraitPromo-1280x1420-dda4bce4c7ce88605430a037bea6d50bf67aa00c.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FEpic_DonutCounty_PrimaryPromo-2580x1450-d6accfe76f065714aad0d6a83d5968264d44e032.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "epicStillDurationSeconds": 2,
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/1d35a4a377694b6e861f6b5532a1925f/1d35a4a377694b6e861f6b5532a1925f.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1c-00-1920x1080-f444a56cee41.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"baa0e20b36524e64a0be03f178d8e04a\"\n    },\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/8fab9af9c6954dfdb58baf29dcbc3581/8fab9af9c6954dfdb58baf29dcbc3581.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1c-00-1920x1080-f444a56cee41.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"02a467596c3c4a308e86f52bfa514238\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/fef8c037116c47e58d115410dade3cdf/fef8c037116c47e58d115410dade3cdf.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1c-00-1920x1080-f444a56cee41.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"a5d1a7f62a594cac8d27478f3937d5f3\"\n    }\n  ]\n}",
+                                "epicStillType": "PREPEND",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "title": "Donut County Trailer",
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-01-1920x1080-fe234065c83f.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-02-1920x1080-c848664540b6.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-03-1920x1080-4f54f524641e.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-04-1920x1080-7e2b163474c5.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-05-1920x1080-f912212414ce.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions"
+                },
+                "meta": {
+                    "releaseDate": "2018-08-28T12:00:00.000Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Annapurna Interactive"
+                    ],
+                    "developer": [
+                        "Ben Esposito"
+                    ],
+                    "platform": [
+                        "Windows",
+                        "Mac"
+                    ],
+                    "tags": [
+                        "INDIE",
+                        "NARRATION",
+                        "PUZZLE"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "productSections": [
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "GALLERY",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "Donut County"
+            },
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "theme": {
+                "buttonPrimaryBg": "#0C76E9",
+                "customPrimaryBg": "#FFFFFF",
+                "_type": "Diesel Theme",
+                "colorScheme": "light"
+            },
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-02-1920x1080-c848664540b6.jpg",
+                "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-01-1920x1080-fe234065c83f.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FDonutCounty_LogoWhite_Epic-614x307-3433c26475686071d898a36299d1ced9b16c93d7.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FEpic_DonutCounty_PrimaryPromo-2580x1450-d6accfe76f065714aad0d6a83d5968264d44e032.jpg",
+                "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-05-1920x1080-f912212414ce.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FESRB_DonutCounty_E-842x404-2c70939f05ca108a1ef03c26f70eade423c1b848.png",
+                "https://cdn2.unrealengine.com/all-100x117-e54ab0a1b952.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fkestrel%2FEpic_DonutCounty_PortraitPromo-1280x1420-dda4bce4c7ce88605430a037bea6d50bf67aa00c.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fdonut-county%2Fhome%2FGermanSuggestedRating_6-390x450-c061666ea1c8af69a88276648a8e989339cbaa5d.png",
+                "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-04-1920x1080-7e2b163474c5.jpg",
+                "https://cdn2.unrealengine.com/egs-donutcounty-benesposito-g1a-03-1920x1080-4f54f524641e.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 3499,
+            "originalPrice": 3499,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 34,99",
+                "discountPrice": "R$ 34,99",
+                "intermediatePrice": "R$ 34,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Donut County",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": null,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "kestrel",
+        "page_slug": "donut-county",
+        "source": "Epic Games Store RatingsPolls",
+        "status": "nota_nao_disponivel"
+    }
+}

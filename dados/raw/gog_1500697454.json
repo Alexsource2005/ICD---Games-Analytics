@@ -143,100 +143,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "War",
-            "slug": "war"
-        },
-        {
-            "name": "Tactical RPG",
-            "slug": "tactical-rpg"
-        },
-        {
-            "name": "Grand Strategy",
-            "slug": "grand-strategy"
-        },
-        {
-            "name": "4X",
-            "slug": "four-x"
-        },
-        {
-            "name": "Auto Battler",
-            "slug": "auto-battler"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 34,
-        "positive_review_count": 25,
-        "positive_percentage": 73.53,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 34,
-        "reviews_with_rating": 34,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -335,5 +241,17 @@
             "slug": "auto-battler",
             "name_en": "Auto Battler"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 34,
+        "positive_review_count": 25,
+        "positive_percentage": 73.53,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 34,
+        "reviews_with_rating": 34,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -1,0 +1,141 @@
+{
+    "id": 1908505665,
+    "title": "Tokyo Xanadu eX+",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/tokyo_xanadu_ex",
+    "slug": "tokyo_xanadu_ex",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/tokyo_xanadu_ex",
+        "product_card": "https://www.gog.com/game/tokyo_xanadu_ex",
+        "support": "https://www.gog.com/support/tokyo_xanadu_ex",
+        "forum": "https://www.gog.com/forum/tokyo_xanadu_ex"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-04-05T14:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/fd926b7f13597c058aaf157286e92d7c86b186bce5f70de9eeff918811293ac5.jpg",
+        "logo": "//images-4.gog-statics.com/fffd87a40b8374509c17c39aa506b7c05445916ffcb36b021989448c83f6c51b_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/fffd87a40b8374509c17c39aa506b7c05445916ffcb36b021989448c83f6c51b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/1ee478d1cf3f5ef204eb213c5b5f753874412b0a38548428b0db036a0f85877f_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/1ee478d1cf3f5ef204eb213c5b5f753874412b0a38548428b0db036a0f85877f_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/1ee478d1cf3f5ef204eb213c5b5f753874412b0a38548428b0db036a0f85877f_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/1ee478d1cf3f5ef204eb213c5b5f753874412b0a38548428b0db036a0f85877f_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/1ee478d1cf3f5ef204eb213c5b5f753874412b0a38548428b0db036a0f85877f.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1135473427,
+                "link": "https://api.gog.com/products/1135473427",
+                "expanded_link": "https://api.gog.com/products/1135473427"
+            },
+            {
+                "id": 1565811574,
+                "link": "https://api.gog.com/products/1565811574",
+                "expanded_link": "https://api.gog.com/products/1565811574"
+            },
+            {
+                "id": 2124623030,
+                "link": "https://api.gog.com/products/2124623030",
+                "expanded_link": "https://api.gog.com/products/2124623030"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1135473427,1565811574,2124623030",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1135473427,1565811574,2124623030"
+    },
+    "price": {
+        "final": "R$ 109,99",
+        "base": "R$ 109,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "109.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "109.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 41,
+        "positive_review_count": 29,
+        "positive_percentage": 70.73,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 41,
+        "reviews_with_rating": 41,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

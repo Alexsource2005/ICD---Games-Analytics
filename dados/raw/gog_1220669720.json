@@ -1,0 +1,167 @@
+{
+    "id": 1220669720,
+    "title": "Good Company",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/good_company",
+    "slug": "good_company",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/good_company",
+        "product_card": "https://www.gog.com/game/good_company",
+        "support": "https://www.gog.com/support/good_company",
+        "forum": "https://www.gog.com/forum/good_company"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-03-31T17:52:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/13a39bdec0580f0520a0c9a1ba3d09bf2e422ee3ff665bff09467cd1185acc06.jpg",
+        "logo": "//images-4.gog-statics.com/793eb6a9a5809348f6009d2744bc190ea62bad0538ed67e7be97f97c87c8908d_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/793eb6a9a5809348f6009d2744bc190ea62bad0538ed67e7be97f97c87c8908d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/606d1b7d571d2d7033c00e1c4c88536d660f310036ef613b5c07bfd99e558acc_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/606d1b7d571d2d7033c00e1c4c88536d660f310036ef613b5c07bfd99e558acc_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/606d1b7d571d2d7033c00e1c4c88536d660f310036ef613b5c07bfd99e558acc_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/606d1b7d571d2d7033c00e1c4c88536d660f310036ef613b5c07bfd99e558acc_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/606d1b7d571d2d7033c00e1c4c88536d660f310036ef613b5c07bfd99e558acc.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1547436822,
+                "link": "https://api.gog.com/products/1547436822",
+                "expanded_link": "https://api.gog.com/products/1547436822"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1547436822",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1547436822"
+    },
+    "price": {
+        "final": "R$ 28,49",
+        "base": "R$ 47,49",
+        "discount": "-40%",
+        "finalMoney": {
+            "amount": "28.49",
+            "currency": "BRL",
+            "discount": "19.00"
+        },
+        "baseMoney": {
+            "amount": "47.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Cartoony",
+            "slug": "cartoony",
+            "name_en": "Cartoony"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Robots",
+            "slug": "robots",
+            "name_en": "Robots"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 3,
+        "positive_percentage": 33.33,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

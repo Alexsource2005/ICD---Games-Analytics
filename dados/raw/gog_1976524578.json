@@ -1,0 +1,160 @@
+{
+    "id": 1976524578,
+    "title": "The Companion",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_companion",
+    "slug": "the_companion",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pt": "português",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_companion",
+        "product_card": "https://www.gog.com/game/the_companion",
+        "support": "https://www.gog.com/support/the_companion",
+        "forum": "https://www.gog.com/forum/the_companion"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-12-22T14:29:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/33514d59d8fd7a9ed3fa3cf08ca55a1965a619397381307b21ce0464fe714ca9.jpg",
+        "logo": "//images-4.gog-statics.com/5a1de78f828c26dba06177dbf2ed1bda2e5e9b0912a92383a3947e656f54c337_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/5a1de78f828c26dba06177dbf2ed1bda2e5e9b0912a92383a3947e656f54c337_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/a3492d910e3faf052c751336c4d66e053829ada0e671407cd456b224c068ed9c_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/a3492d910e3faf052c751336c4d66e053829ada0e671407cd456b224c068ed9c_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/a3492d910e3faf052c751336c4d66e053829ada0e671407cd456b224c068ed9c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/a3492d910e3faf052c751336c4d66e053829ada0e671407cd456b224c068ed9c_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/a3492d910e3faf052c751336c4d66e053829ada0e671407cd456b224c068ed9c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1240186917,
+                "link": "https://api.gog.com/products/1240186917",
+                "expanded_link": "https://api.gog.com/products/1240186917"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1240186917",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1240186917"
+    },
+    "price": {
+        "final": "R$ 3,09",
+        "base": "R$ 20,69",
+        "discount": "-85%",
+        "finalMoney": {
+            "amount": "3.09",
+            "currency": "BRL",
+            "discount": "17.60"
+        },
+        "baseMoney": {
+            "amount": "20.69",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Third Person",
+            "slug": "third-person",
+            "name_en": "Third Person"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Surreal",
+            "slug": "surreal",
+            "name_en": "Surreal"
+        },
+        {
+            "name": "Walking Simulator",
+            "slug": "walking-simulator",
+            "name_en": "Walking Simulator"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 7,
+        "positive_percentage": 77.78,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

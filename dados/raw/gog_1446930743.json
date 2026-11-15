@@ -1,0 +1,193 @@
+{
+    "id": 1446930743,
+    "title": "Foundation",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/foundation",
+    "slug": "foundation",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/foundation",
+        "product_card": "https://www.gog.com/game/foundation",
+        "support": "https://www.gog.com/support/foundation",
+        "forum": "https://www.gog.com/forum/foundation"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-02-01T15:45:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/4ca40e897bd681a5c7082aaee0388abe934fda8a66730d401fc1f4f8b9ff7008.jpg",
+        "logo": "//images-1.gog-statics.com/2a702d5296220e004df61c43f1ecee9dbddcda1c54a4f6826df37ef0e965318d_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/2a702d5296220e004df61c43f1ecee9dbddcda1c54a4f6826df37ef0e965318d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/ca709486f384b0826bcf000119a67d51048e100c08464966f83d1ecd008f8e9a_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/ca709486f384b0826bcf000119a67d51048e100c08464966f83d1ecd008f8e9a_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/ca709486f384b0826bcf000119a67d51048e100c08464966f83d1ecd008f8e9a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/ca709486f384b0826bcf000119a67d51048e100c08464966f83d1ecd008f8e9a_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/ca709486f384b0826bcf000119a67d51048e100c08464966f83d1ecd008f8e9a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1137605074,
+                "link": "https://api.gog.com/products/1137605074",
+                "expanded_link": "https://api.gog.com/products/1137605074"
+            },
+            {
+                "id": 1698981739,
+                "link": "https://api.gog.com/products/1698981739",
+                "expanded_link": "https://api.gog.com/products/1698981739"
+            },
+            {
+                "id": 1726888241,
+                "link": "https://api.gog.com/products/1726888241",
+                "expanded_link": "https://api.gog.com/products/1726888241"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1137605074,1698981739,1726888241",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1137605074,1698981739,1726888241"
+    },
+    "price": {
+        "final": "R$ 101,99",
+        "base": "R$ 101,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "101.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "101.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "RTS",
+            "slug": "rts",
+            "name_en": "RTS"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 197,
+        "positive_review_count": 145,
+        "positive_percentage": 73.6,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 197,
+        "reviews_with_rating": 197,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

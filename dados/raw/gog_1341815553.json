@@ -1,0 +1,128 @@
+{
+    "id": 1341815553,
+    "title": "WARTILE",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/wartile",
+    "slug": "wartile",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pt": "português",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/wartile",
+        "product_card": "https://www.gog.com/game/wartile",
+        "support": "https://www.gog.com/support/wartile",
+        "forum": "https://www.gog.com/forum/wartile"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-08-09T14:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/85e2b4473d46cb1c2a1473efd6295b943b58f8008faf9b3ca53b79326d7c482c.jpg",
+        "logo": "//images-2.gog-statics.com/c8d11df347cefb9d992cb9258a60f315be1fa348e142e66650c0f32295e1e292_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/c8d11df347cefb9d992cb9258a60f315be1fa348e142e66650c0f32295e1e292_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/15ef093385fb9c5d245b803cce984bf1c066d713109cdc38420e12db61204c5a_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/15ef093385fb9c5d245b803cce984bf1c066d713109cdc38420e12db61204c5a_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/15ef093385fb9c5d245b803cce984bf1c066d713109cdc38420e12db61204c5a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/15ef093385fb9c5d245b803cce984bf1c066d713109cdc38420e12db61204c5a_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/15ef093385fb9c5d245b803cce984bf1c066d713109cdc38420e12db61204c5a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1133254963,
+                "link": "https://api.gog.com/products/1133254963",
+                "expanded_link": "https://api.gog.com/products/1133254963"
+            },
+            {
+                "id": 1341342001,
+                "link": "https://api.gog.com/products/1341342001",
+                "expanded_link": "https://api.gog.com/products/1341342001"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1133254963,1341342001",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1133254963,1341342001"
+    },
+    "price": {
+        "final": "R$ 9,25",
+        "base": "R$ 36,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "9.25",
+            "currency": "BRL",
+            "discount": "27.74"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 23,
+        "positive_review_count": 14,
+        "positive_percentage": 60.87,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 23,
+        "reviews_with_rating": 23,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "WARTILE"
+}

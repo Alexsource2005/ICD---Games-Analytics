@@ -1,0 +1,160 @@
+{
+    "id": 1207666233,
+    "title": "Infested Planet",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/infested_planet",
+    "slug": "infested_planet",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/infested_planet",
+        "product_card": "https://www.gog.com/game/infested_planet",
+        "support": "https://www.gog.com/support/infested_planet",
+        "forum": "https://www.gog.com/forum/infested_planet"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-11-06T08:00:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/dc9fee548f5ffa6009ce6d6a1851b14312e52456a160775dbe1a3b1e8be96605.jpg",
+        "logo": "//images-2.gog-statics.com/36d52ae06322f4958e3b3b6401bab198048b738d515237d633503083261bca33_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/36d52ae06322f4958e3b3b6401bab198048b738d515237d633503083261bca33_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/4c0c3336dffe3bfbb6a31ee3cb01426b2015a1a3803bad349b098f3b4cc7aee1_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/4c0c3336dffe3bfbb6a31ee3cb01426b2015a1a3803bad349b098f3b4cc7aee1_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/4c0c3336dffe3bfbb6a31ee3cb01426b2015a1a3803bad349b098f3b4cc7aee1_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/4c0c3336dffe3bfbb6a31ee3cb01426b2015a1a3803bad349b098f3b4cc7aee1_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/4c0c3336dffe3bfbb6a31ee3cb01426b2015a1a3803bad349b098f3b4cc7aee1.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1405825704,
+                "link": "https://api.gog.com/products/1405825704",
+                "expanded_link": "https://api.gog.com/products/1405825704"
+            },
+            {
+                "id": 1429538479,
+                "link": "https://api.gog.com/products/1429538479",
+                "expanded_link": "https://api.gog.com/products/1429538479"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1405825704,1429538479",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1405825704,1429538479"
+    },
+    "price": {
+        "final": "R$ 9,49",
+        "base": "R$ 73,25",
+        "discount": "-87%",
+        "finalMoney": {
+            "amount": "9.49",
+            "currency": "BRL",
+            "discount": "63.76"
+        },
+        "baseMoney": {
+            "amount": "73.25",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "RTS",
+            "slug": "rts",
+            "name_en": "RTS"
+        },
+        {
+            "name": "Tower Defense",
+            "slug": "tower-defense",
+            "name_en": "Tower Defense"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 40,
+        "positive_review_count": 34,
+        "positive_percentage": 85.0,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 40,
+        "reviews_with_rating": 40,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -93,88 +93,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Crime",
-            "slug": "crime"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 43,
-        "positive_review_count": 37,
-        "positive_percentage": 86.05,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 43,
-        "reviews_with_rating": 43,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -259,5 +177,17 @@
             "slug": "crime",
             "name_en": "Crime"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 43,
+        "positive_review_count": 37,
+        "positive_percentage": 86.05,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 43,
+        "reviews_with_rating": 43,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

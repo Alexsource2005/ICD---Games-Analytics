@@ -69,68 +69,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "FPS",
-            "slug": "fps"
-        },
-        {
-            "name": "Shooter",
-            "slug": "shooter"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        },
-        {
-            "name": "Robots",
-            "slug": "robots"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 217,
-        "positive_review_count": 122,
-        "positive_percentage": 56.22,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 217,
-        "reviews_with_rating": 217,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -190,5 +128,17 @@
             "slug": "robots",
             "name_en": "Robots"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 217,
+        "positive_review_count": 122,
+        "positive_percentage": 56.22,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 217,
+        "reviews_with_rating": 217,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

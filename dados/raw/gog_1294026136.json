@@ -1,0 +1,145 @@
+{
+    "id": 1294026136,
+    "title": "Secrets of Grindea",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/secrets_of_grindea",
+    "slug": "secrets_of_grindea",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/secrets_of_grindea",
+        "product_card": "https://www.gog.com/game/secrets_of_grindea",
+        "support": "https://www.gog.com/support/secrets_of_grindea",
+        "forum": "https://www.gog.com/forum/secrets_of_grindea"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-02-29T18:55:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/d9b446b1b07ec37a2944b8a152faf0ad22e7e3137a380011a7a232d73c3a373d.jpg",
+        "logo": "//images-3.gog-statics.com/67ae968efa506cdc3b6d12226b77be8a58673cc7518c1ef37faaf9082936241f_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/67ae968efa506cdc3b6d12226b77be8a58673cc7518c1ef37faaf9082936241f_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/0a5b9c55e33687e698fb5d579a1f51ae625034e0e40d4f7cbc5177d0576417d8_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/0a5b9c55e33687e698fb5d579a1f51ae625034e0e40d4f7cbc5177d0576417d8_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/0a5b9c55e33687e698fb5d579a1f51ae625034e0e40d4f7cbc5177d0576417d8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/0a5b9c55e33687e698fb5d579a1f51ae625034e0e40d4f7cbc5177d0576417d8_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/0a5b9c55e33687e698fb5d579a1f51ae625034e0e40d4f7cbc5177d0576417d8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1872059737,
+                "link": "https://api.gog.com/products/1872059737",
+                "expanded_link": "https://api.gog.com/products/1872059737"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1872059737",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1872059737"
+    },
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 7,
+        "positive_percentage": 70.0,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

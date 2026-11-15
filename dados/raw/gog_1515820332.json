@@ -1,0 +1,156 @@
+{
+    "id": 1515820332,
+    "title": "Seers Isle",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/seers_isle",
+    "slug": "seers_isle",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "fr": "français"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/seers_isle",
+        "product_card": "https://www.gog.com/game/seers_isle",
+        "support": "https://www.gog.com/support/seers_isle",
+        "forum": "https://www.gog.com/forum/seers_isle"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-05-05T14:56:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/b8012ce77e38e79b668ed72bf2df3245c6d090129ec790c58b5c6d93413c1e93.jpg",
+        "logo": "//images-1.gog-statics.com/513704bf467599b0380257340cd92db34f4298b00118c6487b94ce7ce23f9521_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/513704bf467599b0380257340cd92db34f4298b00118c6487b94ce7ce23f9521_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/e3f0a980fe5909b6a0a6af34ce460faae30d5e6fec2ba1c5112781114fd8504d_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/e3f0a980fe5909b6a0a6af34ce460faae30d5e6fec2ba1c5112781114fd8504d_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/e3f0a980fe5909b6a0a6af34ce460faae30d5e6fec2ba1c5112781114fd8504d_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/e3f0a980fe5909b6a0a6af34ce460faae30d5e6fec2ba1c5112781114fd8504d_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/e3f0a980fe5909b6a0a6af34ce460faae30d5e6fec2ba1c5112781114fd8504d.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2003273486,
+                "link": "https://api.gog.com/products/2003273486",
+                "expanded_link": "https://api.gog.com/products/2003273486"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2003273486",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2003273486"
+    },
+    "price": {
+        "final": "R$ 13,35",
+        "base": "R$ 44,49",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "13.35",
+            "currency": "BRL",
+            "discount": "31.14"
+        },
+        "baseMoney": {
+            "amount": "44.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Narrative",
+            "slug": "narrative",
+            "name_en": "Narrative"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "Choose Your Own Adventure",
+            "slug": "choose-your-own-adventure",
+            "name_en": "Choose Your Own Adventure"
+        },
+        {
+            "name": "Mythology",
+            "slug": "mythology",
+            "name_en": "Mythology"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 3,
+        "positive_percentage": 60.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

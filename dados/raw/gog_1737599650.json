@@ -1,0 +1,152 @@
+{
+    "id": 1737599650,
+    "title": "Minotaur",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/minotaur",
+    "slug": "minotaur",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/minotaur",
+        "product_card": "https://www.gog.com/game/minotaur",
+        "support": "https://www.gog.com/support/minotaur",
+        "forum": "https://www.gog.com/forum/minotaur"
+    },
+    "in_development": {
+        "active": true,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-09-05T22:50:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/0ed0db045a7f6abd5f4cf0d8dd511f19907ef84b03bad96307f8440b953637e9.jpg",
+        "logo": "//images-2.gog-statics.com/41d71b5441a396ce540ec65491d1626d7679f1e4785c051ef522fc92f5ed3d5c_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/41d71b5441a396ce540ec65491d1626d7679f1e4785c051ef522fc92f5ed3d5c_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/94fcdbb04a273b2630db54762c2254dd33cf73e399c22956ed559e8adc0358fa_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/94fcdbb04a273b2630db54762c2254dd33cf73e399c22956ed559e8adc0358fa_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/94fcdbb04a273b2630db54762c2254dd33cf73e399c22956ed559e8adc0358fa_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/94fcdbb04a273b2630db54762c2254dd33cf73e399c22956ed559e8adc0358fa_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/94fcdbb04a273b2630db54762c2254dd33cf73e399c22956ed559e8adc0358fa.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1719504661,
+                "link": "https://api.gog.com/products/1719504661",
+                "expanded_link": "https://api.gog.com/products/1719504661"
+            },
+            {
+                "id": 1949131988,
+                "link": "https://api.gog.com/products/1949131988",
+                "expanded_link": "https://api.gog.com/products/1949131988"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1719504661,1949131988",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1719504661,1949131988"
+    },
+    "price": {
+        "final": "R$ 28,99",
+        "base": "R$ 28,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "28.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Cyberpunk",
+            "slug": "cyberpunk",
+            "name_en": "Cyberpunk"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 14,
+        "positive_review_count": 12,
+        "positive_percentage": 85.71,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 14,
+        "reviews_with_rating": 14,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

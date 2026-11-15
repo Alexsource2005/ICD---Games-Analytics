@@ -1,0 +1,696 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#E06119"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#E06119"
+        }
+    },
+    "namespace": "crab",
+    "_title": "satisfactory",
+    "regionBlock": "",
+    "productName": "Satisfactory",
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/satisfactory",
+    "_slug": "satisfactory",
+    "_activeDate": "2018-10-17T15:37:24.316Z",
+    "lastModified": "2019-07-19T20:46:43.438Z",
+    "_locale": "pt-BR",
+    "_id": "31bf7e76-a9b4-4cf6-886c-c725c7fa1cc6",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#E06119"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#E06119"
+                }
+            },
+            "namespace": "crab",
+            "_title": "Início",
+            "regionBlock": "",
+            "productName": "Satisfactory",
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/satisfactory/home",
+            "_slug": "home",
+            "_activeDate": "2018-10-17T15:37:54.669Z",
+            "lastModified": "2020-03-18T21:34:13.027Z",
+            "_locale": "pt-BR",
+            "_id": "f35588a4-58bd-432d-b8c0-46cb149ea821",
+            "_templateName": "productDetail",
+            "offer": {
+                "regionRestrictions": {
+                    "_type": "Store Region Filtering"
+                },
+                "_type": "Diesel Offer",
+                "namespace": "crab",
+                "id": "18fd3d95dbad44ee806ba5ce22203937",
+                "hasOffer": true
+            },
+            "item": {
+                "catalogId": "b915dfe8dcf74770841c82a4162dc954",
+                "appName": "Crab",
+                "_type": "Diesel Product Item",
+                "hasItem": true,
+                "namespace": "crab"
+            },
+            "data": {
+                "requirements": {
+                    "languages": [
+                        "ÁUDIO: inglês",
+                        "TEXTO: inglês, alemão, espanhol (Espanha), português (Brasil), francês, italiano, japonês, coreano, russo, chinês simplificado, chinês tradicional, polonês, ucraniano"
+                    ],
+                    "legalTags": [
+                        {
+                            "countryCodes": "DE",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FGermanSuggestedRating_12-390x450-813b1ae6cad0387fe59405148e3ba33b9132d348.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "CLASSIFICAÇÃO SUGERIDA"
+                        },
+                        {
+                            "countryCodes": "KR",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fsatisfactory%2Fhome%2F12-100x117-74b3593b07cb5a151c3fa0f01d486520d480f87d.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "12세이용가"
+                        },
+                        {
+                            "countryCodes": "US,CA",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FRP_FOR_T_M_AO-418x189-4ba77d5f23e69a80afd3f40f76edc78212db5fe4.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "Classificação etária pendente (Rating Pending) "
+                        }
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "Windows 10 ou mais recente (64 bits)",
+                                    "recommended": "Windows 11 ou mais recente (64 bits)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "i5-3570 4 Core de 3,4 GHz",
+                                    "recommended": "Ryzen 5 5600X ou i5-12400 ou desempenho equivalente, mínimo de 6 núcleos físicos"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "8 GB de RAM",
+                                    "recommended": "16 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "20 GB de espaço disponível",
+                                    "recommended": "20 GB SSD de espaço disponível"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "NVIDIA GTX 1650/GTX 1050-ti ou AMD RX 470/RX 570 ou desempenho e VRAM equivalentes",
+                                    "recommended": "NVIDIA RTX 2070 ou RX 5700, ou desempenho e VRAM equivalentes"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Windows – Outros",
+                                    "minimum": "Conexão com a internet necessária para o modo multijogador. ",
+                                    "recommended": ""
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Observações adicionais",
+                                    "minimum": "O jogo está em acesso antecipado e os requisitos mínimos podem mudar.",
+                                    "recommended": "O jogo está em acesso antecipado e os requisitos recomendados serão adicionados em breve"
+                                }
+                            ]
+                        }
+                    ],
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "productLinks": {
+                    "_type": "Diesel Product Lins",
+                    "links": [
+                        {
+                            "src": "https://youtu.be/W_lmP8jYVLs",
+                            "_type": "Diesel Link",
+                            "title": "Trailer"
+                        },
+                        {
+                            "src": "https://www.satisfactorygame.com/",
+                            "_type": "Diesel Link",
+                            "title": "Página inicial"
+                        }
+                    ]
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/SatisfactoryAF",
+                    "linkTwitch": "https://www.twitch.tv/coffeestainstudiosdevs",
+                    "linkFacebook": "https://www.facebook.com/SatisfactoryGame/",
+                    "linkYoutube": "https://www.youtube.com/coffeestainstudios",
+                    "_type": "Diesel Social Links",
+                    "linkDiscord": "https://discord.gg/satisfactory",
+                    "title": "Siga Satisfactory",
+                    "linkReddit": "",
+                    "linkHomepage": "https://www.satisfactorygame.com/",
+                    "linkInstagram": ""
+                },
+                "navOrder": 1,
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© 2025, Coffee Stain Studios AB. Coffee Stain, Satisfactory and the Satisfactory logo are trademarks or registered trademarks of Coffee Stain Studios AB. All rights reserved.",
+                    "privacyPolicyLink": {
+                        "src": "https://coffeestain.com/privacy",
+                        "_type": "Diesel Link",
+                        "title": "Política de privacidade"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/epic-satisfactory-product-portrait-image-1200x1600-1200x1600-afa2199672c8.jpg",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Coffee Stain Studios",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Coffee Stain Publishing",
+                    "description": "Construa\n========\n\nConquiste a natureza construindo enormes fábricas por todos os terrenos. Expanda para onde e como você quiser. O planeta está cheio de recursos naturais valiosos esperando para serem utilizados. Como funcionário da FICSIT, é seu dever garantir que se faça bom uso deles.\n\nAutomatize\n==========\n\nConstrua fábricas com perfeição ou monte redes complexas de esteiras de transporte para suprir a todas as suas necessidades. Automatize caminhões e trens para alcançar postos avançados distantes e certifique\\-se de manusear líquidos adequadamente transportando\\-os em tubulações. A meta é minimizar o trabalho manual\\!\n\nDescubra e explore\n==================\n\nAventure\\-se em expedições em busca de novos materiais e certifique\\-se de fazer bom uso deles. A natureza está ao seu dispor\\! Você tem veículos, mochilas a jato, trampolins e muito mais a sua disposição para facilitar a sua exploração. Use o equipamento de segurança adequado também, só para o caso de você se deparar com animais selvagens.\n\n",
+                    "shortDescription": "Satisfactory é um jogo de construção de fábricas em primeira pessoa em mundo aberto com toques de exploração e combate. Jogue sozinho ou com amigos, explore um planeta alienígena, crie fábricas de vários andares e entre no paraíso das correias transportadoras!",
+                    "title": "Satisfactory",
+                    "developerLogo": {
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    },
+                    "description": "",
+                    "title": ""
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-ic1-400x400-5a2b7aa2750d.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/epic-satisfactory-product-portrait-image-1200x1600-1200x1600-afa2199672c8.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action",
+                        "href": "",
+                        "text": ""
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "type": "htmlVideo",
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/epic-satisfactory-product-landscape-image-2560x1440-2560x1440-7a4370cbd9a2.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/d3eaceeb52e04f429141e1a44ca102ea/d3eaceeb52e04f429141e1a44ca102ea.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-6525-1920x1080-ca64a839269a.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"402a739db39944fe9ad200437a6dcf1b\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/bd9c7b6f26cd48c39817aed75aa8c130/bd9c7b6f26cd48c39817aed75aa8c130.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-6525-1920x1080-ca64a839269a.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"76ce36ae26d24f659c2a07aff599658e\"\n    },\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/144d6d61576948499de270129709d01b/144d6d61576948499de270129709d01b.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-6525-1920x1080-ca64a839269a.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"9f70535562d5461db6b283d3b977f82e\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": true,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": true,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/a090e0615d29440d864599b141b86bef/a090e0615d29440d864599b141b86bef.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-91824-1920x1080-70c9715355e7.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"96d7497cfdbb4e7eb298b9356ad78fb8\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/8d54c242346b4952a4f1a8b26d0035c2/8d54c242346b4952a4f1a8b26d0035c2.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-91824-1920x1080-70c9715355e7.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"7c90877ee34c42529d2a5dd6d91560f4\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/a1d0471b0cb14ed4a961e9b113a8c00f/a1d0471b0cb14ed4a961e9b113a8c00f.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-91824-1920x1080-70c9715355e7.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"f98cbab061554d68b6a414a14e182abd\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": true,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": true,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/6e1864443ee446f7a8a188715399345d/6e1864443ee446f7a8a188715399345d.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-00-1920x1080-5ffd5ac2b3ea.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"6b6d3897702349cfaa5b04ecdb129869\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/322ab660eefd402c915fbfb13c90f18c/322ab660eefd402c915fbfb13c90f18c.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-00-1920x1080-5ffd5ac2b3ea.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"f89020c4e7104b3091c77d13c7f266ab\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/77517a1ffb794380803bc6af16e5bb45/77517a1ffb794380803bc6af16e5bb45.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-00-1920x1080-5ffd5ac2b3ea.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"521caaf7215442f1b728e35a8c948c99\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/55b75a194c8040379f9ac40eece32ee1/55b75a194c8040379f9ac40eece32ee1.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-00-1920x1080-a127d20193d6.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"44e8593c2f9749e4b6562ae0d998cd33\"\n    },\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/2bb98511579e4a9795d4f086260c1d0b/2bb98511579e4a9795d4f086260c1d0b.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-00-1920x1080-a127d20193d6.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"6e5099e86d3f49c9a7d673ccf33eac27\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/c715ac90fd12459c934db249f11db08e/c715ac90fd12459c934db249f11db08e.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-00-1920x1080-a127d20193d6.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"afe74faef66c466a9541cd4060eb15ab\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": true,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": true,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/3c44dbe6011045f08b555b6961bd758f/3c44dbe6011045f08b555b6961bd758f.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-01-1920x1080-3bb4314ccaef.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"af9e9eae476447c0b911bd18d9218486\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/0b7c7b3030e449d3948d2d2d2e97c7c1/0b7c7b3030e449d3948d2d2d2e97c7c1.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-01-1920x1080-3bb4314ccaef.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"7c8bd92d24554871afd7a75ead1b8f22\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/a107261f18a44e06a82652f76d6690b3/a107261f18a44e06a82652f76d6690b3.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-01-1920x1080-3bb4314ccaef.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"6461d3202bed44f5b2b5ac5a4e09469b\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/a867cf7265d04d54acf49a4a3183a267/a867cf7265d04d54acf49a4a3183a267.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-02-1920x1080-55eea1da4c53.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"d6d2954447844260baa902f3c97786b3\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/56b5757a45f44ce282ffe9a60bf16e53/56b5757a45f44ce282ffe9a60bf16e53.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-02-1920x1080-55eea1da4c53.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"9d59cc6c2e2b41ff96ebd357eb2e527a\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/bf06f9eb544e49899d144b5010d3cc13/bf06f9eb544e49899d144b5010d3cc13.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-02-1920x1080-55eea1da4c53.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"74c936eb66704436958c08c56e8ea779\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-6525-1920x1080-c952ffdacc2a.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/4f72f5349fde4404a45279ed73ec99e1/4f72f5349fde4404a45279ed73ec99e1.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-03-1920x1080-dbb02c84d439.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"b7aefb6d47c44e278748cd280adcfc97\"\n    },\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/5cfbacc94c6c4d0f97336e625bec2d38/5cfbacc94c6c4d0f97336e625bec2d38.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-03-1920x1080-dbb02c84d439.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"91670cd2c4d541a2835c002d36020c51\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/ba3810379b9a4d799db4c0486693860b/ba3810379b9a4d799db4c0486693860b.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-03-1920x1080-dbb02c84d439.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"f0f66a5eabb149688f9ee51a9c6ff475\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/4f5a4e526715419dbcac627bc971383d/4f5a4e526715419dbcac627bc971383d.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-04-1920x1080-3f8afe5b2328.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"7af554ec43314eb993cab898a3e071a8\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/cbecc9062f304e7ab19d581219f5099b/cbecc9062f304e7ab19d581219f5099b.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-04-1920x1080-3f8afe5b2328.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"3941cbf3f039456db666c72cecc331ee\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/1841c15a12b14a89bb55b9aba0a64f3a/1841c15a12b14a89bb55b9aba0a64f3a.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1c-04-1920x1080-3f8afe5b2328.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"6e17c3f2cbd143129f6bba3eca6ae1ec\"\n    }\n  ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-06-1920x1080-91080874c39f.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-07-1920x1080-65a93fa6fc80.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-10-1920x1080-319430f0e3a9.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-11-1920x1080-76df03c2c582.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-12-1920x1080-f7a2d2727e1c.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-13-1920x1080-0ed4f909bba4.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-14-1920x1080-869150cdb575.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-15-1920x1080-3aa83ddb82cc.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-16-1920x1080-43bbef88da1c.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "releaseDate": "2019-03-19T04:00:00.000Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Coffee Stain Publishing"
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Coffee Stain Studios"
+                    ],
+                    "platform": [
+                        "Windows"
+                    ],
+                    "tags": [
+                        "OPEN_WORLD",
+                        "FIRST_PERSON",
+                        "SIMULATION"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown",
+                    "title": "",
+                    "content": ""
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "regionRestrictions": {
+                            "_type": "Store Region Filtering"
+                        },
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "twitter": {
+                        "_type": "SEO Twitter Metadata"
+                    },
+                    "_type": "Epic Store Product SEO",
+                    "og": {
+                        "_type": "SEO OG Metadata"
+                    }
+                },
+                "productSections": [
+                    {
+                        "productSection": "BANNER",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "GALLERY",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "Satisfactory"
+            },
+            "theme": {
+                "buttonPrimaryBg": "#E06119",
+                "customPrimaryBg": "",
+                "accentColor": "#E06119",
+                "_type": "Diesel Theme",
+                "colorScheme": "dark"
+            },
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "type": "productHome",
+            "_noIndex": false,
+            "_images_": [
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FGermanSuggestedRating_12-390x450-813b1ae6cad0387fe59405148e3ba33b9132d348.png",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-15-1920x1080-3aa83ddb82cc.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-16-1920x1080-43bbef88da1c.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FRP_FOR_T_M_AO-418x189-4ba77d5f23e69a80afd3f40f76edc78212db5fe4.png",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-ic1-400x400-5a2b7aa2750d.png",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-6525-1920x1080-c952ffdacc2a.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-10-1920x1080-319430f0e3a9.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-13-1920x1080-0ed4f909bba4.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fsatisfactory%2Fhome%2F12-100x117-74b3593b07cb5a151c3fa0f01d486520d480f87d.png",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-07-1920x1080-65a93fa6fc80.jpg",
+                "https://cdn2.unrealengine.com/epic-satisfactory-product-landscape-image-2560x1440-2560x1440-7a4370cbd9a2.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-11-1920x1080-76df03c2c582.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-12-1920x1080-f7a2d2727e1c.jpg",
+                "https://cdn2.unrealengine.com/epic-satisfactory-product-portrait-image-1200x1600-1200x1600-afa2199672c8.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-14-1920x1080-869150cdb575.jpg",
+                "https://cdn2.unrealengine.com/egs-satisfactory-coffeestainstudios-g1a-06-1920x1080-91080874c39f.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 10799,
+            "originalPrice": 10799,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 107,99",
+                "discountPrice": "R$ 107,99",
+                "intermediatePrice": "R$ 107,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Satisfactory",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.88,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "crab",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "id": 1114021228,
+    "title": "Chasm",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/chasm",
+    "slug": "chasm",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "hu": "magyar",
+        "it": "italiano"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/chasm",
+        "product_card": "https://www.gog.com/game/chasm",
+        "support": "https://www.gog.com/support/chasm",
+        "forum": "https://www.gog.com/forum/chasm"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-10-03T14:55:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/1eff1df36481809f7a1ba7d246d2dc0813a6f81610b4a366788da3450f9eb4a2.jpg",
+        "logo": "//images-3.gog-statics.com/74b75c678074af8a3d67f70d7fe9a533f7e067fcce1655f9cccf2eed908b6a13_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/74b75c678074af8a3d67f70d7fe9a533f7e067fcce1655f9cccf2eed908b6a13_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/b5e5e263331c59e0c41fe0fae35503f226e5e917db70d12d8cce32b10d5a0199_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/b5e5e263331c59e0c41fe0fae35503f226e5e917db70d12d8cce32b10d5a0199_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/b5e5e263331c59e0c41fe0fae35503f226e5e917db70d12d8cce32b10d5a0199_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/b5e5e263331c59e0c41fe0fae35503f226e5e917db70d12d8cce32b10d5a0199_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/b5e5e263331c59e0c41fe0fae35503f226e5e917db70d12d8cce32b10d5a0199.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 9,49",
+        "base": "R$ 37,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "9.49",
+            "currency": "BRL",
+            "discount": "28.50"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 46,
+        "positive_review_count": 33,
+        "positive_percentage": 71.74,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 46,
+        "reviews_with_rating": 46,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

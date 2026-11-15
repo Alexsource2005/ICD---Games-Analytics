@@ -68,68 +68,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        },
-        {
-            "name": "Nature",
-            "slug": "nature"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        },
-        {
-            "name": "Flight",
-            "slug": "flight"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 162,
-        "positive_review_count": 154,
-        "positive_percentage": 95.06,
-        "average_rating": 4.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 162,
-        "reviews_with_rating": 162,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -189,5 +127,17 @@
             "slug": "flight",
             "name_en": "Flight"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 162,
+        "positive_review_count": 154,
+        "positive_percentage": 95.06,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 162,
+        "reviews_with_rating": 162,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

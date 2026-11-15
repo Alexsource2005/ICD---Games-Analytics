@@ -1,0 +1,159 @@
+{
+    "id": 1417678837,
+    "title": "Antihero",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/antihero",
+    "slug": "antihero",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/antihero",
+        "product_card": "https://www.gog.com/game/antihero",
+        "support": "https://www.gog.com/support/antihero",
+        "forum": "https://www.gog.com/forum/antihero"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-07-10T18:59:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/9053ad47aa8d892ee0d40ae2fd31c170c9ef3d887e608a3f5c04552f5e7abf08.jpg",
+        "logo": "//images-1.gog-statics.com/47e001e95c2eeda6a9f87080563b534356bfc2d9e84a0cc8d37f87e8ee2168bc_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/47e001e95c2eeda6a9f87080563b534356bfc2d9e84a0cc8d37f87e8ee2168bc_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/ee6cc389ed682ebd0205859ec6ad7cbbade6cf619f8a9ca83091120a43e78e2c_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/ee6cc389ed682ebd0205859ec6ad7cbbade6cf619f8a9ca83091120a43e78e2c_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/ee6cc389ed682ebd0205859ec6ad7cbbade6cf619f8a9ca83091120a43e78e2c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/ee6cc389ed682ebd0205859ec6ad7cbbade6cf619f8a9ca83091120a43e78e2c_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/ee6cc389ed682ebd0205859ec6ad7cbbade6cf619f8a9ca83091120a43e78e2c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1239547144,
+                "link": "https://api.gog.com/products/1239547144",
+                "expanded_link": "https://api.gog.com/products/1239547144"
+            },
+            {
+                "id": 1608150241,
+                "link": "https://api.gog.com/products/1608150241",
+                "expanded_link": "https://api.gog.com/products/1608150241"
+            },
+            {
+                "id": 1856206549,
+                "link": "https://api.gog.com/products/1856206549",
+                "expanded_link": "https://api.gog.com/products/1856206549"
+            },
+            {
+                "id": 1977964979,
+                "link": "https://api.gog.com/products/1977964979",
+                "expanded_link": "https://api.gog.com/products/1977964979"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1239547144,1608150241,1856206549,1977964979",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1239547144,1608150241,1856206549,1977964979"
+    },
+    "price": {
+        "final": "R$ 5,59",
+        "base": "R$ 27,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "5.59",
+            "currency": "BRL",
+            "discount": "22.40"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Local Multiplayer",
+            "slug": "local-multiplayer",
+            "name_en": "Local Multiplayer"
+        },
+        {
+            "name": "Crime",
+            "slug": "crime",
+            "name_en": "Crime"
+        },
+        {
+            "name": "Board Game",
+            "slug": "board-game",
+            "name_en": "Board Game"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 15,
+        "positive_review_count": 9,
+        "positive_percentage": 60.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 15,
+        "reviews_with_rating": 15,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

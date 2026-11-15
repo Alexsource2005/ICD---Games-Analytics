@@ -73,13 +73,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1207088368,1267167715,1361100369,1603497809"
     },
     "price": {
-        "final": "R$ 59,99",
+        "final": "R$ 29,99",
         "base": "R$ 59,99",
-        "discount": null,
+        "discount": "-50%",
         "finalMoney": {
-            "amount": "59.99",
+            "amount": "29.99",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "30.00"
         },
         "baseMoney": {
             "amount": "59.99",
@@ -104,72 +104,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Metroidvania",
-            "slug": "metroidvania"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 39,
-        "positive_review_count": 20,
-        "positive_percentage": 51.28,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 39,
-        "reviews_with_rating": 39,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -235,5 +169,17 @@
             "slug": "souls-like",
             "name_en": "Souls-like"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 39,
+        "positive_review_count": 20,
+        "positive_percentage": 51.28,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 39,
+        "reviews_with_rating": 39,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

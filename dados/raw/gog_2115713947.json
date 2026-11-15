@@ -69,13 +69,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1113697773,1177623749,1387822985,1642501624"
     },
     "price": {
-        "final": "R$ 90,99",
+        "final": "R$ 9,09",
         "base": "R$ 90,99",
-        "discount": null,
+        "discount": "-90%",
         "finalMoney": {
-            "amount": "90.99",
+            "amount": "9.09",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "81.90"
         },
         "baseMoney": {
             "amount": "90.99",
@@ -100,68 +100,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "RTS",
-            "slug": "rts"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 172,
-        "positive_review_count": 120,
-        "positive_percentage": 69.77,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 172,
-        "reviews_with_rating": 172,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Rico em História",
             "slug": "story-rich",
@@ -222,5 +160,17 @@
             "slug": "rts",
             "name_en": "RTS"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 173,
+        "positive_review_count": 121,
+        "positive_percentage": 69.94,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 173,
+        "reviews_with_rating": 173,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

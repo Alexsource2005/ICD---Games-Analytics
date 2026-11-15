@@ -74,56 +74,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 19,
-        "positive_review_count": 18,
-        "positive_percentage": 94.74,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 19,
-        "reviews_with_rating": 19,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -168,5 +118,17 @@
             "slug": "point-and-click",
             "name_en": "Point&Click"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 19,
+        "positive_review_count": 18,
+        "positive_percentage": 94.74,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 19,
+        "reviews_with_rating": 19,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

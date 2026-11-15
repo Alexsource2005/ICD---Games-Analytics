@@ -1,0 +1,150 @@
+{
+    "id": 1804802122,
+    "title": "Fictorum",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/fictorum",
+    "slug": "fictorum",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/fictorum",
+        "product_card": "https://www.gog.com/game/fictorum",
+        "support": "https://www.gog.com/support/fictorum",
+        "forum": "https://www.gog.com/forum/fictorum"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-08-09T13:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/a82c62117ca56743ec53cf774fe5f52ef0845c87956f2b68947898494608d55d.jpg",
+        "logo": "//images-4.gog-statics.com/14dfa893d38302a4f609f8cd9bea96bab640541565ea5d1bf9a8998d41268c66_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/14dfa893d38302a4f609f8cd9bea96bab640541565ea5d1bf9a8998d41268c66_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/db5732f1bc6349dd48505e086c404598ccb4705fe4911230c0f48b682a6c89bd_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/db5732f1bc6349dd48505e086c404598ccb4705fe4911230c0f48b682a6c89bd_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/db5732f1bc6349dd48505e086c404598ccb4705fe4911230c0f48b682a6c89bd_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/db5732f1bc6349dd48505e086c404598ccb4705fe4911230c0f48b682a6c89bd_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/db5732f1bc6349dd48505e086c404598ccb4705fe4911230c0f48b682a6c89bd.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1285600939,
+                "link": "https://api.gog.com/products/1285600939",
+                "expanded_link": "https://api.gog.com/products/1285600939"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1285600939",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1285600939"
+    },
+    "price": {
+        "final": "R$ 5,15",
+        "base": "R$ 20,69",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "5.15",
+            "currency": "BRL",
+            "discount": "15.54"
+        },
+        "baseMoney": {
+            "amount": "20.69",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Third Person",
+            "slug": "third-person",
+            "name_en": "Third Person"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Choose Your Own Adventure",
+            "slug": "choose-your-own-adventure",
+            "name_en": "Choose Your Own Adventure"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 14,
+        "positive_review_count": 9,
+        "positive_percentage": 64.29,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 14,
+        "reviews_with_rating": 14,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

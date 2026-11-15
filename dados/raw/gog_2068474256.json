@@ -77,13 +77,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1253069536,1362286130,1559529299,1772598132,2100790981"
     },
     "price": {
-        "final": "R$ 47,49",
+        "final": "R$ 11,85",
         "base": "R$ 47,49",
-        "discount": null,
+        "discount": "-75%",
         "finalMoney": {
-            "amount": "47.49",
+            "amount": "11.85",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "35.64"
         },
         "baseMoney": {
             "amount": "47.49",
@@ -108,88 +108,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Metroidvania",
-            "slug": "metroidvania"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 504,
-        "positive_review_count": 432,
-        "positive_percentage": 85.71,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 504,
-        "reviews_with_rating": 504,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Ação",
             "slug": "action",
@@ -275,5 +193,17 @@
             "slug": "souls-like",
             "name_en": "Souls-like"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 507,
+        "positive_review_count": 435,
+        "positive_percentage": 85.8,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 507,
+        "reviews_with_rating": 507,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -83,92 +83,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        },
-        {
-            "name": "Psychological",
-            "slug": "psychological"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        },
-        {
-            "name": "Philosophical",
-            "slug": "philosophical"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 15,
-        "positive_review_count": 9,
-        "positive_percentage": 60.0,
-        "average_rating": 3.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 15,
-        "reviews_with_rating": 15,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -258,5 +172,17 @@
             "slug": "philosophical",
             "name_en": "Philosophical"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 15,
+        "positive_review_count": 9,
+        "positive_percentage": 60.0,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 15,
+        "reviews_with_rating": 15,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

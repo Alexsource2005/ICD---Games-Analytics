@@ -45,13 +45,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 11,99",
+        "final": "R$ 59,98",
         "base": "R$ 59,98",
-        "discount": "-80%",
+        "discount": null,
         "finalMoney": {
-            "amount": "11.99",
+            "amount": "59.98",
             "currency": "BRL",
-            "discount": "47.99"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "59.98",
@@ -60,50 +60,61 @@
     },
     "genres": [
         {
-            "name": "Simulation",
-            "slug": "simulation"
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
         },
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Sandbox",
-            "slug": "sandbox"
+            "slug": "sandbox",
+            "name_en": "Sandbox"
         }
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Indie",
-            "slug": "indie"
+            "slug": "indie",
+            "name_en": "Indie"
         },
         {
-            "name": "Simulation",
-            "slug": "simulation"
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
         },
         {
             "name": "Casual",
-            "slug": "casual"
+            "slug": "casual",
+            "name_en": "Casual"
         },
         {
             "name": "Funny",
-            "slug": "funny"
+            "slug": "funny",
+            "name_en": "Funny"
         },
         {
-            "name": "Open World",
-            "slug": "open-world"
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
         },
         {
             "name": "Sandbox",
-            "slug": "sandbox"
+            "slug": "sandbox",
+            "name_en": "Sandbox"
         },
         {
             "name": "Emotional",
-            "slug": "emotional"
+            "slug": "emotional",
+            "name_en": "Emotional"
         }
     ],
     "gog_reviews": {

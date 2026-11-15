@@ -1,0 +1,162 @@
+{
+    "id": 1968374657,
+    "title": "In Verbis Virtus",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/in_verbis_virtus",
+    "slug": "in_verbis_virtus",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/in_verbis_virtus",
+        "product_card": "https://www.gog.com/game/in_verbis_virtus",
+        "support": "https://www.gog.com/support/in_verbis_virtus",
+        "forum": "https://www.gog.com/forum/in_verbis_virtus"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-07-14T14:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/fc90a3365a8dd064d5c701b7b1ef794996a42a6de5e9015711828801446127a8.jpg",
+        "logo": "//images-1.gog-statics.com/08e0979a584d86c3ef2112b6bd513fd64d96c055e9d50f46df3aafe26cb59b08_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/08e0979a584d86c3ef2112b6bd513fd64d96c055e9d50f46df3aafe26cb59b08_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/4f20b16ae93efbde8bba8522d2409747717b1423099e59019bf660165467ff10_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/4f20b16ae93efbde8bba8522d2409747717b1423099e59019bf660165467ff10_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/4f20b16ae93efbde8bba8522d2409747717b1423099e59019bf660165467ff10_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/4f20b16ae93efbde8bba8522d2409747717b1423099e59019bf660165467ff10_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/4f20b16ae93efbde8bba8522d2409747717b1423099e59019bf660165467ff10.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1387624668,
+                "link": "https://api.gog.com/products/1387624668",
+                "expanded_link": "https://api.gog.com/products/1387624668"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1387624668",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1387624668"
+    },
+    "price": {
+        "final": "R$ 9,25",
+        "base": "R$ 36,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "9.25",
+            "currency": "BRL",
+            "discount": "27.74"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Mature",
+            "slug": "mature",
+            "name_en": "Mature"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 3,
+        "positive_review_count": 2,
+        "positive_percentage": 66.67,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 3,
+        "reviews_with_rating": 3,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

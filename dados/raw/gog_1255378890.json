@@ -98,80 +98,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Supernatural",
-            "slug": "supernatural"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 13,
-        "positive_review_count": 9,
-        "positive_percentage": 69.23,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 13,
-        "reviews_with_rating": 13,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -246,5 +172,17 @@
             "slug": "walking-simulator",
             "name_en": "Walking Simulator"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 13,
+        "positive_review_count": 9,
+        "positive_percentage": 69.23,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 13,
+        "reviews_with_rating": 13,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -50,13 +50,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 32,99",
+        "final": "R$ 35,99",
         "base": "R$ 59,99",
-        "discount": "-45%",
+        "discount": "-40%",
         "finalMoney": {
-            "amount": "32.99",
+            "amount": "35.99",
             "currency": "BRL",
-            "discount": "27.00"
+            "discount": "24.00"
         },
         "baseMoney": {
             "amount": "59.99",
@@ -65,74 +65,91 @@
     },
     "genres": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Point-and-click",
-            "slug": "pointandclick"
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
         },
         {
             "name": "Exploration",
-            "slug": "exploration"
+            "slug": "exploration",
+            "name_en": "Exploration"
         }
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Fantasy",
-            "slug": "fantasy"
+            "slug": "fantasy",
+            "name_en": "Fantasy"
         },
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
         },
         {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
         },
         {
             "name": "Exploration",
-            "slug": "exploration"
+            "slug": "exploration",
+            "name_en": "Exploration"
         },
         {
             "name": "Puzzle",
-            "slug": "puzzle"
+            "slug": "puzzle",
+            "name_en": "Puzzle"
         },
         {
             "name": "First-Person",
-            "slug": "first-person"
+            "slug": "first-person",
+            "name_en": "First-Person"
         },
         {
             "name": "Choices Matter",
-            "slug": "choices-matter"
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
         },
         {
             "name": "Point&Click",
-            "slug": "point-and-click"
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
         },
         {
             "name": "Retro",
-            "slug": "retro"
+            "slug": "retro",
+            "name_en": "Retro"
         },
         {
             "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
+            "slug": "choose-your-own-adventure",
+            "name_en": "Choose Your Own Adventure"
         },
         {
             "name": "Walking Simulator",
-            "slug": "walking-simulator"
+            "slug": "walking-simulator",
+            "name_en": "Walking Simulator"
         },
         {
             "name": "VR",
-            "slug": "vr"
+            "slug": "vr",
+            "name_en": "VR"
         },
         {
             "name": "Escape Room",
-            "slug": "escape-room"
+            "slug": "escape-room",
+            "name_en": "Escape Room"
         }
     ],
     "gog_reviews": {

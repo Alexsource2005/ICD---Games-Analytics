@@ -52,13 +52,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1124524122"
     },
     "price": {
-        "final": "R$ 42,79",
+        "final": "R$ 53,49",
         "base": "R$ 53,49",
-        "discount": "-20%",
+        "discount": null,
         "finalMoney": {
-            "amount": "42.79",
+            "amount": "53.49",
             "currency": "BRL",
-            "discount": "10.70"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "53.49",
@@ -83,72 +83,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "NSFW",
-            "slug": "nsfw"
-        },
-        {
-            "name": "Metroidvania",
-            "slug": "metroidvania"
-        },
-        {
-            "name": "Hentai",
-            "slug": "hentai"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 32,
-        "positive_review_count": 27,
-        "positive_percentage": 84.38,
-        "average_rating": 4.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 32,
-        "reviews_with_rating": 32,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Atmosférico",
             "slug": "atmospheric",
@@ -214,5 +148,17 @@
             "slug": "souls-like",
             "name_en": "Souls-like"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 32,
+        "positive_review_count": 27,
+        "positive_percentage": 84.38,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 32,
+        "reviews_with_rating": 32,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

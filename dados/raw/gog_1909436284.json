@@ -1,0 +1,202 @@
+{
+    "id": 1909436284,
+    "title": "Love Tavern",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/love_tavern",
+    "slug": "love_tavern",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "es": "español",
+        "es_mx": "Español (AL)",
+        "jp": "日本語",
+        "ru": "русский",
+        "th": "ไทย",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/love_tavern",
+        "product_card": "https://www.gog.com/game/love_tavern",
+        "support": "https://www.gog.com/support/love_tavern",
+        "forum": "https://www.gog.com/forum/general"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-10-10T14:55:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/b0f199fea4b0ba7b1b30134f8031f24893d523fb32d8f4c856749d2c43191ce3.jpg",
+        "logo": "//images-3.gog-statics.com/cdea9117d1ef37a5a121af2261bdecbf4d91792a8a45e78c7536db9e83c13c3c_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/cdea9117d1ef37a5a121af2261bdecbf4d91792a8a45e78c7536db9e83c13c3c_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/b4ecab305d162a54547b1730adba4e280b7627fcd152395d7c0bb21cf1b99c8e_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/b4ecab305d162a54547b1730adba4e280b7627fcd152395d7c0bb21cf1b99c8e_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/b4ecab305d162a54547b1730adba4e280b7627fcd152395d7c0bb21cf1b99c8e_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/b4ecab305d162a54547b1730adba4e280b7627fcd152395d7c0bb21cf1b99c8e_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/b4ecab305d162a54547b1730adba4e280b7627fcd152395d7c0bb21cf1b99c8e.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2094287582,
+                "link": "https://api.gog.com/products/2094287582",
+                "expanded_link": "https://api.gog.com/products/2094287582"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2094287582",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2094287582"
+    },
+    "price": {
+        "final": "R$ 15,39",
+        "base": "R$ 38,49",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "15.39",
+            "currency": "BRL",
+            "discount": "23.10"
+        },
+        "baseMoney": {
+            "amount": "38.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Mature",
+            "slug": "mature",
+            "name_en": "Mature"
+        },
+        {
+            "name": "Sexual Content",
+            "slug": "sexual-content",
+            "name_en": "Sexual Content"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "NSFW",
+            "slug": "nsfw",
+            "name_en": "NSFW"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Dating Sim",
+            "slug": "dating-sim",
+            "name_en": "Dating Sim"
+        },
+        {
+            "name": "Hentai",
+            "slug": "hentai",
+            "name_en": "Hentai"
+        },
+        {
+            "name": "LifeSim",
+            "slug": "lifesim",
+            "name_en": "LifeSim"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        },
+        {
+            "name": "Cooking",
+            "slug": "cooking",
+            "name_en": "Cooking"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 17,
+        "positive_review_count": 8,
+        "positive_percentage": 47.06,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 17,
+        "reviews_with_rating": 17,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

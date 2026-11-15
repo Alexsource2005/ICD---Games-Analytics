@@ -1,0 +1,621 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "disableNewAddons": false,
+    "modMarketplaceEnabled": false,
+    "_title": "path-of-exile",
+    "regionBlock": "KR,CN,TW,HK,MO",
+    "_noIndex": false,
+    "productName": "Path of Exile",
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#A31D09"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#A31D09"
+        }
+    },
+    "namespace": "7ad5508d382e46228056f1d1a0189ae2",
+    "theme": {
+        "_type": "Diesel Theme",
+        "colorScheme": "dark"
+    },
+    "reviewOptOut": false,
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/path-of-exile",
+    "_slug": "path-of-exile",
+    "_activeDate": "2020-09-11T23:16:45.028Z",
+    "lastModified": "2020-09-11T23:18:53.524Z",
+    "_locale": "pt-BR",
+    "_id": "c9cc5cc2-4f4e-441c-b93c-e2587938e7eb",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "disableNewAddons": false,
+            "modMarketplaceEnabled": false,
+            "_title": "home",
+            "regionBlock": "KR,CN,TW,HK,MO",
+            "_noIndex": false,
+            "productName": "Path of Exile",
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#A31D09"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#A31D09"
+                }
+            },
+            "namespace": "7ad5508d382e46228056f1d1a0189ae2",
+            "theme": {
+                "buttonPrimaryBg": "#A31D09",
+                "accentColor": "#A31D09",
+                "_type": "Diesel Theme",
+                "colorScheme": "dark"
+            },
+            "reviewOptOut": false,
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/path-of-exile/home",
+            "_slug": "home",
+            "_activeDate": "2020-09-11T23:18:55.790Z",
+            "lastModified": "2020-09-14T05:49:17.408Z",
+            "_locale": "pt-BR",
+            "_id": "c0430f41-77b4-4878-b81f-d448fd6260e6",
+            "_templateName": "productDetail",
+            "offer": {
+                "regionRestrictions": {
+                    "_type": "Store Region Filtering"
+                },
+                "_type": "Diesel Offer",
+                "namespace": "7ad5508d382e46228056f1d1a0189ae2",
+                "id": "0e8695f8a0a648a78f20e3412cd501e5",
+                "hasOffer": true
+            },
+            "item": {
+                "_type": "Diesel Product Item",
+                "hasItem": false
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitch": "https://twitch.tv/pathofexile",
+                    "linkTwitter": "https://twitter.com/pathofexile",
+                    "linkFacebook": "https://facebook.com/pathofexile",
+                    "_type": "Diesel Social Links",
+                    "linkHomepage": "https://br.pathofexile.com"
+                },
+                "requirements": {
+                    "languages": [
+                        "Áudio: inglês",
+                        "Texto: inglês, francês, alemão, português (Brasil), russo, espanhol (Espanha), tailandês, japonês"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "Windows 10",
+                                    "recommended": "Windows 10"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "2,6 GHz ou superior, compatível com x86",
+                                    "recommended": "3,2 GHz ou superior, quad core, compatível com x64"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "NVIDIA® GeForce® GTX 650 Ti ou ATI Radeon™ HD 7850 ou superior",
+                                    "recommended": "NVIDIA® GeForce® GTX 1050 Ti ou ATI Radeon™ RX560 ou superior"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "4 GB de RAM",
+                                    "recommended": "8 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "40 GB de espaço disponível",
+                                    "recommended": "40 GB de espaço disponível"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Windows DirectX",
+                                    "minimum": "Versão 11",
+                                    "recommended": "Versão 11"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Observações adicionais",
+                                    "minimum": "Armazenamento de estado sólido recomendado",
+                                    "recommended": ""
+                                }
+                            ]
+                        }
+                    ],
+                    "accountRequirements": "EPIC_ACCOUNT",
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "navOrder": 1,
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© 2010 - 2020 Grinding Gear Games",
+                    "privacyPolicyLink": {
+                        "src": "https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy",
+                        "_type": "Diesel Link",
+                        "title": "Termos e Política de Privacidade de Path of Exile"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-s2-1200x1600-e489a850b162.jpg",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Grinding Gear Games",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Grinding Gear Games",
+                    "description": "Path of Exile é um RPG de ação online gratuito que se passa no mundo de fantasia sombrio de Wraeclast. O jogo apresenta uma personalização profunda de personagem com sua vasta árvore de habilidades passivas, gemas de habilidades encaixáveis e um imenso sistema de itens e criação. Você pode escolher entre sete classes iniciais e 18 subclasses. Jogue sozinho ou com até cinco amigos.\n\n",
+                    "shortDescription": "Você é um exilado, lutando para sobreviver no continente sombrio de Wraeclast enquanto luta para ganhar o poder e se vingar daqueles que o injustiçaram. Criado por jogadores hardcore, Path of Exile é um RPG de ação online gratuito que se passa num mundo de fantasia sombrio.",
+                    "title": "Path of Exile",
+                    "developerLogo": {
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "namespace": "",
+                    "link": {
+                        "src": "",
+                        "_type": "Diesel Link",
+                        "title": ""
+                    },
+                    "description": "",
+                    "offerId": "",
+                    "title": ""
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-ic2-128x128-98382487ef26.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-s2-1200x1600-e489a850b162.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-s1-2560x1440-93c7f51ea91c.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n  \"videoId\": \"89e42010-bf48-44b7-b053-565b0bcb9a85\",\n  \"output\": [\n    \"https://epic-games-store-cdn.qstv.on.epicgames.com/output/89e42010-bf48-44b7-b053-565b0bcb9a85/output.mp4\",\n    \"https://epic-games-store-cdn.qstv.on.epicgames.com/output/89e42010-bf48-44b7-b053-565b0bcb9a85/main_playlist_webm.mpd\",\n    \"https://epic-games-store-cdn.qstv.on.epicgames.com/output/89e42010-bf48-44b7-b053-565b0bcb9a85/main_playlist_dash.mpd\",\n    \"https://epic-games-store-cdn.qstv.on.epicgames.com/output/89e42010-bf48-44b7-b053-565b0bcb9a85/main_playlist_hls.m3u8\"\n  ],\n  \"thumbnail\": \"https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1c-00-1920x1080-4da65dc45186.jpg\",\n  \"quicksilver\": true\n}",
+                                "epicStillType": "PREPEND",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "title": "Path of Exile Trailer",
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-00-1920x1080-33744921980b.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-01-1920x1080-b02bdd929f41.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-02-1920x1080-e57719a84c90.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-03-1920x1080-d0aafd5d3ec6.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-04-1920x1080-7e8255e9176b.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-05-1920x1080-d3f7f03917da.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-06-1920x1080-97c1d20443f3.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-07-1920x1080-a4c44d1c892b.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-08-1920x1080-67bf4f271583.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-09-1920x1080-9639a0b86821.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-10-1920x1080-a614d4ec69c1.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-11-1920x1080-7d9d4c76a76b.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "releaseDate": "2013-10-23T15:00:00.000Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Grinding Gear Games"
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Grinding Gear Games"
+                    ],
+                    "platform": [
+                        "Windows"
+                    ],
+                    "tags": [
+                        "ACTION",
+                        "RPG"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "regionRestrictions": {
+                            "_type": "Store Region Filtering"
+                        },
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "dlc": [
+                        {
+                            "regionRestrictions": {
+                                "_type": "Store Region Filtering"
+                            },
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Product DLC",
+                            "namespace": "7ad5508d382e46228056f1d1a0189ae2",
+                            "offerId": "7ce3553e9e4048e0b3842f572b69ced2"
+                        },
+                        {
+                            "regionRestrictions": {
+                                "_type": "Store Region Filtering"
+                            },
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Product DLC",
+                            "namespace": "7ad5508d382e46228056f1d1a0189ae2",
+                            "offerId": "241a186864e54b9184c9bbfe5c128557"
+                        },
+                        {
+                            "regionRestrictions": {
+                                "_type": "Store Region Filtering"
+                            },
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Product DLC",
+                            "namespace": "7ad5508d382e46228056f1d1a0189ae2",
+                            "offerId": "cd0fd4db5c3a4188a88c8de656d3836c"
+                        }
+                    ],
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "twitter": {
+                        "_type": "SEO Twitter Metadata"
+                    },
+                    "_type": "Epic Store Product SEO",
+                    "og": {
+                        "_type": "SEO OG Metadata"
+                    }
+                },
+                "productSections": [
+                    {
+                        "productSection": "BANNER",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "GALLERY",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "DLC",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "Path of Exile"
+            },
+            "pageRegionBlock": "KR,CN,TW,HK,MO",
+            "ageGate": {
+                "hasAgeGate": true,
+                "_type": "Epic Store Age Gate"
+            },
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-05-1920x1080-d3f7f03917da.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-s2-1200x1600-e489a850b162.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-07-1920x1080-a4c44d1c892b.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-00-1920x1080-33744921980b.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-ic2-128x128-98382487ef26.png",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-11-1920x1080-7d9d4c76a76b.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-06-1920x1080-97c1d20443f3.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-10-1920x1080-a614d4ec69c1.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-09-1920x1080-9639a0b86821.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-08-1920x1080-67bf4f271583.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-01-1920x1080-b02bdd929f41.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-s1-2560x1440-93c7f51ea91c.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-02-1920x1080-e57719a84c90.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-03-1920x1080-d0aafd5d3ec6.jpg",
+                "https://cdn2.unrealengine.com/egs-pathofexile-grindinggeargames-g1a-04-1920x1080-7e8255e9176b.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 0,
+            "originalPrice": 0,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "0",
+                "discountPrice": "0",
+                "intermediatePrice": "0"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Path of Exile",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.61,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "7ad5508d382e46228056f1d1a0189ae2",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

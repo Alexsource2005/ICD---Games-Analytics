@@ -1,0 +1,168 @@
+{
+    "id": 1207665293,
+    "title": "Crimsonland",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/crimsonland",
+    "slug": "crimsonland",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/crimsonland",
+        "product_card": "https://www.gog.com/game/crimsonland",
+        "support": "https://www.gog.com/support/crimsonland",
+        "forum": "https://www.gog.com/forum/crimsonland"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-08-14T02:59:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/80f4adc10b876ec9dbbc959bc644b10feab1b9532a2368b941f547669ac6ae64.jpg",
+        "logo": "//images-2.gog-statics.com/577882ff097949a1b16c88cee79f6d9cf8ec16b498b1ec71c2a5793d22f0a3e0_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/577882ff097949a1b16c88cee79f6d9cf8ec16b498b1ec71c2a5793d22f0a3e0_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/3ec815c61463340cbb544036da9fa4cd87eca7bfcae6b5d520167b82c3fca73a_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/3ec815c61463340cbb544036da9fa4cd87eca7bfcae6b5d520167b82c3fca73a_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/3ec815c61463340cbb544036da9fa4cd87eca7bfcae6b5d520167b82c3fca73a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/3ec815c61463340cbb544036da9fa4cd87eca7bfcae6b5d520167b82c3fca73a_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/3ec815c61463340cbb544036da9fa4cd87eca7bfcae6b5d520167b82c3fca73a.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 9,45",
+        "base": "R$ 26,99",
+        "discount": "-65%",
+        "finalMoney": {
+            "amount": "9.45",
+            "currency": "BRL",
+            "discount": "17.54"
+        },
+        "baseMoney": {
+            "amount": "26.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Local Multiplayer",
+            "slug": "local-multiplayer",
+            "name_en": "Local Multiplayer"
+        },
+        {
+            "name": "Shoot'EmUp",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot'EmUp"
+        },
+        {
+            "name": "Zombies",
+            "slug": "zombies",
+            "name_en": "Zombies"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 64,
+        "positive_review_count": 53,
+        "positive_percentage": 82.81,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 64,
+        "reviews_with_rating": 64,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

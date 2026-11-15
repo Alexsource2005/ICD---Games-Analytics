@@ -85,56 +85,6 @@
     ],
     "tags": [
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Thriller",
-            "slug": "thriller"
-        },
-        {
-            "name": "Noir",
-            "slug": "noir"
-        },
-        {
-            "name": "Time Manipulation",
-            "slug": "time-manipulation"
-        },
-        {
-            "name": "Superhero",
-            "slug": "superhero"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 1,
-        "positive_review_count": 1,
-        "positive_percentage": 100.0,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 1,
-        "reviews_with_rating": 1,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Rico em História",
             "slug": "story-rich",
             "name_en": "Story Rich"
@@ -179,5 +129,17 @@
             "slug": "superhero",
             "name_en": "Superhero"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 1,
+        "positive_percentage": 100.0,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -81,76 +81,6 @@
     ],
     "tags": [
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Medieval",
-            "slug": "medieval"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Text-Based",
-            "slug": "text-based"
-        },
-        {
-            "name": "Tabletop",
-            "slug": "tabletop"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 35,
-        "positive_review_count": 27,
-        "positive_percentage": 77.14,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 35,
-        "reviews_with_rating": 35,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Rico em História",
             "slug": "story-rich",
             "name_en": "Story Rich"
@@ -220,5 +150,17 @@
             "slug": "tabletop",
             "name_en": "Tabletop"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 35,
+        "positive_review_count": 27,
+        "positive_percentage": 77.14,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 35,
+        "reviews_with_rating": 35,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

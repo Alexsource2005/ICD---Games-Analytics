@@ -1,0 +1,150 @@
+{
+    "id": 1475147927,
+    "title": "Milanoir",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/milanoir",
+    "slug": "milanoir",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "fr": "français",
+        "it": "italiano",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/milanoir",
+        "product_card": "https://www.gog.com/game/milanoir",
+        "support": "https://www.gog.com/support/milanoir",
+        "forum": "https://www.gog.com/forum/milanoir"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-05-31T18:59:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/21445036723c4b3bba09b88b28fc0f219504964d479a1e1238933b3c4396a0be.jpg",
+        "logo": "//images-1.gog-statics.com/90a7a6a59f410528ab22685fb5aad9d82b76fdbccb72461a664b517828f09136_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/90a7a6a59f410528ab22685fb5aad9d82b76fdbccb72461a664b517828f09136_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/11f88ec7f0c4c0adcbb0374dee4f83e92e5a3d7c7ca03461dab7c98ac8461824_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/11f88ec7f0c4c0adcbb0374dee4f83e92e5a3d7c7ca03461dab7c98ac8461824_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/11f88ec7f0c4c0adcbb0374dee4f83e92e5a3d7c7ca03461dab7c98ac8461824_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/11f88ec7f0c4c0adcbb0374dee4f83e92e5a3d7c7ca03461dab7c98ac8461824_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/11f88ec7f0c4c0adcbb0374dee4f83e92e5a3d7c7ca03461dab7c98ac8461824.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1265154573,
+                "link": "https://api.gog.com/products/1265154573",
+                "expanded_link": "https://api.gog.com/products/1265154573"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1265154573",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1265154573"
+    },
+    "price": {
+        "final": "R$ 26,89",
+        "base": "R$ 26,89",
+        "discount": null,
+        "finalMoney": {
+            "amount": "26.89",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "26.89",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Sexual Content",
+            "slug": "sexual-content",
+            "name_en": "Sexual Content"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        },
+        {
+            "name": "Movie",
+            "slug": "movie",
+            "name_en": "Movie"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 4,
+        "positive_percentage": 40.0,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

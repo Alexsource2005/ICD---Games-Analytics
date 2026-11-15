@@ -53,13 +53,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1522747276"
     },
     "price": {
-        "final": "R$ 63,99",
+        "final": "R$ 9,59",
         "base": "R$ 63,99",
-        "discount": null,
+        "discount": "-85%",
         "finalMoney": {
-            "amount": "63.99",
+            "amount": "9.59",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "54.40"
         },
         "baseMoney": {
             "amount": "63.99",
@@ -84,68 +84,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "RTS",
-            "slug": "rts"
-        },
-        {
-            "name": "Remake",
-            "slug": "remake"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 265,
-        "positive_review_count": 189,
-        "positive_percentage": 71.32,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 265,
-        "reviews_with_rating": 265,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Rico em História",
             "slug": "story-rich",
@@ -206,5 +144,17 @@
             "slug": "remake",
             "name_en": "Remake"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 265,
+        "positive_review_count": 189,
+        "positive_percentage": 71.32,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 265,
+        "reviews_with_rating": 265,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

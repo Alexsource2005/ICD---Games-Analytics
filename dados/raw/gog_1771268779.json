@@ -100,88 +100,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Lovecraftian",
-            "slug": "lovecraftian"
-        },
-        {
-            "name": "Steampunk",
-            "slug": "steampunk"
-        },
-        {
-            "name": "Trains",
-            "slug": "trains"
-        },
-        {
-            "name": "Petting Dogs",
-            "slug": "petting-dogs"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 55,
-        "positive_review_count": 27,
-        "positive_percentage": 49.09,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 55,
-        "reviews_with_rating": 55,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -266,5 +184,17 @@
             "slug": "petting-dogs",
             "name_en": "Petting Dogs"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 55,
+        "positive_review_count": 27,
+        "positive_percentage": 49.09,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 55,
+        "reviews_with_rating": 55,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

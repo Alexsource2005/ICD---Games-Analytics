@@ -1,0 +1,159 @@
+{
+    "id": 1102856701,
+    "title": "My Friend Pedro",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/my_friend_pedro",
+    "slug": "my_friend_pedro",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/my_friend_pedro",
+        "product_card": "https://www.gog.com/game/my_friend_pedro",
+        "support": "https://www.gog.com/support/my_friend_pedro",
+        "forum": "https://www.gog.com/forum/my_friend_pedro"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-06-20T15:55:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/ccba0f2c46dae8dd7df2c3df0dba55fc619aa55c4e465ee8431cccad3b06acb0.jpg",
+        "logo": "//images-2.gog-statics.com/762861befc69b31b7ae1dc7fadf5454c319c37c37647d9c0d21d624d45868636_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/762861befc69b31b7ae1dc7fadf5454c319c37c37647d9c0d21d624d45868636_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/8bd870e42b29ed39d1be45d14397e07dc820a2d893b6166a02f093aa98608266_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/8bd870e42b29ed39d1be45d14397e07dc820a2d893b6166a02f093aa98608266_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/8bd870e42b29ed39d1be45d14397e07dc820a2d893b6166a02f093aa98608266_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/8bd870e42b29ed39d1be45d14397e07dc820a2d893b6166a02f093aa98608266_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/8bd870e42b29ed39d1be45d14397e07dc820a2d893b6166a02f093aa98608266.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1597428998,
+                "link": "https://api.gog.com/products/1597428998",
+                "expanded_link": "https://api.gog.com/products/1597428998"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1597428998",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1597428998"
+    },
+    "price": {
+        "final": "R$ 11,39",
+        "base": "R$ 37,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "11.39",
+            "currency": "BRL",
+            "discount": "26.60"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 68,
+        "positive_review_count": 57,
+        "positive_percentage": 83.82,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 68,
+        "reviews_with_rating": 68,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

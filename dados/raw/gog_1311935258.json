@@ -1,0 +1,186 @@
+{
+    "id": 1311935258,
+    "title": "The Ember Guardian",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_ember_guardian",
+    "slug": "the_ember_guardian",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_ember_guardian",
+        "product_card": "https://www.gog.com/game/the_ember_guardian",
+        "support": "https://www.gog.com/support/the_ember_guardian",
+        "forum": "https://www.gog.com/forum/the_ember_guardian"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-07-23T15:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/798272c1d1488ad27c2718e2d049b591cab6b92ca691246093da0e5acca33d34.jpg",
+        "logo": "//images-1.gog-statics.com/6b79cde1ec9d6540b2570b225a8a87022e4e5b473508663bf013a2d802f0e667_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/6b79cde1ec9d6540b2570b225a8a87022e4e5b473508663bf013a2d802f0e667_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/0814c52ce8d3a52c55100ae26969324d0ba1aa7776456f00e31b1f14fd5b0f1d_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/0814c52ce8d3a52c55100ae26969324d0ba1aa7776456f00e31b1f14fd5b0f1d_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/0814c52ce8d3a52c55100ae26969324d0ba1aa7776456f00e31b1f14fd5b0f1d_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/0814c52ce8d3a52c55100ae26969324d0ba1aa7776456f00e31b1f14fd5b0f1d_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/0814c52ce8d3a52c55100ae26969324d0ba1aa7776456f00e31b1f14fd5b0f1d.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1274178853,
+                "link": "https://api.gog.com/products/1274178853",
+                "expanded_link": "https://api.gog.com/products/1274178853"
+            },
+            {
+                "id": 1322298056,
+                "link": "https://api.gog.com/products/1322298056",
+                "expanded_link": "https://api.gog.com/products/1322298056"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1274178853,1322298056",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1274178853,1322298056"
+    },
+    "price": {
+        "final": "R$ 47,59",
+        "base": "R$ 67,99",
+        "discount": "-30%",
+        "finalMoney": {
+            "amount": "47.59",
+            "currency": "BRL",
+            "discount": "20.40"
+        },
+        "baseMoney": {
+            "amount": "67.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Tiro",
+            "slug": "shooter",
+            "name_en": "Shooter"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Tower Defense",
+            "slug": "tower-defense",
+            "name_en": "Tower Defense"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 2,
+        "positive_percentage": 100.0,
+        "average_rating": 5.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

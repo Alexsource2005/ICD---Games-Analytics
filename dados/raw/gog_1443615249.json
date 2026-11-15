@@ -1,0 +1,155 @@
+{
+    "id": 1443615249,
+    "title": "Mushroom 11",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/mushroom_11",
+    "slug": "mushroom_11",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/mushroom_11",
+        "product_card": "https://www.gog.com/game/mushroom_11",
+        "support": "https://www.gog.com/support/mushroom_11",
+        "forum": "https://www.gog.com/forum/mushroom_11"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": null,
+    "images": {
+        "background": "//images-1.gog-statics.com/67d4ed3d9c73100776f1b0181abf3c55ba1ff4a6bf14272c6e3426bb7973e50c.jpg",
+        "logo": "//images-1.gog-statics.com/fc5b84041cb555c15e5f3e6bb598382632569a7d300c95913679892d3d619984_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/fc5b84041cb555c15e5f3e6bb598382632569a7d300c95913679892d3d619984_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/4f69c6020f55e1ddafabb63a07b36f35f3c33c9534b635d6b9c0788c54c4311a_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/4f69c6020f55e1ddafabb63a07b36f35f3c33c9534b635d6b9c0788c54c4311a_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/4f69c6020f55e1ddafabb63a07b36f35f3c33c9534b635d6b9c0788c54c4311a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/4f69c6020f55e1ddafabb63a07b36f35f3c33c9534b635d6b9c0788c54c4311a_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/4f69c6020f55e1ddafabb63a07b36f35f3c33c9534b635d6b9c0788c54c4311a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1444761329,
+                "link": "https://api.gog.com/products/1444761329",
+                "expanded_link": "https://api.gog.com/products/1444761329"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1444761329",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1444761329"
+    },
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 1,
+        "positive_percentage": 100.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

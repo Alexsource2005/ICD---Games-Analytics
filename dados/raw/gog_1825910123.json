@@ -89,68 +89,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Comedy",
-            "slug": "comedy"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 66,
-        "positive_review_count": 45,
-        "positive_percentage": 68.18,
-        "average_rating": 3.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 66,
-        "reviews_with_rating": 66,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -210,5 +148,17 @@
             "slug": "comedy",
             "name_en": "Comedy"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 66,
+        "positive_review_count": 45,
+        "positive_percentage": 68.18,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 66,
+        "reviews_with_rating": 66,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

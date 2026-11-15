@@ -54,51 +54,60 @@
     "genres": [
         {
             "name": "Role-playing",
-            "slug": "rpg"
+            "slug": "rpg",
+            "name_en": "Role-playing"
         },
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
-            "name": "Open World",
-            "slug": "open-world"
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
         }
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Role-playing",
-            "slug": "role-playing"
+            "slug": "role-playing",
+            "name_en": "Role-playing"
         },
         {
             "name": "Classic",
-            "slug": "classic"
+            "slug": "classic",
+            "name_en": "Classic"
         },
         {
-            "name": "Open World",
-            "slug": "open-world"
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
         },
         {
             "name": "Good Old Game",
-            "slug": "good-old-game"
+            "slug": "good-old-game",
+            "name_en": "Good Old Game"
         },
         {
             "name": "Free Game",
-            "slug": "freegame"
+            "slug": "freegame",
+            "name_en": "Free Game"
         }
     ],
     "gog_reviews": {
-        "review_count": 119,
-        "positive_review_count": 89,
-        "positive_percentage": 74.79,
+        "review_count": 120,
+        "positive_review_count": 90,
+        "positive_percentage": 75.0,
         "average_rating": 4.1,
         "positive_threshold_stars": 3,
-        "reviews_collected": 119,
-        "reviews_with_rating": 119,
+        "reviews_collected": 120,
+        "reviews_with_rating": 120,
         "all_reviews_collected": true,
         "source": "GOG reviews API",
         "status": "calculado_com_todas_as_reviews"

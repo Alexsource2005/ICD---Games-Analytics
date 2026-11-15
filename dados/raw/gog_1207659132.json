@@ -75,76 +75,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "JRPG",
-            "slug": "jrpg"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Modern",
-            "slug": "modern"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 62,
-        "positive_review_count": 39,
-        "positive_percentage": 62.9,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 62,
-        "reviews_with_rating": 62,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -213,5 +143,17 @@
             "slug": "short",
             "name_en": "Short"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 62,
+        "positive_review_count": 39,
+        "positive_percentage": 62.9,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 62,
+        "reviews_with_rating": 62,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

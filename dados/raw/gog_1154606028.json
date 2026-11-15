@@ -1,0 +1,166 @@
+{
+    "id": 1154606028,
+    "title": "West of Loathing",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/west_of_loathing",
+    "slug": "west_of_loathing",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/west_of_loathing",
+        "product_card": "https://www.gog.com/game/west_of_loathing",
+        "support": "https://www.gog.com/support/west_of_loathing",
+        "forum": "https://www.gog.com/forum/west_of_loathing"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-11-16T14:55:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/684d5a9d5e57768f1ae27caf4a2b72de76f558b49fb4a12c4758a54039716f4c.jpg",
+        "logo": "//images-1.gog-statics.com/b96fc80eae76421fd9b805d05ee1f8e9cdaa672cc0a7bb4b530755d096cc0b83_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/b96fc80eae76421fd9b805d05ee1f8e9cdaa672cc0a7bb4b530755d096cc0b83_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/15ca3c3f5f26d9859b3c976f102469b477dae72e212d41829f7b410df1244144_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/15ca3c3f5f26d9859b3c976f102469b477dae72e212d41829f7b410df1244144_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/15ca3c3f5f26d9859b3c976f102469b477dae72e212d41829f7b410df1244144_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/15ca3c3f5f26d9859b3c976f102469b477dae72e212d41829f7b410df1244144_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/15ca3c3f5f26d9859b3c976f102469b477dae72e212d41829f7b410df1244144.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1450564046,
+                "link": "https://api.gog.com/products/1450564046",
+                "expanded_link": "https://api.gog.com/products/1450564046"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1450564046",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1450564046"
+    },
+    "price": {
+        "final": "R$ 9,09",
+        "base": "R$ 22,79",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "9.09",
+            "currency": "BRL",
+            "discount": "13.70"
+        },
+        "baseMoney": {
+            "amount": "22.79",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Comedy",
+            "slug": "comedy",
+            "name_en": "Comedy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Comedy",
+            "slug": "comedy",
+            "name_en": "Comedy"
+        },
+        {
+            "name": "Western",
+            "slug": "western",
+            "name_en": "Western"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 59,
+        "positive_review_count": 49,
+        "positive_percentage": 83.05,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 59,
+        "reviews_with_rating": 59,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "West of Loathing"
+}

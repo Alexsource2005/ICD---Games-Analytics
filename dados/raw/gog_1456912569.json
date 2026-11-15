@@ -90,80 +90,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Shooter",
-            "slug": "shooter"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        },
-        {
-            "name": "Bullet Hell",
-            "slug": "bullet-hell"
-        },
-        {
-            "name": "Twin Stick Shooter",
-            "slug": "twin-stick-shooter"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 122,
-        "positive_review_count": 99,
-        "positive_percentage": 81.15,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 122,
-        "reviews_with_rating": 122,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -238,5 +164,17 @@
             "slug": "twin-stick-shooter",
             "name_en": "Twin Stick Shooter"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 122,
+        "positive_review_count": 99,
+        "positive_percentage": 81.15,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 122,
+        "reviews_with_rating": 122,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

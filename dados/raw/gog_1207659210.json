@@ -1,0 +1,196 @@
+{
+    "id": 1207659210,
+    "title": "Don't Starve",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dont_starve",
+    "slug": "dont_starve",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/dont_starve",
+        "product_card": "https://www.gog.com/game/dont_starve",
+        "support": "https://www.gog.com/support/dont_starve",
+        "forum": "https://www.gog.com/forum/dont_starve"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2013-04-23T08:00:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/bb2278b915d81ea511529e93199e6239cb10e45864916a3fed8af5f1d033a1ac.jpg",
+        "logo": "//images-4.gog-statics.com/bd97997c37d8a4ae87f6b3db62b5cbb11e41330726ee30ab8e58dc246774c068_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/bd97997c37d8a4ae87f6b3db62b5cbb11e41330726ee30ab8e58dc246774c068_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/014f9aa068ba522168a8adadc19cb9adf5aaac9fdd826305028048b825317e36_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/014f9aa068ba522168a8adadc19cb9adf5aaac9fdd826305028048b825317e36_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/014f9aa068ba522168a8adadc19cb9adf5aaac9fdd826305028048b825317e36_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/014f9aa068ba522168a8adadc19cb9adf5aaac9fdd826305028048b825317e36_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/014f9aa068ba522168a8adadc19cb9adf5aaac9fdd826305028048b825317e36.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1207664293,
+                "link": "https://api.gog.com/products/1207664293",
+                "expanded_link": "https://api.gog.com/products/1207664293"
+            },
+            {
+                "id": 1459416807,
+                "link": "https://api.gog.com/products/1459416807",
+                "expanded_link": "https://api.gog.com/products/1459416807"
+            },
+            {
+                "id": 2111278007,
+                "link": "https://api.gog.com/products/2111278007",
+                "expanded_link": "https://api.gog.com/products/2111278007"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1207664293,1459416807,2111278007",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1207664293,1459416807,2111278007"
+    },
+    "price": {
+        "final": "R$ 20,69",
+        "base": "R$ 20,69",
+        "discount": null,
+        "finalMoney": {
+            "amount": "20.69",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "20.69",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Cartoony",
+            "slug": "cartoony",
+            "name_en": "Cartoony"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Survival Horror",
+            "slug": "survival-horror",
+            "name_en": "Survival Horror"
+        },
+        {
+            "name": "Surreal",
+            "slug": "surreal",
+            "name_en": "Surreal"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 128,
+        "positive_review_count": 100,
+        "positive_percentage": 78.12,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 128,
+        "reviews_with_rating": 128,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -54,13 +54,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1442564308"
     },
     "price": {
-        "final": "R$ 33,99",
+        "final": "R$ 6,79",
         "base": "R$ 33,99",
-        "discount": null,
+        "discount": "-80%",
         "finalMoney": {
-            "amount": "33.99",
+            "amount": "6.79",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "27.20"
         },
         "baseMoney": {
             "amount": "33.99",
@@ -85,72 +85,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        },
-        {
-            "name": "Zombies",
-            "slug": "zombies"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 9,
-        "positive_review_count": 2,
-        "positive_percentage": 22.22,
-        "average_rating": 3.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 9,
-        "reviews_with_rating": 9,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -216,5 +150,17 @@
             "slug": "zombies",
             "name_en": "Zombies"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 2,
+        "positive_percentage": 22.22,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -1,0 +1,145 @@
+{
+    "id": 1207665903,
+    "title": "Drox Operative",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/drox_operative",
+    "slug": "drox_operative",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/drox_operative",
+        "product_card": "https://www.gog.com/game/drox_operative",
+        "support": "https://www.gog.com/support/drox_operative",
+        "forum": "https://www.gog.com/forum/drox_operative"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2014-12-30T08:00:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/660ef5efbc4795996c7bec06264d858f0217b07adfc9ec8495d2ba0784c95469.jpg",
+        "logo": "//images-2.gog-statics.com/34ca9aefbd8a6d3bc3a99e3dddf041d9d867afa22a1fc69b18d2337066be7575_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/34ca9aefbd8a6d3bc3a99e3dddf041d9d867afa22a1fc69b18d2337066be7575_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/f3648a75495857d2df1c11a7481b6c6b860f6d831d28c4d5cdf2b8f4585e9330_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/f3648a75495857d2df1c11a7481b6c6b860f6d831d28c4d5cdf2b8f4585e9330_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/f3648a75495857d2df1c11a7481b6c6b860f6d831d28c4d5cdf2b8f4585e9330_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/f3648a75495857d2df1c11a7481b6c6b860f6d831d28c4d5cdf2b8f4585e9330_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/f3648a75495857d2df1c11a7481b6c6b860f6d831d28c4d5cdf2b8f4585e9330.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1207665913,
+                "link": "https://api.gog.com/products/1207665913",
+                "expanded_link": "https://api.gog.com/products/1207665913"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1207665913",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1207665913"
+    },
+    "price": {
+        "final": "R$ 9,25",
+        "base": "R$ 36,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "9.25",
+            "currency": "BRL",
+            "discount": "27.74"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 22,
+        "positive_review_count": 12,
+        "positive_percentage": 54.55,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 22,
+        "reviews_with_rating": 22,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

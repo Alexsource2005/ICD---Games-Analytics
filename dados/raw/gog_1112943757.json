@@ -89,84 +89,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Tactical RPG",
-            "slug": "tactical-rpg"
-        },
-        {
-            "name": "Bullet Hell",
-            "slug": "bullet-hell"
-        },
-        {
-            "name": "Deckbuilding",
-            "slug": "deckbuilding"
-        },
-        {
-            "name": "Tower Defense",
-            "slug": "tower-defense"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 28,
-        "positive_review_count": 18,
-        "positive_percentage": 64.29,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 28,
-        "reviews_with_rating": 28,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -246,5 +168,17 @@
             "slug": "tower-defense",
             "name_en": "Tower Defense"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 28,
+        "positive_review_count": 18,
+        "positive_percentage": 64.29,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 28,
+        "reviews_with_rating": 28,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

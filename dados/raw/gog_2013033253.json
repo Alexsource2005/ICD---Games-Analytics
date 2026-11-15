@@ -110,72 +110,6 @@
     ],
     "tags": [
         {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "Base Building",
-            "slug": "base-building"
-        },
-        {
-            "name": "Grand Strategy",
-            "slug": "grand-strategy"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        },
-        {
-            "name": "Board Game",
-            "slug": "board-game"
-        },
-        {
-            "name": "Tabletop",
-            "slug": "tabletop"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 46,
-        "positive_review_count": 33,
-        "positive_percentage": 71.74,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 46,
-        "reviews_with_rating": 46,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Estratégia",
             "slug": "strategy",
             "name_en": "Strategy"
@@ -240,5 +174,17 @@
             "slug": "tabletop",
             "name_en": "Tabletop"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 46,
+        "positive_review_count": 33,
+        "positive_percentage": 71.74,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 46,
+        "reviews_with_rating": 46,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

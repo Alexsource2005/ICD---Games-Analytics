@@ -1,0 +1,155 @@
+{
+    "id": 1892000832,
+    "title": "Phoenix Springs",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/phoenix_springs",
+    "slug": "phoenix_springs",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/phoenix_springs",
+        "product_card": "https://www.gog.com/game/phoenix_springs",
+        "support": "https://www.gog.com/support/phoenix_springs",
+        "forum": "https://www.gog.com/forum/phoenix_springs"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-11-13T14:55:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/13ab2ec787f8009ae61c748cf06a28b6e6a328d0e85394b42f88efbbe1b14807.jpg",
+        "logo": "//images-1.gog-statics.com/1dd48e0bd045e6bb5827bc4176dd026dfc2b0fc973e4043f97cc154824a5fe86_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/1dd48e0bd045e6bb5827bc4176dd026dfc2b0fc973e4043f97cc154824a5fe86_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/d305be4c3c52268268671067a3dec53b181e8a704456168a4abd2630588608a5_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/d305be4c3c52268268671067a3dec53b181e8a704456168a4abd2630588608a5_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/d305be4c3c52268268671067a3dec53b181e8a704456168a4abd2630588608a5_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/d305be4c3c52268268671067a3dec53b181e8a704456168a4abd2630588608a5_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/d305be4c3c52268268671067a3dec53b181e8a704456168a4abd2630588608a5.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1823486730,
+                "link": "https://api.gog.com/products/1823486730",
+                "expanded_link": "https://api.gog.com/products/1823486730"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1823486730",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1823486730"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 59,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "30.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        },
+        {
+            "name": "Detective-mystery",
+            "slug": "detective",
+            "name_en": "Detective-mystery"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Investigation",
+            "slug": "investigation",
+            "name_en": "Investigation"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        },
+        {
+            "name": "Detective-mystery",
+            "slug": "detective",
+            "name_en": "Detective-mystery"
+        },
+        {
+            "name": "Psychological",
+            "slug": "psychological",
+            "name_en": "Psychological"
+        },
+        {
+            "name": "Noir",
+            "slug": "noir",
+            "name_en": "Noir"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 3,
+        "positive_percentage": 60.0,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

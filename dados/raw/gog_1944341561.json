@@ -1,0 +1,172 @@
+{
+    "id": 1944341561,
+    "title": "Phantom Doctrine",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/phantom_doctrine",
+    "slug": "phantom_doctrine",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/phantom_doctrine",
+        "product_card": "https://www.gog.com/game/phantom_doctrine",
+        "support": "https://www.gog.com/support/phantom_doctrine",
+        "forum": "https://www.gog.com/forum/phantom_doctrine"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-08-28T18:59:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/e4fc118ba36eeaa9f8065115587dee13cc1e56ba7bca947d8c68ccec239b5f5f.jpg",
+        "logo": "//images-3.gog-statics.com/72a66fec8ba3f0096dff91934181cb3a6318b552e95bed8dd6f031a59508e41b_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/72a66fec8ba3f0096dff91934181cb3a6318b552e95bed8dd6f031a59508e41b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/3581e3b5b5beae9e0e4f60cbef71b0463b383181e2d05528af22bb68fa77cc89_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/3581e3b5b5beae9e0e4f60cbef71b0463b383181e2d05528af22bb68fa77cc89_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/3581e3b5b5beae9e0e4f60cbef71b0463b383181e2d05528af22bb68fa77cc89_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/3581e3b5b5beae9e0e4f60cbef71b0463b383181e2d05528af22bb68fa77cc89_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/3581e3b5b5beae9e0e4f60cbef71b0463b383181e2d05528af22bb68fa77cc89.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1347414063,
+                "link": "https://api.gog.com/products/1347414063",
+                "expanded_link": "https://api.gog.com/products/1347414063"
+            },
+            {
+                "id": 1430956259,
+                "link": "https://api.gog.com/products/1430956259",
+                "expanded_link": "https://api.gog.com/products/1430956259"
+            },
+            {
+                "id": 1969239359,
+                "link": "https://api.gog.com/products/1969239359",
+                "expanded_link": "https://api.gog.com/products/1969239359"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1347414063,1430956259,1969239359",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1347414063,1430956259,1969239359"
+    },
+    "price": {
+        "final": "R$ 7,29",
+        "base": "R$ 72,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "7.29",
+            "currency": "BRL",
+            "discount": "65.70"
+        },
+        "baseMoney": {
+            "amount": "72.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Mature",
+            "slug": "mature",
+            "name_en": "Mature"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Stealth",
+            "slug": "stealth",
+            "name_en": "Stealth"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 84,
+        "positive_review_count": 61,
+        "positive_percentage": 72.62,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 84,
+        "reviews_with_rating": 84,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

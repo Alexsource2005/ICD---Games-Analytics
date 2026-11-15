@@ -1,0 +1,170 @@
+{
+    "id": 1621159343,
+    "title": "Tails of Iron",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/tails_of_iron",
+    "slug": "tails_of_iron",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/tails_of_iron",
+        "product_card": "https://www.gog.com/game/tails_of_iron",
+        "support": "https://www.gog.com/support/tails_of_iron",
+        "forum": "https://www.gog.com/forum/tails_of_iron"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-06-03T14:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/2f510646fe291b1eb6b0c36c82d887a15293d37d637719e59f2fdd1ecf534132.jpg",
+        "logo": "//images-3.gog-statics.com/e3c0bd5fe973e540822a4c18f53c9af9b15ce6a7514008fe7481c8bc3442d2f4_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/e3c0bd5fe973e540822a4c18f53c9af9b15ce6a7514008fe7481c8bc3442d2f4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/af694526a752c8b2ec049e43f3b9c0c10cf289d12d2afba9f88b216bf17bf3d4_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/af694526a752c8b2ec049e43f3b9c0c10cf289d12d2afba9f88b216bf17bf3d4_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/af694526a752c8b2ec049e43f3b9c0c10cf289d12d2afba9f88b216bf17bf3d4_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/af694526a752c8b2ec049e43f3b9c0c10cf289d12d2afba9f88b216bf17bf3d4_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/af694526a752c8b2ec049e43f3b9c0c10cf289d12d2afba9f88b216bf17bf3d4.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1209670251,
+                "link": "https://api.gog.com/products/1209670251",
+                "expanded_link": "https://api.gog.com/products/1209670251"
+            },
+            {
+                "id": 1417182616,
+                "link": "https://api.gog.com/products/1417182616",
+                "expanded_link": "https://api.gog.com/products/1417182616"
+            },
+            {
+                "id": 1954984750,
+                "link": "https://api.gog.com/products/1954984750",
+                "expanded_link": "https://api.gog.com/products/1954984750"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1209670251,1417182616,1954984750",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1209670251,1417182616,1954984750"
+    },
+    "price": {
+        "final": "R$ 9,59",
+        "base": "R$ 79,99",
+        "discount": "-88%",
+        "finalMoney": {
+            "amount": "9.59",
+            "currency": "BRL",
+            "discount": "70.40"
+        },
+        "baseMoney": {
+            "amount": "79.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Narrative",
+            "slug": "narrative",
+            "name_en": "Narrative"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Narrative",
+            "slug": "narrative",
+            "name_en": "Narrative"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        },
+        {
+            "name": "Souls-like",
+            "slug": "souls-like",
+            "name_en": "Souls-like"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 125,
+        "positive_review_count": 111,
+        "positive_percentage": 88.8,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 125,
+        "reviews_with_rating": 125,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,129 @@
+{
+    "id": 1432565635,
+    "title": "Subject 13",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/subject_13",
+    "slug": "subject_13",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/subject_13",
+        "product_card": "https://www.gog.com/game/subject_13",
+        "support": "https://www.gog.com/support/subject_13",
+        "forum": "https://www.gog.com/forum/subject_13"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2015-05-28T11:59:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/bb1a34decdbf6499eccb39d100d52478f1e5a7b46d6c69f830e7d5ace410653a.jpg",
+        "logo": "//images-3.gog-statics.com/eb0d2d69ad11cd2162d764808986d037a8adf40c5622d9524df93e79c3b08e43_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/eb0d2d69ad11cd2162d764808986d037a8adf40c5622d9524df93e79c3b08e43_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/bb951fd16e9e2a1cd1101bd07585cf805665ee5402dc2a192f162a7bfc92a427_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/bb951fd16e9e2a1cd1101bd07585cf805665ee5402dc2a192f162a7bfc92a427_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/bb951fd16e9e2a1cd1101bd07585cf805665ee5402dc2a192f162a7bfc92a427_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/bb951fd16e9e2a1cd1101bd07585cf805665ee5402dc2a192f162a7bfc92a427_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/bb951fd16e9e2a1cd1101bd07585cf805665ee5402dc2a192f162a7bfc92a427.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 19,99",
+        "base": "R$ 19,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 35,
+        "positive_review_count": 10,
+        "positive_percentage": 28.57,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 35,
+        "reviews_with_rating": 35,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -106,80 +106,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Romance",
-            "slug": "romance"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Dating Sim",
-            "slug": "dating-sim"
-        },
-        {
-            "name": "Comedy",
-            "slug": "comedy"
-        },
-        {
-            "name": "Dark Comedy",
-            "slug": "dark-comedy"
-        },
-        {
-            "name": "Text-Based",
-            "slug": "text-based"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 22,
-        "positive_review_count": 15,
-        "positive_percentage": 68.18,
-        "average_rating": 3.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 22,
-        "reviews_with_rating": 22,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -253,5 +179,17 @@
             "slug": "text-based",
             "name_en": "Text-Based"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 22,
+        "positive_review_count": 15,
+        "positive_percentage": 68.18,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 22,
+        "reviews_with_rating": 22,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

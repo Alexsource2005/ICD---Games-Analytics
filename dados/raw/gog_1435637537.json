@@ -1,0 +1,183 @@
+{
+    "id": 1435637537,
+    "title": "Fatal Twelve",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/fatal_twelve",
+    "slug": "fatal_twelve",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "jp": "日本語",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/fatal_twelve",
+        "product_card": "https://www.gog.com/game/fatal_twelve",
+        "support": "https://www.gog.com/support/fatal_twelve",
+        "forum": "https://www.gog.com/forum/fatal_twelve"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-01-22T14:50:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/28e8d8b753cc5b325d4ddac235cb39b7e9540b09302f3adf20292c2a3015bb1f.jpg",
+        "logo": "//images-2.gog-statics.com/20616a933fc4f1f564d749e37defd04f176f1c26026f07ee2dd4a24a7465f539_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/20616a933fc4f1f564d749e37defd04f176f1c26026f07ee2dd4a24a7465f539_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/995f5243ae50410b80fcd950db0d62c73852670e861038b219d3f6dc65c5255d_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/995f5243ae50410b80fcd950db0d62c73852670e861038b219d3f6dc65c5255d_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/995f5243ae50410b80fcd950db0d62c73852670e861038b219d3f6dc65c5255d_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/995f5243ae50410b80fcd950db0d62c73852670e861038b219d3f6dc65c5255d_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/995f5243ae50410b80fcd950db0d62c73852670e861038b219d3f6dc65c5255d.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1128508635,
+                "link": "https://api.gog.com/products/1128508635",
+                "expanded_link": "https://api.gog.com/products/1128508635"
+            },
+            {
+                "id": 1214566076,
+                "link": "https://api.gog.com/products/1214566076",
+                "expanded_link": "https://api.gog.com/products/1214566076"
+            },
+            {
+                "id": 2093172152,
+                "link": "https://api.gog.com/products/2093172152",
+                "expanded_link": "https://api.gog.com/products/2093172152"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1128508635,1214566076,2093172152",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1128508635,1214566076,2093172152"
+    },
+    "price": {
+        "final": "R$ 18,99",
+        "base": "R$ 37,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "18.99",
+            "currency": "BRL",
+            "discount": "19.00"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Virtual life",
+            "slug": "virtuallife",
+            "name_en": "Virtual life"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "LGBTQ+",
+            "slug": "lgbtq-plus",
+            "name_en": "LGBTQ+"
+        },
+        {
+            "name": "Dating Sim",
+            "slug": "dating-sim",
+            "name_en": "Dating Sim"
+        },
+        {
+            "name": "LifeSim",
+            "slug": "lifesim",
+            "name_en": "LifeSim"
+        },
+        {
+            "name": "Virtual life",
+            "slug": "virtual-life",
+            "name_en": "Virtual life"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 4,
+        "positive_percentage": 66.67,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

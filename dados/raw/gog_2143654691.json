@@ -1,0 +1,177 @@
+{
+    "id": 2143654691,
+    "title": "Heroes of Hammerwatch",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/heroes_of_hammerwatch",
+    "slug": "heroes_of_hammerwatch",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/heroes_of_hammerwatch",
+        "product_card": "https://www.gog.com/game/heroes_of_hammerwatch",
+        "support": "https://www.gog.com/support/heroes_of_hammerwatch",
+        "forum": "https://www.gog.com/forum/heroes_of_hammerwatch"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-03-01T21:59:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/635e167b1a3ff5c010f00b6cd392649e8c3a79d06b3f17ab655a3ca55cb07647.jpg",
+        "logo": "//images-2.gog-statics.com/f5cd4271e3b45717bbbc08da9fc50551e5624fd5ab16875a11fada9af1caedad_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/f5cd4271e3b45717bbbc08da9fc50551e5624fd5ab16875a11fada9af1caedad_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/57df2b7989b185e742357bc543f161248e2e8fc87f136555e18cf52fb72135de_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/57df2b7989b185e742357bc543f161248e2e8fc87f136555e18cf52fb72135de_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/57df2b7989b185e742357bc543f161248e2e8fc87f136555e18cf52fb72135de_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/57df2b7989b185e742357bc543f161248e2e8fc87f136555e18cf52fb72135de_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/57df2b7989b185e742357bc543f161248e2e8fc87f136555e18cf52fb72135de.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1284903890,
+                "link": "https://api.gog.com/products/1284903890",
+                "expanded_link": "https://api.gog.com/products/1284903890"
+            },
+            {
+                "id": 1446735407,
+                "link": "https://api.gog.com/products/1446735407",
+                "expanded_link": "https://api.gog.com/products/1446735407"
+            },
+            {
+                "id": 2131309349,
+                "link": "https://api.gog.com/products/2131309349",
+                "expanded_link": "https://api.gog.com/products/2131309349"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1284903890,1446735407,2131309349",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1284903890,1446735407,2131309349"
+    },
+    "price": {
+        "final": "R$ 24,89",
+        "base": "R$ 24,89",
+        "discount": null,
+        "finalMoney": {
+            "amount": "24.89",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "24.89",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 54,
+        "positive_review_count": 23,
+        "positive_percentage": 42.59,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 54,
+        "reviews_with_rating": 54,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

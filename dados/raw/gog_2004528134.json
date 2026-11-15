@@ -1,0 +1,149 @@
+{
+    "id": 2004528134,
+    "title": "Rising Hell",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/rising_hell",
+    "slug": "rising_hell",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/rising_hell",
+        "product_card": "https://www.gog.com/game/rising_hell",
+        "support": "https://www.gog.com/support/rising_hell",
+        "forum": "https://www.gog.com/forum/rising_hell"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-11-10T14:50:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/670588b949cf25361aa9472aac9214972d3c55878234ee2dbbee65122439fe7f.jpg",
+        "logo": "//images-2.gog-statics.com/90fee13e81f3f19d4a2e28ffbbb9675c9b995d1edc041a82f1d1d75b413a7d52_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/90fee13e81f3f19d4a2e28ffbbb9675c9b995d1edc041a82f1d1d75b413a7d52_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/d68c39cf7e651b92511b5821056a7b574697948c4a97964ca04d2a93110c3f46_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/d68c39cf7e651b92511b5821056a7b574697948c4a97964ca04d2a93110c3f46_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/d68c39cf7e651b92511b5821056a7b574697948c4a97964ca04d2a93110c3f46_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/d68c39cf7e651b92511b5821056a7b574697948c4a97964ca04d2a93110c3f46_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/d68c39cf7e651b92511b5821056a7b574697948c4a97964ca04d2a93110c3f46.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1197780270,
+                "link": "https://api.gog.com/products/1197780270",
+                "expanded_link": "https://api.gog.com/products/1197780270"
+            },
+            {
+                "id": 1611037440,
+                "link": "https://api.gog.com/products/1611037440",
+                "expanded_link": "https://api.gog.com/products/1611037440"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1197780270,1611037440",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1197780270,1611037440"
+    },
+    "price": {
+        "final": "R$ 20,69",
+        "base": "R$ 20,69",
+        "discount": null,
+        "finalMoney": {
+            "amount": "20.69",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "20.69",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "rougelike",
+            "name_en": "Roguelike"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        },
+        {
+            "name": "Beat 'em up",
+            "slug": "beat-em-up",
+            "name_en": "Beat 'em up"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 2,
+        "positive_percentage": 50.0,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "Olympia Rising"
+}

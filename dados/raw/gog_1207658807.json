@@ -72,72 +72,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Psychological",
-            "slug": "psychological"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 319,
-        "positive_review_count": 286,
-        "positive_percentage": 89.66,
-        "average_rating": 4.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 319,
-        "reviews_with_rating": 319,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -202,5 +136,17 @@
             "slug": "psychological",
             "name_en": "Psychological"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 319,
+        "positive_review_count": 286,
+        "positive_percentage": 89.66,
+        "average_rating": 4.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 319,
+        "reviews_with_rating": 319,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

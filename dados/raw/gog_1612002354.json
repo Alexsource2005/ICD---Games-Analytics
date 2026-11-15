@@ -112,84 +112,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Survival Horror",
-            "slug": "survival-horror"
-        },
-        {
-            "name": "Good Old Game",
-            "slug": "good-old-game"
-        },
-        {
-            "name": "Remake",
-            "slug": "remake"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 77,
-        "positive_review_count": 65,
-        "positive_percentage": 84.42,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 77,
-        "reviews_with_rating": 77,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -269,5 +191,17 @@
             "slug": "remake",
             "name_en": "Remake"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 77,
+        "positive_review_count": 65,
+        "positive_percentage": 84.42,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 77,
+        "reviews_with_rating": 77,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

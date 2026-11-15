@@ -1,0 +1,148 @@
+{
+    "id": 1455194922,
+    "title": "Bounty Train",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/bounty_train",
+    "slug": "bounty_train",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "pl": "polski",
+        "ru": "русский",
+        "uk": "yкраїнська"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/bounty_train",
+        "product_card": "https://www.gog.com/game/bounty_train",
+        "support": "https://www.gog.com/support/bounty_train",
+        "forum": "https://www.gog.com/forum/bounty_train"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-08-16T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/c1a8f2e86f501c3dc6a9eca6b0ba8017be57c67d7984ebd26743401e281d0f68.jpg",
+        "logo": "//images-2.gog-statics.com/415cc6938f3e0a0c38adf641bd3afd1f4890da0de08f56c80359d6e35ea415a6_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/415cc6938f3e0a0c38adf641bd3afd1f4890da0de08f56c80359d6e35ea415a6_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/3e3d3d740987a438b41779fa3bc3bbdaef64cf36a32549b4915eaa1e67f6c980_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/3e3d3d740987a438b41779fa3bc3bbdaef64cf36a32549b4915eaa1e67f6c980_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/3e3d3d740987a438b41779fa3bc3bbdaef64cf36a32549b4915eaa1e67f6c980_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/3e3d3d740987a438b41779fa3bc3bbdaef64cf36a32549b4915eaa1e67f6c980_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/3e3d3d740987a438b41779fa3bc3bbdaef64cf36a32549b4915eaa1e67f6c980.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1395444119,
+                "link": "https://api.gog.com/products/1395444119",
+                "expanded_link": "https://api.gog.com/products/1395444119"
+            },
+            {
+                "id": 1741374013,
+                "link": "https://api.gog.com/products/1741374013",
+                "expanded_link": "https://api.gog.com/products/1741374013"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1395444119,1741374013",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1395444119,1741374013"
+    },
+    "price": {
+        "final": "R$ 2,69",
+        "base": "R$ 26,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "2.69",
+            "currency": "BRL",
+            "discount": "24.30"
+        },
+        "baseMoney": {
+            "amount": "26.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Trading",
+            "slug": "trading",
+            "name_en": "Trading"
+        },
+        {
+            "name": "Trains",
+            "slug": "trains",
+            "name_en": "Trains"
+        },
+        {
+            "name": "Western",
+            "slug": "western",
+            "name_en": "Western"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 79,
+        "positive_review_count": 51,
+        "positive_percentage": 64.56,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 79,
+        "reviews_with_rating": 79,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

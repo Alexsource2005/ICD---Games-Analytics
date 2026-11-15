@@ -80,84 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Emotional",
-            "slug": "emotional"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Psychological",
-            "slug": "psychological"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 96,
-        "positive_review_count": 56,
-        "positive_percentage": 58.33,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 96,
-        "reviews_with_rating": 96,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -237,5 +159,17 @@
             "slug": "short",
             "name_en": "Short"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 96,
+        "positive_review_count": 56,
+        "positive_percentage": 58.33,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 96,
+        "reviews_with_rating": 96,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

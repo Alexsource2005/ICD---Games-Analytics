@@ -1,0 +1,108 @@
+{
+    "id": 1430953337,
+    "title": "Schein",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/schein",
+    "slug": "schein",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/schein",
+        "product_card": "https://www.gog.com/game/schein",
+        "support": "https://www.gog.com/support/schein",
+        "forum": "https://www.gog.com/forum/schein"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-07-08T14:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/222364ba8278f27f2f3497770e6aedce930921feda3e0621e8eae6101f8eea39.jpg",
+        "logo": "//images-4.gog-statics.com/10c5ed2cadbbfb0e792265ad5bebba941a1604672ba9772c01aa2f23479441de_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/10c5ed2cadbbfb0e792265ad5bebba941a1604672ba9772c01aa2f23479441de_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/7fdb1c25709b99004f89a2a4c1a2a8a507f15846675b8a5adfad1f762e961eb0_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/7fdb1c25709b99004f89a2a4c1a2a8a507f15846675b8a5adfad1f762e961eb0_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/7fdb1c25709b99004f89a2a4c1a2a8a507f15846675b8a5adfad1f762e961eb0_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/7fdb1c25709b99004f89a2a4c1a2a8a507f15846675b8a5adfad1f762e961eb0_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/7fdb1c25709b99004f89a2a4c1a2a8a507f15846675b8a5adfad1f762e961eb0.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 10,89",
+        "base": "R$ 10,89",
+        "discount": null,
+        "finalMoney": {
+            "amount": "10.89",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "10.89",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 3,
+        "positive_review_count": 1,
+        "positive_percentage": 33.33,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 3,
+        "reviews_with_rating": 3,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

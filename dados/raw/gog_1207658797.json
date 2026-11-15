@@ -72,44 +72,6 @@
     "tags": [
         {
             "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 24,
-        "positive_review_count": 21,
-        "positive_percentage": 87.5,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 24,
-        "reviews_with_rating": 24,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Fantasy",
             "slug": "fantasy",
             "name_en": "Fantasy"
         },
@@ -138,5 +100,17 @@
             "slug": "dungeon-crawler",
             "name_en": "Dungeon Crawler"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 24,
+        "positive_review_count": 21,
+        "positive_percentage": 87.5,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 24,
+        "reviews_with_rating": 24,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

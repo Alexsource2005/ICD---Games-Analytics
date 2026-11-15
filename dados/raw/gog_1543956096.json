@@ -1,0 +1,155 @@
+{
+    "id": 1543956096,
+    "title": "Dino Jump Deluxe",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dino_jump",
+    "slug": "dino_jump",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/dino_jump",
+        "product_card": "https://www.gog.com/game/dino_jump",
+        "support": "https://www.gog.com/support/dino_jump",
+        "forum": "https://www.gog.com/forum/dino_jump"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-07-23T18:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/687b483f0fd94cb6d8733a5f47f933b896ae5ec783175239c527f493e6cc67e9.jpg",
+        "logo": "//images-3.gog-statics.com/edd2e4c71ad253922529e3d58107a0f13de6d04e1f1bca55e6fb40c170907f46_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/edd2e4c71ad253922529e3d58107a0f13de6d04e1f1bca55e6fb40c170907f46_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/0d91fd403b75f21679212740f70320adfdb7898146130df77af211da65c80b6c_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/0d91fd403b75f21679212740f70320adfdb7898146130df77af211da65c80b6c_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/0d91fd403b75f21679212740f70320adfdb7898146130df77af211da65c80b6c_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/0d91fd403b75f21679212740f70320adfdb7898146130df77af211da65c80b6c_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/0d91fd403b75f21679212740f70320adfdb7898146130df77af211da65c80b6c.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1225317333,
+                "link": "https://api.gog.com/products/1225317333",
+                "expanded_link": "https://api.gog.com/products/1225317333"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1225317333",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1225317333"
+    },
+    "price": {
+        "final": "R$ 15,29",
+        "base": "R$ 16,99",
+        "discount": "-10%",
+        "finalMoney": {
+            "amount": "15.29",
+            "currency": "BRL",
+            "discount": "1.70"
+        },
+        "baseMoney": {
+            "amount": "16.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Comedy",
+            "slug": "comedy",
+            "name_en": "Comedy"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        },
+        {
+            "name": "Remake",
+            "slug": "remake",
+            "name_en": "Remake"
+        },
+        {
+            "name": "Dinosaurs",
+            "slug": "dinosaurs",
+            "name_en": "Dinosaurs"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 0,
+        "positive_percentage": 0.0,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

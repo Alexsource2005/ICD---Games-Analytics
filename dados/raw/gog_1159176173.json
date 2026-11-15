@@ -93,68 +93,6 @@
     ],
     "tags": [
         {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        },
-        {
-            "name": "Nature",
-            "slug": "nature"
-        },
-        {
-            "name": "Cats",
-            "slug": "cats"
-        },
-        {
-            "name": "Board Game",
-            "slug": "board-game"
-        },
-        {
-            "name": "Tabletop",
-            "slug": "tabletop"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 4,
-        "positive_review_count": 4,
-        "positive_percentage": 100.0,
-        "average_rating": 4.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 4,
-        "reviews_with_rating": 4,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Estratégia",
             "slug": "strategy",
             "name_en": "Strategy"
@@ -214,5 +152,17 @@
             "slug": "tabletop",
             "name_en": "Tabletop"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 4,
+        "positive_percentage": 100.0,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

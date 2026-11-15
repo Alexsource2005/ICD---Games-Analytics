@@ -1,0 +1,136 @@
+{
+    "id": 1460948999,
+    "title": "Dreambreak",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dreambreak",
+    "slug": "dreambreak",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/dreambreak",
+        "product_card": "https://www.gog.com/game/dreambreak",
+        "support": "https://www.gog.com/support/dreambreak",
+        "forum": "https://www.gog.com/forum/dreambreak"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-07-21T20:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/862f7ed70b7f46c3615dd27f460b56e5f3c2693f3d1ef3f2f7aa68c5d93de8d5.jpg",
+        "logo": "//images-2.gog-statics.com/121a945a99e8d5f3099e0217dd1365e76001b1fa54a95480aeca164884ee6789_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/121a945a99e8d5f3099e0217dd1365e76001b1fa54a95480aeca164884ee6789_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/b4156950d964f553f1dc919f29212671730f1151841776fcf5ef38b1b2b60462_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/b4156950d964f553f1dc919f29212671730f1151841776fcf5ef38b1b2b60462_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/b4156950d964f553f1dc919f29212671730f1151841776fcf5ef38b1b2b60462_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/b4156950d964f553f1dc919f29212671730f1151841776fcf5ef38b1b2b60462_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/b4156950d964f553f1dc919f29212671730f1151841776fcf5ef38b1b2b60462.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1687836307,
+                "link": "https://api.gog.com/products/1687836307",
+                "expanded_link": "https://api.gog.com/products/1687836307"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1687836307",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1687836307"
+    },
+    "price": {
+        "final": "R$ 19,49",
+        "base": "R$ 19,49",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.49",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Cyberpunk",
+            "slug": "cyberpunk",
+            "name_en": "Cyberpunk"
+        },
+        {
+            "name": "Short",
+            "slug": "short",
+            "name_en": "Short"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 8,
+        "positive_review_count": 1,
+        "positive_percentage": 12.5,
+        "average_rating": 2.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 8,
+        "reviews_with_rating": 8,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

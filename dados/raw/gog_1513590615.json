@@ -1,0 +1,146 @@
+{
+    "id": 1513590615,
+    "title": "Sky Force Reloaded",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/sky_force_reloaded",
+    "slug": "sky_force_reloaded",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/sky_force_reloaded",
+        "product_card": "https://www.gog.com/game/sky_force_reloaded",
+        "support": "https://www.gog.com/support/sky_force_reloaded",
+        "forum": "https://www.gog.com/forum/sky_force_reloaded"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-10-12T15:00:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/56981d1d7cab71fc0d810f8a0e65bbe68de6ea433403641457d494cc3c2ff3fe.jpg",
+        "logo": "//images-1.gog-statics.com/96eb80bea1fd56db8263fc7ed0a0c2c3ba031104fb9b1f357c2ab10fd7611c2f_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/96eb80bea1fd56db8263fc7ed0a0c2c3ba031104fb9b1f357c2ab10fd7611c2f_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/8b6e2bf835a327ef4b6e2ea79dc65435dd5e93cb80f170326f8235299ec71166_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/8b6e2bf835a327ef4b6e2ea79dc65435dd5e93cb80f170326f8235299ec71166_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/8b6e2bf835a327ef4b6e2ea79dc65435dd5e93cb80f170326f8235299ec71166_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/8b6e2bf835a327ef4b6e2ea79dc65435dd5e93cb80f170326f8235299ec71166_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/8b6e2bf835a327ef4b6e2ea79dc65435dd5e93cb80f170326f8235299ec71166.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2093321210,
+                "link": "https://api.gog.com/products/2093321210",
+                "expanded_link": "https://api.gog.com/products/2093321210"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2093321210",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2093321210"
+    },
+    "price": {
+        "final": "R$ 32,99",
+        "base": "R$ 32,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "32.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Shoot 'em Up",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot 'em Up"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Local Multiplayer",
+            "slug": "local-multiplayer",
+            "name_en": "Local Multiplayer"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        },
+        {
+            "name": "Flight",
+            "slug": "flight",
+            "name_en": "Flight"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 7,
+        "positive_review_count": 6,
+        "positive_percentage": 85.71,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 7,
+        "reviews_with_rating": 7,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

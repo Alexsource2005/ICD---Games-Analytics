@@ -96,68 +96,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Puzzle Platformer",
-            "slug": "puzzle-platformer"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 5,
-        "positive_review_count": 4,
-        "positive_percentage": 80.0,
-        "average_rating": 4.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 5,
-        "reviews_with_rating": 5,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -217,5 +155,17 @@
             "slug": "puzzle-platformer",
             "name_en": "Puzzle Platformer"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 4,
+        "positive_percentage": 80.0,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -81,68 +81,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        },
-        {
-            "name": "Survival Horror",
-            "slug": "survival-horror"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 262,
-        "positive_review_count": 221,
-        "positive_percentage": 84.35,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 262,
-        "reviews_with_rating": 262,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -202,5 +140,17 @@
             "slug": "psychological-horror",
             "name_en": "Psychological Horror"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 262,
+        "positive_review_count": 221,
+        "positive_percentage": 84.35,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 262,
+        "reviews_with_rating": 262,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

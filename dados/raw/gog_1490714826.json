@@ -1,0 +1,141 @@
+{
+    "id": 1490714826,
+    "title": "PLANET ALPHA",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/planet_alpha",
+    "slug": "planet_alpha",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "da": "Dansk",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "ro": "română",
+        "ru": "русский",
+        "sv": "svenska"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/planet_alpha",
+        "product_card": "https://www.gog.com/game/planet_alpha",
+        "support": "https://www.gog.com/support/planet_alpha",
+        "forum": "https://www.gog.com/forum/planet_alpha"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-05-23T14:45:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/ac478162ffd6019d065da2571689b540e86d69d9fde77406d39665331bba10db.jpg",
+        "logo": "//images-1.gog-statics.com/79f74529b86445faf8ce1fcd751986b0f47a4da335396f255116234c2a7121f4_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/79f74529b86445faf8ce1fcd751986b0f47a4da335396f255116234c2a7121f4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/c20d824f5d54026224c30570c002ef4be72ea47d8efb7249fdf0f1d8bbf0de21_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/c20d824f5d54026224c30570c002ef4be72ea47d8efb7249fdf0f1d8bbf0de21_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/c20d824f5d54026224c30570c002ef4be72ea47d8efb7249fdf0f1d8bbf0de21_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/c20d824f5d54026224c30570c002ef4be72ea47d8efb7249fdf0f1d8bbf0de21_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/c20d824f5d54026224c30570c002ef4be72ea47d8efb7249fdf0f1d8bbf0de21.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1093364179,
+                "link": "https://api.gog.com/products/1093364179",
+                "expanded_link": "https://api.gog.com/products/1093364179"
+            },
+            {
+                "id": 1200728430,
+                "link": "https://api.gog.com/products/1200728430",
+                "expanded_link": "https://api.gog.com/products/1200728430"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1093364179,1200728430",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1093364179,1200728430"
+    },
+    "price": {
+        "final": "R$ 7,59",
+        "base": "R$ 37,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "7.59",
+            "currency": "BRL",
+            "discount": "30.40"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 21,
+        "positive_review_count": 10,
+        "positive_percentage": 47.62,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 21,
+        "reviews_with_rating": 21,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

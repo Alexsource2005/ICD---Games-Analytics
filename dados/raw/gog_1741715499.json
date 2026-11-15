@@ -1,0 +1,163 @@
+{
+    "id": 1741715499,
+    "title": "Love n Dream",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/love_n_dream",
+    "slug": "love_n_dream",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "jp": "日本語",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/love_n_dream",
+        "product_card": "https://www.gog.com/game/love_n_dream",
+        "support": "https://www.gog.com/support/love_n_dream",
+        "forum": "https://www.gog.com/forum/general"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-10-10T14:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/3b14668d8f7d5859da4f36e32532e9577b68701cca7ad3d8f63e6f6250fb09de.jpg",
+        "logo": "//images-4.gog-statics.com/1f59c3a533b86eb082880adbdbde228a4743ee8cec82d19c86aeb2011d651a72_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/1f59c3a533b86eb082880adbdbde228a4743ee8cec82d19c86aeb2011d651a72_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/c137e4d823cc9487b31b9f0183cabf99feca361aea9a537030dc86ad1ece7a4b_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/c137e4d823cc9487b31b9f0183cabf99feca361aea9a537030dc86ad1ece7a4b_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/c137e4d823cc9487b31b9f0183cabf99feca361aea9a537030dc86ad1ece7a4b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/c137e4d823cc9487b31b9f0183cabf99feca361aea9a537030dc86ad1ece7a4b_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/c137e4d823cc9487b31b9f0183cabf99feca361aea9a537030dc86ad1ece7a4b.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1971512290,
+                "link": "https://api.gog.com/products/1971512290",
+                "expanded_link": "https://api.gog.com/products/1971512290"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1971512290",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1971512290"
+    },
+    "price": {
+        "final": "R$ 2,59",
+        "base": "R$ 10,49",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "2.59",
+            "currency": "BRL",
+            "discount": "7.90"
+        },
+        "baseMoney": {
+            "amount": "10.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Mature",
+            "slug": "mature",
+            "name_en": "Mature"
+        },
+        {
+            "name": "Sexual Content",
+            "slug": "sexual-content",
+            "name_en": "Sexual Content"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "NSFW",
+            "slug": "nsfw",
+            "name_en": "NSFW"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Hentai",
+            "slug": "hentai",
+            "name_en": "Hentai"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 0,
+        "positive_percentage": 0.0,
+        "average_rating": 2.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,120 @@
+{
+    "id": 1455194518,
+    "title": "No Pineapple Left Behind",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/no_pineapple_left_behind",
+    "slug": "no_pineapple_left_behind",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/no_pineapple_left_behind",
+        "product_card": "https://www.gog.com/game/no_pineapple_left_behind",
+        "support": "https://www.gog.com/support/no_pineapple_left_behind",
+        "forum": "https://www.gog.com/forum/no_pineapple_left_behind"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-02-18T18:00:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/360cfa893c85ca3fafece00ec2eb22dd5f60d4d4880313c3fde5c50f453d20d4.jpg",
+        "logo": "//images-1.gog-statics.com/a51334253eac25d3e43d3915277d01cddf28f5b572b4844ef7d4d752761d120b_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/a51334253eac25d3e43d3915277d01cddf28f5b572b4844ef7d4d752761d120b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/4c1bab25a4202aba952e0480501232ea5d5315d33144aa6a850b2247c99e22c8_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/4c1bab25a4202aba952e0480501232ea5d5315d33144aa6a850b2247c99e22c8_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/4c1bab25a4202aba952e0480501232ea5d5315d33144aa6a850b2247c99e22c8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/4c1bab25a4202aba952e0480501232ea5d5315d33144aa6a850b2247c99e22c8_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/4c1bab25a4202aba952e0480501232ea5d5315d33144aa6a850b2247c99e22c8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1455788247,
+                "link": "https://api.gog.com/products/1455788247",
+                "expanded_link": "https://api.gog.com/products/1455788247"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1455788247",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1455788247"
+    },
+    "price": {
+        "final": "R$ 19,99",
+        "base": "R$ 19,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 3,
+        "positive_percentage": 75.0,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

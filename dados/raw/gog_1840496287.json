@@ -1,0 +1,165 @@
+{
+    "id": 1840496287,
+    "title": "Pendragon",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/pendragon",
+    "slug": "pendragon",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/pendragon",
+        "product_card": "https://www.gog.com/game/pendragon",
+        "support": "https://www.gog.com/support/pendragon",
+        "forum": "https://www.gog.com/forum/pendragon"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-09-22T10:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/ec209a0b5e3871596e010de1a3bdbed6f2821ff8aa5877c399154c1a4deb2ea3.jpg",
+        "logo": "//images-2.gog-statics.com/e818dbd9de9a67debed4b94b793c550eeb13fe69abe6ca73d3033974a623aba4_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/e818dbd9de9a67debed4b94b793c550eeb13fe69abe6ca73d3033974a623aba4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/1b2c0544f87a338b04354fa1704dcad48e5c0ffcb5e02235a3b394f376118e22_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/1b2c0544f87a338b04354fa1704dcad48e5c0ffcb5e02235a3b394f376118e22_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/1b2c0544f87a338b04354fa1704dcad48e5c0ffcb5e02235a3b394f376118e22_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/1b2c0544f87a338b04354fa1704dcad48e5c0ffcb5e02235a3b394f376118e22_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/1b2c0544f87a338b04354fa1704dcad48e5c0ffcb5e02235a3b394f376118e22.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2030177890,
+                "link": "https://api.gog.com/products/2030177890",
+                "expanded_link": "https://api.gog.com/products/2030177890"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2030177890",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2030177890"
+    },
+    "price": {
+        "final": "R$ 32,99",
+        "base": "R$ 32,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "32.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Narrative",
+            "slug": "narrative",
+            "name_en": "Narrative"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Narrative",
+            "slug": "narrative",
+            "name_en": "Narrative"
+        },
+        {
+            "name": "Mythology",
+            "slug": "mythology",
+            "name_en": "Mythology"
+        },
+        {
+            "name": "Board Game",
+            "slug": "board-game",
+            "name_en": "Board Game"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 5,
+        "positive_percentage": 55.56,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -70,88 +70,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        },
-        {
-            "name": "Short",
-            "slug": "short"
-        },
-        {
-            "name": "Dog",
-            "slug": "dog"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 44,
-        "positive_review_count": 19,
-        "positive_percentage": 43.18,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 44,
-        "reviews_with_rating": 44,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -236,5 +154,17 @@
             "slug": "dog",
             "name_en": "Dog"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 44,
+        "positive_review_count": 19,
+        "positive_percentage": 43.18,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 44,
+        "reviews_with_rating": 44,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

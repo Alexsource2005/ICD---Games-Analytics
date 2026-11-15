@@ -80,88 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "Realistic",
-            "slug": "realistic"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Dating Sim",
-            "slug": "dating-sim"
-        },
-        {
-            "name": "Match3",
-            "slug": "match-three"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 6,
-        "positive_review_count": 3,
-        "positive_percentage": 50.0,
-        "average_rating": 3.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 6,
-        "reviews_with_rating": 6,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -246,5 +164,17 @@
             "slug": "match-three",
             "name_en": "Match3"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 3,
+        "positive_percentage": 50.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

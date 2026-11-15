@@ -86,56 +86,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Managerial",
-            "slug": "managerial"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Trading",
-            "slug": "trading"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 3,
-        "positive_review_count": 0,
-        "positive_percentage": 0.0,
-        "average_rating": 3.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 3,
-        "reviews_with_rating": 3,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -179,5 +129,17 @@
             "slug": "trading",
             "name_en": "Trading"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 3,
+        "positive_review_count": 0,
+        "positive_percentage": 0.0,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 3,
+        "reviews_with_rating": 3,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

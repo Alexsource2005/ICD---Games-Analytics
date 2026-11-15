@@ -80,44 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 29,
-        "positive_review_count": 24,
-        "positive_percentage": 82.76,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 29,
-        "reviews_with_rating": 29,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -147,5 +109,17 @@
             "slug": "logic",
             "name_en": "Logic"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 29,
+        "positive_review_count": 24,
+        "positive_percentage": 82.76,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 29,
+        "reviews_with_rating": 29,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

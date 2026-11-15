@@ -1,0 +1,105 @@
+{
+    "id": 1514251494,
+    "title": "BlowOut",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/blowout",
+    "slug": "blowout",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/blowout",
+        "product_card": "https://www.gog.com/game/blowout",
+        "support": "https://www.gog.com/support/blowout",
+        "forum": "https://www.gog.com/forum/blowout"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-04-29T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/9f9cf11efc0d123639ab0f13c2b18c0bdd4e6da2efa9c333461ff9842f9c420f.jpg",
+        "logo": "//images-2.gog-statics.com/26a28b996561f31007e65a6579c2e3dd9f84ca72791c1011ca53edd697f2491e_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/26a28b996561f31007e65a6579c2e3dd9f84ca72791c1011ca53edd697f2491e_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/84204f86cd5271dcdf3b9dcff4bbd822e42971df5be5189025728361671767b7_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/84204f86cd5271dcdf3b9dcff4bbd822e42971df5be5189025728361671767b7_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/84204f86cd5271dcdf3b9dcff4bbd822e42971df5be5189025728361671767b7_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/84204f86cd5271dcdf3b9dcff4bbd822e42971df5be5189025728361671767b7_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/84204f86cd5271dcdf3b9dcff4bbd822e42971df5be5189025728361671767b7.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 7,25",
+        "base": "R$ 14,49",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "7.25",
+            "currency": "BRL",
+            "discount": "7.24"
+        },
+        "baseMoney": {
+            "amount": "14.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 0,
+        "positive_percentage": 0.0,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,141 @@
+{
+    "id": 1594803857,
+    "title": "Sector Unknown",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/sector_unknown",
+    "slug": "sector_unknown",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "fr": "français",
+        "pl": "polski",
+        "pt": "português",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/sector_unknown",
+        "product_card": "https://www.gog.com/game/sector_unknown",
+        "support": "https://www.gog.com/support/sector_unknown",
+        "forum": "https://www.gog.com/forum/sector_unknown"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-10-20T15:00:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/f7c90358ad1766418df0102fce29eba73391979acff8032b69bd521138934e9e.jpg",
+        "logo": "//images-1.gog-statics.com/608c7eb0f8207635411dc5baf2531ecb9b64d607023523a75d62337f7b66fda6_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/608c7eb0f8207635411dc5baf2531ecb9b64d607023523a75d62337f7b66fda6_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/d6e89b847454d02aa9022902b3566fa9fdab9c996f21cb5b8bdc1fe2c3f91ddd_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/d6e89b847454d02aa9022902b3566fa9fdab9c996f21cb5b8bdc1fe2c3f91ddd_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/d6e89b847454d02aa9022902b3566fa9fdab9c996f21cb5b8bdc1fe2c3f91ddd_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/d6e89b847454d02aa9022902b3566fa9fdab9c996f21cb5b8bdc1fe2c3f91ddd_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/d6e89b847454d02aa9022902b3566fa9fdab9c996f21cb5b8bdc1fe2c3f91ddd.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1638523891,
+                "link": "https://api.gog.com/products/1638523891",
+                "expanded_link": "https://api.gog.com/products/1638523891"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1638523891",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1638523891"
+    },
+    "price": {
+        "final": "R$ 73,99",
+        "base": "R$ 73,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "73.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "73.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "TPP",
+            "slug": "tpp",
+            "name_en": "TPP"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 1,
+        "positive_percentage": 50.0,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,153 @@
+{
+    "id": 1098355601,
+    "title": "The Long Reach ",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_long_reach",
+    "slug": "the_long_reach",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_long_reach",
+        "product_card": "https://www.gog.com/game/the_long_reach",
+        "support": "https://www.gog.com/support/the_long_reach",
+        "forum": "https://www.gog.com/forum/the_long_reach"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-03-14T16:50:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/bfc9bbfc331889a70c5c727908f285c616754848ff79c4da74096d5e2c75bf18.jpg",
+        "logo": "//images-4.gog-statics.com/23948aa255e85d8f896934ffdabea24536ee10a912f11f90242b2271261df9a2_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/23948aa255e85d8f896934ffdabea24536ee10a912f11f90242b2271261df9a2_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/754d74753817c69ac278a38a83ffa0d4c9d17233c5ff048c3ea042060558dca2_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/754d74753817c69ac278a38a83ffa0d4c9d17233c5ff048c3ea042060558dca2_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/754d74753817c69ac278a38a83ffa0d4c9d17233c5ff048c3ea042060558dca2_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/754d74753817c69ac278a38a83ffa0d4c9d17233c5ff048c3ea042060558dca2_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/754d74753817c69ac278a38a83ffa0d4c9d17233c5ff048c3ea042060558dca2.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1932600080,
+                "link": "https://api.gog.com/products/1932600080",
+                "expanded_link": "https://api.gog.com/products/1932600080"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1932600080",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1932600080"
+    },
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 12,
+        "positive_review_count": 6,
+        "positive_percentage": 50.0,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 12,
+        "reviews_with_rating": 12,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

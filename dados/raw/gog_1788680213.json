@@ -1,0 +1,157 @@
+{
+    "id": 1788680213,
+    "title": "Tribal Hunter",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/tribal_hunter",
+    "slug": "tribal_hunter",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "jp": "日本語",
+        "ko": "한국어",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/tribal_hunter",
+        "product_card": "https://www.gog.com/game/tribal_hunter",
+        "support": "https://www.gog.com/support/tribal_hunter",
+        "forum": "https://www.gog.com/forum/tribal_hunter"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-08-22T14:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/714a82e1720a866385b8a9a8efa90cba5026a971d6b1191c051c6794b75d1252.jpg",
+        "logo": "//images-1.gog-statics.com/1f89842dde7c13728328935694633bb55a1350dcc0e67b3eba4ba94c253522a8_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/1f89842dde7c13728328935694633bb55a1350dcc0e67b3eba4ba94c253522a8_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/efb6d271bf65c836bf4900716c8180f1e978275a96e27ab9b96d9483ea2c72ff_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/efb6d271bf65c836bf4900716c8180f1e978275a96e27ab9b96d9483ea2c72ff_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/efb6d271bf65c836bf4900716c8180f1e978275a96e27ab9b96d9483ea2c72ff_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/efb6d271bf65c836bf4900716c8180f1e978275a96e27ab9b96d9483ea2c72ff_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/efb6d271bf65c836bf4900716c8180f1e978275a96e27ab9b96d9483ea2c72ff.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1311521515,
+                "link": "https://api.gog.com/products/1311521515",
+                "expanded_link": "https://api.gog.com/products/1311521515"
+            },
+            {
+                "id": 1906683693,
+                "link": "https://api.gog.com/products/1906683693",
+                "expanded_link": "https://api.gog.com/products/1906683693"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1311521515,1906683693",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1311521515,1906683693"
+    },
+    "price": {
+        "final": "R$ 20,29",
+        "base": "R$ 28,99",
+        "discount": "-30%",
+        "finalMoney": {
+            "amount": "20.29",
+            "currency": "BRL",
+            "discount": "8.70"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Cartoony",
+            "slug": "cartoony",
+            "name_en": "Cartoony"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Beat 'em up",
+            "slug": "beat-em-up",
+            "name_en": "Beat 'em up"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 54,
+        "positive_review_count": 36,
+        "positive_percentage": 66.67,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 54,
+        "reviews_with_rating": 54,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

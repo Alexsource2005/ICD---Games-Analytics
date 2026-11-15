@@ -83,84 +83,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Cyberpunk",
-            "slug": "cyberpunk"
-        },
-        {
-            "name": "Detective-mystery",
-            "slug": "detective"
-        },
-        {
-            "name": "Thriller",
-            "slug": "thriller"
-        },
-        {
-            "name": "Crime",
-            "slug": "crime"
-        },
-        {
-            "name": "Noir",
-            "slug": "noir"
-        },
-        {
-            "name": "Text-Based",
-            "slug": "text-based"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 99,
-        "positive_review_count": 79,
-        "positive_percentage": 79.8,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 99,
-        "reviews_with_rating": 99,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -240,5 +162,17 @@
             "slug": "text-based",
             "name_en": "Text-Based"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 99,
+        "positive_review_count": 79,
+        "positive_percentage": 79.8,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 99,
+        "reviews_with_rating": 99,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

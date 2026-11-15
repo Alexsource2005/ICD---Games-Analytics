@@ -80,76 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Education",
-            "slug": "education"
-        },
-        {
-            "name": "Typing",
-            "slug": "typing"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 30,
-        "positive_review_count": 25,
-        "positive_percentage": 83.33,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 30,
-        "reviews_with_rating": 30,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -219,5 +149,17 @@
             "slug": "typing",
             "name_en": "Typing"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 30,
+        "positive_review_count": 25,
+        "positive_percentage": 83.33,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 30,
+        "reviews_with_rating": 30,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -90,72 +90,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Roguelike",
-            "slug": "roguelike"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Roguelite",
-            "slug": "roguelite"
-        },
-        {
-            "name": "RTS",
-            "slug": "rts"
-        },
-        {
-            "name": "Perma Death",
-            "slug": "perma-death"
-        },
-        {
-            "name": "Tower Defense",
-            "slug": "tower-defense"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 90,
-        "positive_review_count": 72,
-        "positive_percentage": 80.0,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 90,
-        "reviews_with_rating": 90,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -220,5 +154,17 @@
             "slug": "tower-defense",
             "name_en": "Tower Defense"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 90,
+        "positive_review_count": 72,
+        "positive_percentage": 80.0,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 90,
+        "reviews_with_rating": 90,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

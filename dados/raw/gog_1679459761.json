@@ -1,0 +1,147 @@
+{
+    "id": 1679459761,
+    "title": "Rezrog",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/rezrog",
+    "slug": "rezrog",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/rezrog",
+        "product_card": "https://www.gog.com/game/rezrog",
+        "support": "https://www.gog.com/support/rezrog",
+        "forum": "https://www.gog.com/forum/rezrog"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-05-31T16:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/d4c3950eee1bc0ba8d4e3183466188887d4bafc9977daf570340d6f358284ddf.jpg",
+        "logo": "//images-2.gog-statics.com/5f7d9d9a9639d95836e1e0b7b1d486379dbce88e637ddab494c0d45c6f4b529a_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/5f7d9d9a9639d95836e1e0b7b1d486379dbce88e637ddab494c0d45c6f4b529a_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/5b7d7e037e63f7378a5641a0da9b253dfe49a984d0ef96886f5085ca94ebb565_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/5b7d7e037e63f7378a5641a0da9b253dfe49a984d0ef96886f5085ca94ebb565_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/5b7d7e037e63f7378a5641a0da9b253dfe49a984d0ef96886f5085ca94ebb565_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/5b7d7e037e63f7378a5641a0da9b253dfe49a984d0ef96886f5085ca94ebb565_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/5b7d7e037e63f7378a5641a0da9b253dfe49a984d0ef96886f5085ca94ebb565.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 3,29",
+        "base": "R$ 32,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "3.29",
+            "currency": "BRL",
+            "discount": "29.70"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        },
+        {
+            "name": "Tabletop",
+            "slug": "tabletop",
+            "name_en": "Tabletop"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 20,
+        "positive_review_count": 8,
+        "positive_percentage": 40.0,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 20,
+        "reviews_with_rating": 20,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

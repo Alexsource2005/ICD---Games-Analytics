@@ -1,0 +1,142 @@
+{
+    "id": 1396087560,
+    "title": "Alwa's Awakening",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/alwas_awakening",
+    "slug": "alwas_awakening",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ru": "русский",
+        "sv": "svenska"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/alwas_awakening",
+        "product_card": "https://www.gog.com/game/alwas_awakening",
+        "support": "https://www.gog.com/support/alwas_awakening",
+        "forum": "https://www.gog.com/forum/alwas_awakening"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-06-18T13:50:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/0e96d3f7f4a8955ac9b36ecdc8d496539d6ef8430f64093b204e887870fce109.jpg",
+        "logo": "//images-4.gog-statics.com/6c5a7589529bafd7a51b77a4874687a166a09fa53c90a05dfe4d052df3013b5a_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/6c5a7589529bafd7a51b77a4874687a166a09fa53c90a05dfe4d052df3013b5a_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/51f85e590de5d6c7d563a7787713c27ebf492209116223a0d50c4ac8f2cb813b_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/51f85e590de5d6c7d563a7787713c27ebf492209116223a0d50c4ac8f2cb813b_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/51f85e590de5d6c7d563a7787713c27ebf492209116223a0d50c4ac8f2cb813b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/51f85e590de5d6c7d563a7787713c27ebf492209116223a0d50c4ac8f2cb813b_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/51f85e590de5d6c7d563a7787713c27ebf492209116223a0d50c4ac8f2cb813b.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2002239358,
+                "link": "https://api.gog.com/products/2002239358",
+                "expanded_link": "https://api.gog.com/products/2002239358"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2002239358",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2002239358"
+    },
+    "price": {
+        "final": "R$ 3,39",
+        "base": "R$ 19,99",
+        "discount": "-83%",
+        "finalMoney": {
+            "amount": "3.39",
+            "currency": "BRL",
+            "discount": "16.60"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 75,
+        "positive_review_count": 49,
+        "positive_percentage": 65.33,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 75,
+        "reviews_with_rating": 75,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

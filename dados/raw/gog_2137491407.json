@@ -69,13 +69,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1420703506,1735587499,1935466910,2112083464"
     },
     "price": {
-        "final": "R$ 59,99",
+        "final": "R$ 14,99",
         "base": "R$ 59,99",
-        "discount": null,
+        "discount": "-75%",
         "finalMoney": {
-            "amount": "59.99",
+            "amount": "14.99",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "45.00"
         },
         "baseMoney": {
             "amount": "59.99",
@@ -100,80 +100,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        },
-        {
-            "name": "Split Screen",
-            "slug": "split-screen"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 18,
-        "positive_review_count": 11,
-        "positive_percentage": 61.11,
-        "average_rating": 3.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 18,
-        "reviews_with_rating": 18,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Indie",
             "slug": "indie",
@@ -249,5 +175,17 @@
             "slug": "split-screen",
             "name_en": "Split Screen"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 18,
+        "positive_review_count": 11,
+        "positive_percentage": 61.11,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 18,
+        "reviews_with_rating": 18,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

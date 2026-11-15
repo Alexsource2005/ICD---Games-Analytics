@@ -1,0 +1,563 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#5c4899"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#5c4899"
+        }
+    },
+    "namespace": "lotus",
+    "_title": "oxygen-not-included",
+    "regionBlock": "KR",
+    "productName": "Oxygen Not Included",
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/oxygen-not-included",
+    "_slug": "oxygen-not-included",
+    "_activeDate": "2019-01-29T20:00:01.312Z",
+    "lastModified": "2019-07-19T16:24:29.301Z",
+    "_locale": "pt-BR",
+    "_id": "4b4d1667-aac3-4238-8d7f-11720a226b09",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#5c4899"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#5c4899"
+                }
+            },
+            "namespace": "lotus",
+            "_title": "home",
+            "regionBlock": "KR",
+            "productName": "Oxygen Not Included",
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/oxygen-not-included/home",
+            "_slug": "home",
+            "_activeDate": "2019-01-29T20:00:59.413Z",
+            "lastModified": "2019-06-14T15:34:02.291Z",
+            "_locale": "pt-BR",
+            "_id": "37fcd9fd-3709-4a2c-83ed-2506d449e882",
+            "_templateName": "productDetail",
+            "offer": {
+                "_type": "Diesel Offer",
+                "namespace": "lotus",
+                "id": "905a6cdc931e4e64ade4010bac69d64c",
+                "hasOffer": true
+            },
+            "item": {
+                "catalogId": "7a01840db855412092fd6f544dfc603a",
+                "appName": "Lotus",
+                "_type": "Diesel Product Item",
+                "hasItem": true,
+                "namespace": "lotus"
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins",
+                    "links": [
+                        {
+                            "src": "https://forums.kleientertainment.com/",
+                            "_type": "Diesel Link",
+                            "title": "Suporte e comunidade"
+                        }
+                    ]
+                },
+                "socialLinks": {
+                    "linkTwitter": "http://twitter.com/klei",
+                    "linkTwitch": "http://twitch.tv/kleientertainment",
+                    "linkFacebook": "https://facebook.com/kleientertainment/",
+                    "linkYoutube": "https://youtube.com/kleient",
+                    "_type": "Diesel Social Links",
+                    "title": "Siga Klei Entertainment",
+                    "linkHomepage": "https://klei.com/games/oxygen-not-included",
+                    "linkInstagram": "https://www.instagram.com/kleientertainment/"
+                },
+                "requirements": {
+                    "languages": [
+                        "Áudio: inglês, chinês simplificado, coreano, russo",
+                        "TEXTO: inglês, chinês simplificado, coreano, russo, chinês tradicional"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema Operacional",
+                                    "minimum": "Windows 7 (64 bits) ou mais recente",
+                                    "recommended": "Windows 7 (64 bits) ou mais recente"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Dual Core 2 GHz",
+                                    "recommended": "Dual Core 2 GHz"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "4 GB de RAM",
+                                    "recommended": "4 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "Intel HD 4600 (equivalente a AMD ou NVIDIA)",
+                                    "recommended": "Intel HD 4600 (equivalente a AMD ou NVIDIA)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "DirectX",
+                                    "minimum": "Versão 11",
+                                    "recommended": "Versão 11"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "2 GB de espaço disponível",
+                                    "recommended": "2 GB de espaço disponível"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Outros",
+                                    "minimum": "Requer um processador e sistema operacional de 64 bits",
+                                    "recommended": "Requer um processador e sistema operacional de 64 bits"
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Mac",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema Operacional",
+                                    "minimum": "OSX 10.9 (64 bits)",
+                                    "recommended": "OSX 10.9 (64 bits)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Dual Core 2 GHz",
+                                    "recommended": "Dual Core 2 GHz"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "4 GB de RAM",
+                                    "recommended": "4 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "Intel HD 4600 (equivalente a AMD ou NVIDIA)",
+                                    "recommended": "Intel HD 4600 (equivalente a AMD ou NVIDIA)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "2 GB de espaço disponível",
+                                    "recommended": "2 GB de espaço disponível"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Outros",
+                                    "minimum": "Requer um processador e sistema operacional de 64 bits",
+                                    "recommended": "Requer um processador e sistema operacional de 64 bits"
+                                }
+                            ]
+                        }
+                    ],
+                    "legalTags": [
+                        {
+                            "countryCodes": "DE",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FGermanSuggestedRating_6-390x450-c061666ea1c8af69a88276648a8e989339cbaa5d.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "CLASSIFICAÇÃO SUGERIDA"
+                        },
+                        {
+                            "countryCodes": "US,CA",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FRP_FOR_E-388x190-189ba6314aca9e4b696db07fdb29c09d814b4ecd.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "Classificação etária pendente"
+                        }
+                    ],
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© All Rights Reserved Klei Entertainment 2020",
+                    "privacyPolicyLink": {
+                        "src": "https://www.klei.com/privacy-policy",
+                        "_type": "Diesel Link",
+                        "title": "Política de Privacidade"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_AboutImage_Solo-400x400-f336d5347f33eb5f0fa32107ded8c39ef7ee67dc.png",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Klei Entertainment",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Klei Entertainment",
+                    "description": "No jogo de simulação de colônia espacial Oxygen Not Included, escassez de oxigênio, calor e alimento são ameaças constantes à sobrevivência da sua colônia. Guie os colonizadores pelos perigos de viver no subterrâneo de um asteroide e veja sua população crescer até que eles não estejam apenas sobrevivendo, mas prosperando... \n\n**Só não se esqueça de respirar.**\n\n![Oxygen Not Included Image](https://cdn2.unrealengine.com/egs-oxygennotincluded-kleientertainment-g2-00-1920x1080-159195630.jpg)\n\n# Crie bases amplas e descubra o que é preciso para sobreviver:\n\nTudo na colônia espacial está sob o seu controle, desde a escavação e alocação de recursos até o encanamento e os sistemas de energia. Os recursos começarão a se esgotar assim que você começar a respirar, então escave rápido se quiser viver.\n\n![Oxygen Not Included Image](https://cdn2.unrealengine.com/egs-oxygennotincluded-kleientertainment-g2-01-1920x1080-159195528.jpg)\n\n# A mente domina a matéria nas simulações de estresse:\n\nControle o impacto psicológico da sobrevivência com divertidas atividades de lazer, ótimas acomodações e até mesmo comida boa para sua colônia. Cada duplicant tem formas diferentes e potencialmente destrutivas de reagir ao estresse, por isso você precisa sempre deixá-los felizes. Custe o que custar.\n\n![Oxygen Not Included Image](https://cdn2.unrealengine.com/egs-oxygennotincluded-kleientertainment-g2-02-1920x1080-159195916.jpg)\n\n# Explore novos e diversos mundos procedurais:\n\nInvoque novos mundos com o apertar de um botão. Depare-se com toneladas de rochas espaciais indomadas, que vão te sufocar até a morte!\n\n**Não desperdice nada com a reciclagem rigorosa:**\nUse cada recurso para criar uma base que seja a verdadeira definição de eficiência. Recicle resíduos e transforme-os em combustível valioso, processe o gás irrespirável em transforme-o em ar ou use os processos naturais dos corpos de criaturas selvagens para conseguir comida. Se você for inteligente, pode até conseguir gerir a base usando o pum dos colonizadores.\n\n![Oxygen Not Included Image](https://cdn2.unrealengine.com/egs-oxygennotincluded-kleientertainment-g2-03-1280x720-159195662.jpg)\n\n# Aumente a eficiência com simulações complexas de gases e líquidos:\n\nCrie sistemas de tubulação interligados para a rápida entrega de combustível e líquido às áreas críticas da base. Faça um bom planejamento e receba recompensas conforme sua colônia se transforma em uma máquina indestrutível e lubrificada.\n\nEvite ferver com a termodinâmica:\nO controle da temperatura é uma preocupação constante no espaço; frio demais e você congelará, quente demais e você fritará. Observe as temperaturas do ambiente e a produção de calor da colônia para manter uma atmosfera aconchegante e agradável para os colonizadores.\n\n![Oxygen Not Included Image](https://cdn2.unrealengine.com/egs-oxygennotincluded-kleientertainment-g2-04-1600x900-159195892.jpg)\n\n# Assuma o controle com simulações de rede elétrica:\n\nEscolha entre uma variedade de fontes de energia, inclusive carvão, hidrogênio, gás natural ou o bom e velho trabalho braçal. Cuide da falta de energia, sobrecargas e derretimentos do circuito para manter o funcionamento da colônia.\n\n**Respire sempre:**\nEntre na Oxygen Overlay e veja o ar movimentar-se pela sua base em tempo real. Monitore o acúmulo de dióxido de carbono e acompanhe os processos de geração de oxigênio para transformar sua colônia em um verdadeiro oásis no espaço.\n\n![Oxygen Not Included Image](https://cdn2.unrealengine.com/egs-oxygennotincluded-kleientertainment-g2-05-1920x1080-159195891.jpg)",
+                    "shortDescription": "Oxygen Not Included é um jogo de simulação de colônia espacial. Dentro de uma rocha espacial alienígena, sua esforçada tripulação precisará dominar a ciência, superar novas e estranhas formas de vida e explorar a incrível tecnologia espacial para sobreviver e, possivelmente, prosperar.",
+                    "title": "Oxygen Not Included",
+                    "developerLogo": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FKlei_Logo_White-1848x2850-e53d9c33d282c82cd85532e3d7c263643b7e6593.png",
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    },
+                    "description": "",
+                    "title": ""
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_Logo_Color-3951x1922-5410c857d5e56cac6d40d6d9e7bd4423f020e5c6.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_PlatformAssets_PromoPortrait-1280x1420-27d2ed9dd3d411c7fd0ebf642ab57ba0878ed4b3.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "sources": [
+                            {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FGame-Page-Promo-Video-f339e97ea734b072afe88daabfdc1c575a479c9f.webm",
+                                "_type": "Diesel Html Video Source",
+                                "type": "Video/Webm"
+                            },
+                            {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FGame-Page-Promo-Video-4bb7c5e3d949039b95843aebd286a926e01e3cd5.mp4",
+                                "_type": "Diesel Html Video Source",
+                                "type": "Video/MP4"
+                            }
+                        ],
+                        "loop": true,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "type": "htmlVideo",
+                        "muted": true,
+                        "autoplay": true
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_PlatformAssets_GamePagePromo-2580x1450-9294f9ea29bf6532b38eeb2652c30bf8a8d7ac1f.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "contentId": "Fw_4qbgK9WI",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "locale": "en",
+                                "type": "youtubeVideo",
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_base-1600x900-8b3bd0fb853fd5fedbb84c874c136e58a8c99424.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_BasicBase-1920x1080-db2392b049e24e8d9a1d01e5742aeb8079bf4e14.png",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_Digging-1280x720-7d639a57613f218507de30cb6e2ff5a4bbd2eefe.png",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_FreakOut-1920x1080-293f1cf4380c74c2e883b3e6306022f666e01fe5.png",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_Showers-1920x1080-47367befeda740d6af9aa0096b14e1b5ad3f4db3.png",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "releaseDate": "2019-07-30T15:21:23.944Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Klei Entertainment"
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Klei Entertainment"
+                    ],
+                    "customReleaseDate": "",
+                    "platform": [
+                        "Windows",
+                        "Mac"
+                    ],
+                    "tags": [
+                        "SIMULATION",
+                        "BASE_BUILDING",
+                        "STRATEGY"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "productSections": [
+                    {
+                        "productSection": "PRODUCT_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "GALLERY",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery",
+                    "galleryImages": [
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_Arcade-1920x1080-aafbfcadef87759854881bf9a7a35b4d360ce9e9.png",
+                            "_type": "Diesel Gallery Image",
+                            "row": 2
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_GraveCry-1920x1080-8ed7d51bf00b24fa6d829071471854bba9dab5f0.png",
+                            "_type": "Diesel Gallery Image",
+                            "row": 2
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_ShipLaunch-1920x1080-0279a9d1723672521069dccfc0b1bb745c95d95a.png",
+                            "_type": "Diesel Gallery Image",
+                            "row": 3
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_DanceParty-1920x1080-d6dbccc45fc3086b9aea7b30f621325243848bc9.png",
+                            "_type": "Diesel Gallery Image",
+                            "row": 4
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_GasBiome-1920x1080-7a46bd32b61ccc76b09457db694067dabbafd5d2.png",
+                            "_type": "Diesel Gallery Image",
+                            "row": 4
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_SleepyTime-1920x1080-aea4b335bef68dd3e7c5b9508b5d8f6a1962cd61.png",
+                            "_type": "Diesel Gallery Image",
+                            "row": 5
+                        }
+                    ]
+                },
+                "navTitle": "Oxygen Not Included"
+            },
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "theme": {
+                "buttonPrimaryBg": "#5c4899",
+                "customPrimaryBg": "#1D4354",
+                "_type": "Diesel Theme"
+            },
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_GasBiome-1920x1080-7a46bd32b61ccc76b09457db694067dabbafd5d2.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_Arcade-1920x1080-aafbfcadef87759854881bf9a7a35b4d360ce9e9.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FRP_FOR_E-388x190-189ba6314aca9e4b696db07fdb29c09d814b4ecd.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_FreakOut-1920x1080-293f1cf4380c74c2e883b3e6306022f666e01fe5.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_SleepyTime-1920x1080-aea4b335bef68dd3e7c5b9508b5d8f6a1962cd61.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_PlatformAssets_GamePagePromo-2580x1450-9294f9ea29bf6532b38eeb2652c30bf8a8d7ac1f.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FGame-Page-Promo-Video-4bb7c5e3d949039b95843aebd286a926e01e3cd5.mp4",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_Digging-1280x720-7d639a57613f218507de30cb6e2ff5a4bbd2eefe.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_DanceParty-1920x1080-d6dbccc45fc3086b9aea7b30f621325243848bc9.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_base-1600x900-8b3bd0fb853fd5fedbb84c874c136e58a8c99424.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FGame-Page-Promo-Video-f339e97ea734b072afe88daabfdc1c575a479c9f.webm",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_PlatformAssets_PromoPortrait-1280x1420-27d2ed9dd3d411c7fd0ebf642ab57ba0878ed4b3.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FGermanSuggestedRating_6-390x450-c061666ea1c8af69a88276648a8e989339cbaa5d.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_Showers-1920x1080-47367befeda740d6af9aa0096b14e1b5ad3f4db3.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_GraveCry-1920x1080-8ed7d51bf00b24fa6d829071471854bba9dab5f0.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_Logo_Color-3951x1922-5410c857d5e56cac6d40d6d9e7bd4423f020e5c6.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_AboutImage_Solo-400x400-f336d5347f33eb5f0fa32107ded8c39ef7ee67dc.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_GalleryImage_ShipLaunch-1920x1080-0279a9d1723672521069dccfc0b1bb745c95d95a.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FKlei_Logo_White-1848x2850-e53d9c33d282c82cd85532e3d7c263643b7e6593.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Flotus%2Fhome%2FOxygenNotIncluded_CarouselImage_BasicBase-1920x1080-db2392b049e24e8d9a1d01e5742aeb8079bf4e14.png"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 4599,
+            "originalPrice": 4599,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 45,99",
+                "discountPrice": "R$ 45,99",
+                "intermediatePrice": "R$ 45,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Oxygen Not Included",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.82,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "lotus",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

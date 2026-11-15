@@ -74,48 +74,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 94,
-        "positive_review_count": 76,
-        "positive_percentage": 80.85,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 94,
-        "reviews_with_rating": 94,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -150,5 +108,17 @@
             "slug": "third-person",
             "name_en": "Third Person"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 94,
+        "positive_review_count": 76,
+        "positive_percentage": 80.85,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 94,
+        "reviews_with_rating": 94,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

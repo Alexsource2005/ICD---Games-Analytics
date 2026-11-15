@@ -1,0 +1,160 @@
+{
+    "id": 1430234218,
+    "title": "Technobabylon",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/technobabylon",
+    "slug": "technobabylon",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/technobabylon",
+        "product_card": "https://www.gog.com/game/technobabylon",
+        "support": "https://www.gog.com/support/technobabylon",
+        "forum": "https://www.gog.com/forum/technobabylon"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2015-05-21T18:00:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/26767f8374711b324d48980bb681da0f82ef716bbfd6e5a7f1602485f23fdfeb.jpg",
+        "logo": "//images-2.gog-statics.com/5cf86ca2335eeed7fbf4846f6ea5dd7e41fea2474f1c27ede25af189eabba564_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/5cf86ca2335eeed7fbf4846f6ea5dd7e41fea2474f1c27ede25af189eabba564_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/e6d67a7e45358dbf1ff07b229d5ffd43ee44cb0738940652d674283328c05046_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/e6d67a7e45358dbf1ff07b229d5ffd43ee44cb0738940652d674283328c05046_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/e6d67a7e45358dbf1ff07b229d5ffd43ee44cb0738940652d674283328c05046_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/e6d67a7e45358dbf1ff07b229d5ffd43ee44cb0738940652d674283328c05046_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/e6d67a7e45358dbf1ff07b229d5ffd43ee44cb0738940652d674283328c05046.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1430234440,
+                "link": "https://api.gog.com/products/1430234440",
+                "expanded_link": "https://api.gog.com/products/1430234440"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1430234440",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1430234440"
+    },
+    "price": {
+        "final": "R$ 8,95",
+        "base": "R$ 27,99",
+        "discount": "-68%",
+        "finalMoney": {
+            "amount": "8.95",
+            "currency": "BRL",
+            "discount": "19.04"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "LGBTQ+",
+            "slug": "lgbtq-plus",
+            "name_en": "LGBTQ+"
+        },
+        {
+            "name": "Cyberpunk",
+            "slug": "cyberpunk",
+            "name_en": "Cyberpunk"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 88,
+        "positive_review_count": 69,
+        "positive_percentage": 78.41,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 88,
+        "reviews_with_rating": 88,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

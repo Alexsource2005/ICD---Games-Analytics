@@ -1,0 +1,646 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "disableNewAddons": false,
+    "modMarketplaceEnabled": false,
+    "_title": "Dark Light",
+    "regionBlock": "KR",
+    "_noIndex": false,
+    "productName": "Dark Light",
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "epic",
+            "accent": "#FFD700"
+        }
+    },
+    "namespace": "69d28f650ce14cb8af5ca19212a4b4b8",
+    "theme": {
+        "buttonPrimaryBg": "#FFD700",
+        "accentColor": "#FFD700",
+        "_type": "Diesel Theme",
+        "colorScheme": "dark"
+    },
+    "reviewOptOut": false,
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/dark-light",
+    "_slug": "dark-light",
+    "_activeDate": "2021-09-09T14:55:00.000Z",
+    "lastModified": "2021-08-04T21:48:38.815Z",
+    "_locale": "pt-BR",
+    "_id": "da4b91dc-3270-4aa0-a3a8-932062899742",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "disableNewAddons": false,
+            "modMarketplaceEnabled": false,
+            "_title": "home",
+            "regionBlock": "KR",
+            "_noIndex": false,
+            "productName": "Dark Light",
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "epic",
+                    "accent": "#FFD700"
+                }
+            },
+            "namespace": "69d28f650ce14cb8af5ca19212a4b4b8",
+            "theme": {
+                "_type": "Diesel Theme"
+            },
+            "reviewOptOut": false,
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/dark-light/home",
+            "_slug": "home",
+            "_activeDate": "2021-06-23T19:28:10.947Z",
+            "lastModified": "2021-08-04T21:48:49.129Z",
+            "_locale": "pt-BR",
+            "_id": "0f9e4c2a-a080-4635-9702-5a33c705e5e3",
+            "_templateName": "productDetail",
+            "offer": {
+                "regionRestrictions": {
+                    "_type": "Store Region Filtering"
+                },
+                "_type": "Diesel Offer",
+                "namespace": "69d28f650ce14cb8af5ca19212a4b4b8",
+                "id": "f4e74c7571cc40f7809d6c3af0e18cd4",
+                "type": "edition",
+                "hasOffer": true
+            },
+            "item": {
+                "_type": "Diesel Product Item",
+                "hasItem": false
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/Miraricogames",
+                    "linkFacebook": "https://www.facebook.com/mirari.tv",
+                    "linkYoutube": "https://www.youtube.com/channel/UCapOWLP84E1920a4FRvZmvg",
+                    "_type": "Diesel Social Links",
+                    "linkDiscord": "https://discord.com/invite/x2rAp3f",
+                    "title": "Siga-nos",
+                    "linkHomepage": "https://www.darklight-game.com/",
+                    "linkInstagram": "https://www.instagram.com/darklight_game/"
+                },
+                "requirements": {
+                    "languages": [
+                        "Áudio: inglês",
+                        "Texto: inglês, chinês simplificado, chinês tradicional, japonês"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "Windows 7 ou superior",
+                                    "recommended": "Windows 7 ou 10"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core i3-2100 / AMD® FX-6300",
+                                    "recommended": "Intel Core i7-4770k ou equivalente"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "8 GB de RAM",
+                                    "recommended": "16 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "5 GB de espaço disponível",
+                                    "recommended": "5 GB de espaço disponível ou mais"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "NVIDIA GTX 560",
+                                    "recommended": "GeForce 980 Ti / GeForce GTX 1070 / GeForce RTX 2060 "
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Mac",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "macOS 10.15.4 Sierra",
+                                    "recommended": "macOS 10.15.4 Sierra"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core i7 de 2,2 GHz",
+                                    "recommended": "Intel Core i7 de 2,2 GHz ou melhor"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memória",
+                                    "minimum": "4 GB de RAM",
+                                    "recommended": "16 GB de RAM"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Armazenamento",
+                                    "minimum": "5 GB de espaço disponível",
+                                    "recommended": "5 GB de espaço disponível ou mais"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "NVIDIA GeForce GT 650M"
+                                }
+                            ]
+                        }
+                    ],
+                    "accountRequirements": "EPIC_ACCOUNT",
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating"
+                    }
+                },
+                "navOrder": 1,
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "©2021 Mirari&Co. All rights reserved.",
+                    "privacyPolicyLink": {
+                        "src": "https://www.darklight-game.com/about-3",
+                        "_type": "Diesel Link",
+                        "title": "Política de Privacidade"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s2-1200x1600-47af5c408f3e.jpg",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Mirari&Co. Pty, Ltd.",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Mirari & Co.",
+                    "description": "Como um Dark-Hunter, você veio parar em um mundo decadente. Para sobreviver, você precisa se equipar, lutar e coletar \"pedaços\" das criaturas sobrenaturais que você matar para reforçar a sua energia. Se conseguir sobreviver, você poderá explorar as zonas obscuras e misteriosas do mundo apocalíptico.\n\nGráficos com qualidade cinematográfica, personagens e ambientes detalhados e animação vívida com efeitos visuais impressionantes.\n\n![ChainLighting Image](https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-01-1920x1080-f0473e6ec37b.jpg)\n\nVocê tem o poder de escolher facções e construir sua habilidade da maneira que quiser. Em áreas diferentes, suas ações vão desencadear eventos e resultados diferentes.\n\n![Steampower Image](https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g2-02-new-1920x1080-e61523b3ec20.jpg)\n\n![Steampowerup Image](https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g2-01-new-1920x1080-32ba347e200e.jpg)\n\nCombate desafiador, sistema de combate estilo souls. Você precisa calcular os seus ataques, desviar-se e golpear o inimigo para conseguir o máximo de dano.\n\n![Steampowerup Image](https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-16-1920x1080-1c8c74472749.jpg)\n\nUma grande variedade de armas de curta e longa distância, armas arremessáveis e itens exclusivos, além de várias formas de aprimorar as armas, equipamentos especiais e jogadores para definir as habilidades de seu próprio personagem.\n\n![Steampowerup Image](https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g2-02-1920x1080-92ee87ccc5ff.jpg)\n\nEstrutura de mapas não lineares que lhe permite escolher o seu próprio caminho para explorar as zonas obscuras, encontrar inimigos sobrenaturais aterrorizantes, chefões intimidadores e NPCs amigáveis, e lutar com criaturas invisíveis que só podem ser vistas sob uma fonte de luz especial.\n\nDetecte inimigos invisíveis e revele caminhos ocultos com a fonte de luz especial do seu drone.\n\nJogue no clássico MODO PIXEL!",
+                    "shortDescription": "Um metroidvania sci-fi em 2D e plataforma de ação, ao estilo souls. Explore o mundo apocalíptico cyberpunk cheio de seres sobrenaturais, alguns deles visíveis apenas à luz dos seus drones. Mate, ganhe, aprimore, fortaleça-se no mundo da escuridão! ",
+                    "title": "SOBRE ESTE JOGO",
+                    "developerLogo": {
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    }
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-ic1-400x178-5c532d88b9f3.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s2-1200x1600-47af5c408f3e.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s1-2560x1440-627dad699f67.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s5-1920x1080-f8a9d76906a6.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "epicStillDurationSeconds": 2,
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/c7f679f357c84161adf4da2a462fe31a/c7f679f357c84161adf4da2a462fe31a.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s5-1920x1080-f8a9d76906a6.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"e8725dadb29b472f864cd67c9b484a7e\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/a731aa8dd77c4938bfbf952866a05472/a731aa8dd77c4938bfbf952866a05472.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s5-1920x1080-f8a9d76906a6.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"587dc602e17046129e137404867f60b2\"\n    },\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/d7fadfa7dda94ec69cba8f84835e07ab/d7fadfa7dda94ec69cba8f84835e07ab.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s5-1920x1080-f8a9d76906a6.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"03ab5c405cfc417a884aadd6a13626fe\"\n    }\n  ]\n}",
+                                "epicStillType": "PREPEND",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-01-1920x1080-00b8d2232984.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1c-00-1920x1080-c228804fdd6b.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "epicStillDurationSeconds": 2,
+                                "recipes": "{\n  \"en-US\": [\n    {\n      \"recipe\": \"video-webm\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/f0d0895090134acebfba85f8273d3f8d/f0d0895090134acebfba85f8273d3f8d.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1c-00-1920x1080-c228804fdd6b.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"8e2dda0a4ec346c4a6ba4177de948765\"\n    },\n    {\n      \"recipe\": \"video-hls\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/x-mpegURL\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/bdc649f1912c4ca7b0fda16fca725dd8/bdc649f1912c4ca7b0fda16fca725dd8.m3u8\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1c-00-1920x1080-c228804fdd6b.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"9a5aa27357c74173a6e7a8fa7938f4d3\"\n    },\n    {\n      \"recipe\": \"video-fmp4\",\n      \"outputs\": [\n        {\n          \"contentType\": \"application/dash+xml\",\n          \"key\": \"manifest\",\n          \"url\": \"https://media-cdn.epicgames.com/af6e9b3a23174ca2b02301fbc5c8cb9e/af6e9b3a23174ca2b02301fbc5c8cb9e.mpd\"\n        },\n        {\n          \"contentType\": \"image/png\",\n          \"key\": \"thumbnail\",\n          \"url\": \"https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1c-00-1920x1080-c228804fdd6b.jpg\"\n        }\n      ],\n      \"mediaRefId\": \"cb9912941ca2401da3e84d2277945d0a\"\n    }\n  ]\n}",
+                                "epicStillType": "PREPEND",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-03-1920x1080-14ec6e122d8d.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-04-1920x1080-6fa6a099fa0c.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-05-1920x1080-652c382c8193.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-06-1920x1080-7e38e297be0c.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-07-1920x1080-f9399e0d9bca.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-08-1920x1080-bc8becdcdec6.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-09-1920x1080-ff76fdbf2cc2.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-10-1920x1080-ea80e321fec6.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-11-1920x1080-33597a72bd4d.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-12-1920x1080-1210905637b9.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-13-1920x1080-45c6cbab613f.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-14-1920x1080-f854d066e6c6.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-15-1920x1080-b0938bd8661e.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Mirari & Co."
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Mirari&Co. Pty, Ltd."
+                    ],
+                    "customReleaseDate": "Chegando em 2021",
+                    "platform": [
+                        "Windows",
+                        "Mac"
+                    ],
+                    "tags": [
+                        "ACTION",
+                        "INDIE",
+                        "HORROR"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "regionRestrictions": {
+                            "_type": "Store Region Filtering"
+                        },
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "twitter": {
+                        "_type": "SEO Twitter Metadata"
+                    },
+                    "_type": "Epic Store Product SEO",
+                    "og": {
+                        "_type": "SEO OG Metadata"
+                    }
+                },
+                "productSections": [
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "Dark Light"
+            },
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "tag": "edition",
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-07-1920x1080-f9399e0d9bca.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-09-1920x1080-ff76fdbf2cc2.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s5-1920x1080-f8a9d76906a6.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-ic1-400x178-5c532d88b9f3.png",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-03-1920x1080-14ec6e122d8d.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-06-1920x1080-7e38e297be0c.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-11-1920x1080-33597a72bd4d.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-15-1920x1080-b0938bd8661e.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s1-2560x1440-627dad699f67.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-08-1920x1080-bc8becdcdec6.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-10-1920x1080-ea80e321fec6.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-12-1920x1080-1210905637b9.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-14-1920x1080-f854d066e6c6.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-01-1920x1080-00b8d2232984.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-04-1920x1080-6fa6a099fa0c.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-05-1920x1080-652c382c8193.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1c-00-1920x1080-c228804fdd6b.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-g1a-13-1920x1080-45c6cbab613f.jpg",
+                "https://cdn2.unrealengine.com/egs-darklight-miraricoptyltd-s2-1200x1600-47af5c408f3e.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 4499,
+            "originalPrice": 4499,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 44,99",
+                "discountPrice": "R$ 44,99",
+                "intermediatePrice": "R$ 44,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Dark Light",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.42,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "69d28f650ce14cb8af5ca19212a4b4b8",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

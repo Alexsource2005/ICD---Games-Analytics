@@ -1,0 +1,169 @@
+{
+    "id": 1442827661,
+    "title": "Hard West",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/hard_west",
+    "slug": "hard_west",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "fr": "français",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/hard_west",
+        "product_card": "https://www.gog.com/game/hard_west",
+        "support": "https://www.gog.com/support/hard_west",
+        "forum": "https://www.gog.com/forum/hard_west"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2015-11-18T18:00:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/7e6f9939f07021d793a1c53042af7f73390873e866673ed7057ab3580830bf3d.jpg",
+        "logo": "//images-3.gog-statics.com/bee8b20b5423508e2c3a32b315bfbe9ba556cfb2817bde2675154241cb65df33_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/bee8b20b5423508e2c3a32b315bfbe9ba556cfb2817bde2675154241cb65df33_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/58a8a36ebfe5cd4f3b1c412c4acf8c2a3b2a26a48a51cb0247eb724293e64ba3_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/58a8a36ebfe5cd4f3b1c412c4acf8c2a3b2a26a48a51cb0247eb724293e64ba3_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/58a8a36ebfe5cd4f3b1c412c4acf8c2a3b2a26a48a51cb0247eb724293e64ba3_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/58a8a36ebfe5cd4f3b1c412c4acf8c2a3b2a26a48a51cb0247eb724293e64ba3_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/58a8a36ebfe5cd4f3b1c412c4acf8c2a3b2a26a48a51cb0247eb724293e64ba3.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1445508195,
+                "link": "https://api.gog.com/products/1445508195",
+                "expanded_link": "https://api.gog.com/products/1445508195"
+            },
+            {
+                "id": 1447423752,
+                "link": "https://api.gog.com/products/1447423752",
+                "expanded_link": "https://api.gog.com/products/1447423752"
+            },
+            {
+                "id": 1457001454,
+                "link": "https://api.gog.com/products/1457001454",
+                "expanded_link": "https://api.gog.com/products/1457001454"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1445508195,1447423752,1457001454",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1445508195,1447423752,1457001454"
+    },
+    "price": {
+        "final": "R$ 3,69",
+        "base": "R$ 36,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "3.69",
+            "currency": "BRL",
+            "discount": "33.30"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Western",
+            "slug": "western",
+            "name_en": "Western"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 182,
+        "positive_review_count": 90,
+        "positive_percentage": 49.45,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 182,
+        "reviews_with_rating": 182,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

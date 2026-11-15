@@ -78,72 +78,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Arcade",
-            "slug": "arcade"
-        },
-        {
-            "name": "Fighting",
-            "slug": "fighting"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        },
-        {
-            "name": "Beat 'em up",
-            "slug": "beat-em-up"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 47,
-        "positive_review_count": 25,
-        "positive_percentage": 53.19,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 47,
-        "reviews_with_rating": 47,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -208,5 +142,17 @@
             "slug": "beat-em-up",
             "name_en": "Beat 'em up"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 47,
+        "positive_review_count": 25,
+        "positive_percentage": 53.19,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 47,
+        "reviews_with_rating": 47,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

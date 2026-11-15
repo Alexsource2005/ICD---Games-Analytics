@@ -1,0 +1,130 @@
+{
+    "id": 1445170412,
+    "title": "Stars in Shadow",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/stars_in_shadow",
+    "slug": "stars_in_shadow",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/stars_in_shadow",
+        "product_card": "https://www.gog.com/game/stars_in_shadow",
+        "support": "https://www.gog.com/support/stars_in_shadow",
+        "forum": "https://www.gog.com/forum/stars_in_shadow"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-07-11T14:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/3dc48e28051dd686d6bfd018bdc9bbe5bca11a893f5801e40f900f541edddab6.jpg",
+        "logo": "//images-3.gog-statics.com/ed601a3e3b164a1ad027f0dc15dc6cc442800bc65354352ae9e47a126cb2bc5c_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/ed601a3e3b164a1ad027f0dc15dc6cc442800bc65354352ae9e47a126cb2bc5c_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/4060294b6b9f35ed61945f357b4f14358d83cf89bc9acd2de03467c13f7930c4_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/4060294b6b9f35ed61945f357b4f14358d83cf89bc9acd2de03467c13f7930c4_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/4060294b6b9f35ed61945f357b4f14358d83cf89bc9acd2de03467c13f7930c4_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/4060294b6b9f35ed61945f357b4f14358d83cf89bc9acd2de03467c13f7930c4_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/4060294b6b9f35ed61945f357b4f14358d83cf89bc9acd2de03467c13f7930c4.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2058019267,
+                "link": "https://api.gog.com/products/2058019267",
+                "expanded_link": "https://api.gog.com/products/2058019267"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2058019267",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2058019267"
+    },
+    "price": {
+        "final": "R$ 45,99",
+        "base": "R$ 45,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "45.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "45.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 66,
+        "positive_review_count": 37,
+        "positive_percentage": 56.06,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 66,
+        "reviews_with_rating": 66,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

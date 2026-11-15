@@ -1,0 +1,158 @@
+{
+    "id": 1623680822,
+    "title": "Beat Hazard 2",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/beat_hazard_2",
+    "slug": "beat_hazard_2",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/beat_hazard_2",
+        "product_card": "https://www.gog.com/game/beat_hazard_2",
+        "support": "https://www.gog.com/support/beat_hazard_2",
+        "forum": "https://www.gog.com/forum/beat_hazard_2"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-10-16T18:53:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/fe245801ab416507142b0510b27e5cd1bc319c5c9d1c06aac01ce4b068fe0ea6.jpg",
+        "logo": "//images-4.gog-statics.com/e4476abb9c8f60b699ce4226932d18f44cc767cc0ce115439bd2ad8959fe9ec5_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/e4476abb9c8f60b699ce4226932d18f44cc767cc0ce115439bd2ad8959fe9ec5_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/073bdf763a7f93477cc1d2e171f15c97ae6331e6ff5ef8f1babdaa0687a33f0f_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/073bdf763a7f93477cc1d2e171f15c97ae6331e6ff5ef8f1babdaa0687a33f0f_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/073bdf763a7f93477cc1d2e171f15c97ae6331e6ff5ef8f1babdaa0687a33f0f_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/073bdf763a7f93477cc1d2e171f15c97ae6331e6ff5ef8f1babdaa0687a33f0f_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/073bdf763a7f93477cc1d2e171f15c97ae6331e6ff5ef8f1babdaa0687a33f0f.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1113500258,
+                "link": "https://api.gog.com/products/1113500258",
+                "expanded_link": "https://api.gog.com/products/1113500258"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1113500258",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1113500258"
+    },
+    "price": {
+        "final": "R$ 11,09",
+        "base": "R$ 36,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "11.09",
+            "currency": "BRL",
+            "discount": "25.90"
+        },
+        "baseMoney": {
+            "amount": "36.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Shoot 'em Up",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot 'em Up"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        },
+        {
+            "name": "Shoot'EmUp",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot'EmUp"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        },
+        {
+            "name": "Rhythm",
+            "slug": "rhythm",
+            "name_en": "Rhythm"
+        },
+        {
+            "name": "VR",
+            "slug": "vr",
+            "name_en": "VR"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 3,
+        "positive_percentage": 30.0,
+        "average_rating": 2.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,119 @@
+{
+    "id": 1570109294,
+    "title": "A Game of Thrones: The Board Game",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/a_game_of_thrones_the_board_game",
+    "slug": "a_game_of_thrones_the_board_game",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/a_game_of_thrones_the_board_game",
+        "product_card": "https://www.gog.com/game/a_game_of_thrones_the_board_game",
+        "support": "https://www.gog.com/support/a_game_of_thrones_the_board_game",
+        "forum": "https://www.gog.com/forum/a_game_of_thrones_the_board_game"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-04-13T13:45:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/2f58144ccf484e3bb55715c51b22682cadc307ba137544f4332d9b33fc10ea31.jpg",
+        "logo": "//images-3.gog-statics.com/4875dbfc2033fe6eb6198b0d5038e823115a8dc273fce1ba94e096223ab3b8bb_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/4875dbfc2033fe6eb6198b0d5038e823115a8dc273fce1ba94e096223ab3b8bb_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/5bf319dc22607c0ea83a960f362042379183d921d38084dd309ebc35c5786e82_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/5bf319dc22607c0ea83a960f362042379183d921d38084dd309ebc35c5786e82_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/5bf319dc22607c0ea83a960f362042379183d921d38084dd309ebc35c5786e82_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/5bf319dc22607c0ea83a960f362042379183d921d38084dd309ebc35c5786e82_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/5bf319dc22607c0ea83a960f362042379183d921d38084dd309ebc35c5786e82.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1226888921,
+                "link": "https://api.gog.com/products/1226888921",
+                "expanded_link": "https://api.gog.com/products/1226888921"
+            },
+            {
+                "id": 1379712203,
+                "link": "https://api.gog.com/products/1379712203",
+                "expanded_link": "https://api.gog.com/products/1379712203"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1226888921,1379712203",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1226888921,1379712203"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 59,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "30.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Card Game",
+            "slug": "card-game",
+            "name_en": "Card Game"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Card Game",
+            "slug": "card-game",
+            "name_en": "Card Game"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 12,
+        "positive_review_count": 5,
+        "positive_percentage": 41.67,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 12,
+        "reviews_with_rating": 12,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

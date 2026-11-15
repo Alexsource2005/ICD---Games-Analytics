@@ -1,0 +1,170 @@
+{
+    "id": 2136402319,
+    "title": "Gone Viral",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/gone_viral",
+    "slug": "gone_viral",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "ko": "한국어"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/gone_viral",
+        "product_card": "https://www.gog.com/game/gone_viral",
+        "support": "https://www.gog.com/support/gone_viral",
+        "forum": "https://www.gog.com/forum/gone_viral"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-10-08T14:55:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/46b1b311e5c48e3682fb492a3978c749574664da8c7a94d0ffa0517bc2cdd276.jpg",
+        "logo": "//images-3.gog-statics.com/fc957abcb09b9d1c8710451758aaec6b89e90bb2071d38c0974ab3bd9cbdc2b6_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/fc957abcb09b9d1c8710451758aaec6b89e90bb2071d38c0974ab3bd9cbdc2b6_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/6ed7eb2ab027bbb0e0219cd1ca2360f0f47ff431dacef94aa78df0dd50a80e08_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/6ed7eb2ab027bbb0e0219cd1ca2360f0f47ff431dacef94aa78df0dd50a80e08_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/6ed7eb2ab027bbb0e0219cd1ca2360f0f47ff431dacef94aa78df0dd50a80e08_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/6ed7eb2ab027bbb0e0219cd1ca2360f0f47ff431dacef94aa78df0dd50a80e08_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/6ed7eb2ab027bbb0e0219cd1ca2360f0f47ff431dacef94aa78df0dd50a80e08.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1433694728,
+                "link": "https://api.gog.com/products/1433694728",
+                "expanded_link": "https://api.gog.com/products/1433694728"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1433694728",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1433694728"
+    },
+    "price": {
+        "final": "R$ 17,99",
+        "base": "R$ 59,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "17.99",
+            "currency": "BRL",
+            "discount": "42.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 0,
+        "positive_review_count": 0,
+        "positive_percentage": null,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 0,
+        "reviews_with_rating": 0,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "sem_avaliacoes"
+    }
+}

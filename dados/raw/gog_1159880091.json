@@ -1,0 +1,186 @@
+{
+    "id": 1159880091,
+    "title": "Owlboy",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/owlboy",
+    "slug": "owlboy",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "no": "norsk",
+        "pl": "polski",
+        "pt": "português",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/owlboy",
+        "product_card": "https://www.gog.com/game/owlboy",
+        "support": "https://www.gog.com/support/owlboy",
+        "forum": "https://www.gog.com/forum/owlboy"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-11-01T17:55:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/72a964b9ac6e174fef897a4b8a142e9cfda1814c4c155468e4d431aff60f9b3f.jpg",
+        "logo": "//images-1.gog-statics.com/493551fc374028acc1124e0af508bbf558a385d773da92c49537fc8b60e71d33_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/493551fc374028acc1124e0af508bbf558a385d773da92c49537fc8b60e71d33_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/d1e9136be25875adac566e2bc77c74e17daa6d1486d4d06c2d0e23d2038e5468_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/d1e9136be25875adac566e2bc77c74e17daa6d1486d4d06c2d0e23d2038e5468_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/d1e9136be25875adac566e2bc77c74e17daa6d1486d4d06c2d0e23d2038e5468_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/d1e9136be25875adac566e2bc77c74e17daa6d1486d4d06c2d0e23d2038e5468_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/d1e9136be25875adac566e2bc77c74e17daa6d1486d4d06c2d0e23d2038e5468.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1470685745,
+                "link": "https://api.gog.com/products/1470685745",
+                "expanded_link": "https://api.gog.com/products/1470685745"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1470685745",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1470685745"
+    },
+    "price": {
+        "final": "R$ 5,99",
+        "base": "R$ 59,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "5.99",
+            "currency": "BRL",
+            "discount": "54.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Metroidvania",
+            "slug": "metroidvania",
+            "name_en": "Metroidvania"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        },
+        {
+            "name": "Flight",
+            "slug": "flight",
+            "name_en": "Flight"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 82,
+        "positive_review_count": 54,
+        "positive_percentage": 65.85,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 82,
+        "reviews_with_rating": 82,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

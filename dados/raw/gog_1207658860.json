@@ -1,0 +1,160 @@
+{
+    "id": 1207658860,
+    "title": "Enclave",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/enclave",
+    "slug": "enclave",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/enclave",
+        "product_card": "https://www.gog.com/game/enclave",
+        "support": "https://www.gog.com/support/enclave",
+        "forum": "https://www.gog.com/forum/enclave"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2010-05-11T05:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/e28cf9535ef812db54484c56245884529850584ae63c1783c2a8a61cc6d8df8c.jpg",
+        "logo": "//images-2.gog-statics.com/70db57fdc0d9f14047c6fd8ee0ffee18c0534c2429090ced86df2fb5cedf8b7e_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/70db57fdc0d9f14047c6fd8ee0ffee18c0534c2429090ced86df2fb5cedf8b7e_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/e8dbba11a1d7995079b51ed11c192c6dfbfd8fcb1101422e8a7150f7f3b48278_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/e8dbba11a1d7995079b51ed11c192c6dfbfd8fcb1101422e8a7150f7f3b48278_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/e8dbba11a1d7995079b51ed11c192c6dfbfd8fcb1101422e8a7150f7f3b48278_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/e8dbba11a1d7995079b51ed11c192c6dfbfd8fcb1101422e8a7150f7f3b48278_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/e8dbba11a1d7995079b51ed11c192c6dfbfd8fcb1101422e8a7150f7f3b48278.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1570906393,
+                "link": "https://api.gog.com/products/1570906393",
+                "expanded_link": "https://api.gog.com/products/1570906393"
+            },
+            {
+                "id": 1810469053,
+                "link": "https://api.gog.com/products/1810469053",
+                "expanded_link": "https://api.gog.com/products/1810469053"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1570906393,1810469053",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1570906393,1810469053"
+    },
+    "price": {
+        "final": "R$ 13,19",
+        "base": "R$ 32,99",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "13.19",
+            "currency": "BRL",
+            "discount": "19.80"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Third Person",
+            "slug": "third-person",
+            "name_en": "Third Person"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 110,
+        "positive_review_count": 63,
+        "positive_percentage": 57.27,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 110,
+        "reviews_with_rating": 110,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

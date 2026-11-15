@@ -1,0 +1,135 @@
+{
+    "id": 1207658899,
+    "title": "Dream Pinball 3D",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dream_pinball_3d",
+    "slug": "dream_pinball_3d",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/dream_pinball_3d",
+        "product_card": "https://www.gog.com/game/dream_pinball_3d",
+        "support": "https://www.gog.com/support/dream_pinball_3d",
+        "forum": "https://www.gog.com/forum/dream_pinball_3d"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": null,
+    "images": {
+        "background": "//images-1.gog-statics.com/bbb3ed206bb0035a7497641625622d27d4b7d331419b99c4088990a2ef4d6c3c.jpg",
+        "logo": "//images-4.gog-statics.com/f636cf80bcc685602e2bd628d81c598f7fb0e82495c2cedeed18bde94567f41b_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/f636cf80bcc685602e2bd628d81c598f7fb0e82495c2cedeed18bde94567f41b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/f81012be330858d53e5ca79c1e53be99eabb11525004225a19430570b4f1e562_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/f81012be330858d53e5ca79c1e53be99eabb11525004225a19430570b4f1e562_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/f81012be330858d53e5ca79c1e53be99eabb11525004225a19430570b4f1e562_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/f81012be330858d53e5ca79c1e53be99eabb11525004225a19430570b4f1e562_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/f81012be330858d53e5ca79c1e53be99eabb11525004225a19430570b4f1e562.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1797738050,
+                "link": "https://api.gog.com/products/1797738050",
+                "expanded_link": "https://api.gog.com/products/1797738050"
+            },
+            {
+                "id": 1946884963,
+                "link": "https://api.gog.com/products/1946884963",
+                "expanded_link": "https://api.gog.com/products/1946884963"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1797738050,1946884963",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1797738050,1946884963"
+    },
+    "price": {
+        "final": "R$ 9,89",
+        "base": "R$ 32,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "9.89",
+            "currency": "BRL",
+            "discount": "23.10"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Pinball",
+            "slug": "pinball",
+            "name_en": "Pinball"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        },
+        {
+            "name": "Pinball",
+            "slug": "pinball",
+            "name_en": "Pinball"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 32,
+        "positive_review_count": 16,
+        "positive_percentage": 50.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 32,
+        "reviews_with_rating": 32,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

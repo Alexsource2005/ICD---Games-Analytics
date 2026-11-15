@@ -110,88 +110,6 @@
     "tags": [
         {
             "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Crafting",
-            "slug": "crafting"
-        },
-        {
-            "name": "Base Building",
-            "slug": "base-building"
-        },
-        {
-            "name": "Managerial",
-            "slug": "managerial"
-        },
-        {
-            "name": "Procedural Generation",
-            "slug": "procedural-generation"
-        },
-        {
-            "name": "City builder",
-            "slug": "city-builder"
-        },
-        {
-            "name": "RTS",
-            "slug": "rts"
-        },
-        {
-            "name": "LGBTQ+",
-            "slug": "lgbtq-plus"
-        },
-        {
-            "name": "Trains",
-            "slug": "trains"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 11,
-        "positive_review_count": 9,
-        "positive_percentage": 81.82,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 11,
-        "reviews_with_rating": 11,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Fantasy",
             "slug": "fantasy",
             "name_en": "Fantasy"
         },
@@ -275,5 +193,17 @@
             "slug": "trains",
             "name_en": "Trains"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 11,
+        "positive_review_count": 9,
+        "positive_percentage": 81.82,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 11,
+        "reviews_with_rating": 11,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

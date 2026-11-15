@@ -76,68 +76,6 @@
     ],
     "tags": [
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Narrative",
-            "slug": "narrative"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Thriller",
-            "slug": "thriller"
-        },
-        {
-            "name": "Crime",
-            "slug": "crime"
-        },
-        {
-            "name": "FMV",
-            "slug": "fmv"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 24,
-        "positive_review_count": 18,
-        "positive_percentage": 75.0,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 24,
-        "reviews_with_rating": 24,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Rico em História",
             "slug": "story-rich",
             "name_en": "Story Rich"
@@ -197,5 +135,17 @@
             "slug": "fmv",
             "name_en": "FMV"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 24,
+        "positive_review_count": 18,
+        "positive_percentage": 75.0,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 24,
+        "reviews_with_rating": 24,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

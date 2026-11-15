@@ -96,72 +96,6 @@
     "tags": [
         {
             "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 177,
-        "positive_review_count": 127,
-        "positive_percentage": 71.75,
-        "average_rating": 4.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 177,
-        "reviews_with_rating": 177,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Fantasy",
             "slug": "fantasy",
             "name_en": "Fantasy"
         },
@@ -225,5 +159,17 @@
             "slug": "stealth",
             "name_en": "Stealth"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 177,
+        "positive_review_count": 127,
+        "positive_percentage": 71.75,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 177,
+        "reviews_with_rating": 177,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -74,88 +74,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "Puzzle Platformer",
-            "slug": "puzzle-platformer"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        },
-        {
-            "name": "Thriller",
-            "slug": "thriller"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 52,
-        "positive_review_count": 30,
-        "positive_percentage": 57.69,
-        "average_rating": 3.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 52,
-        "reviews_with_rating": 52,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -240,5 +158,17 @@
             "slug": "thriller",
             "name_en": "Thriller"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 52,
+        "positive_review_count": 30,
+        "positive_percentage": 57.69,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 52,
+        "reviews_with_rating": 52,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

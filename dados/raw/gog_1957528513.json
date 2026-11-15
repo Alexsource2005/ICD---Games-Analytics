@@ -122,72 +122,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "FPS",
-            "slug": "fps"
-        },
-        {
-            "name": "Hack and Slash",
-            "slug": "hack-and-slash"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "Cyberpunk",
-            "slug": "cyberpunk"
-        },
-        {
-            "name": "Fighting",
-            "slug": "fighting"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 405,
-        "positive_review_count": 286,
-        "positive_percentage": 70.62,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 405,
-        "reviews_with_rating": 405,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -252,5 +186,17 @@
             "slug": "fighting",
             "name_en": "Fighting"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 405,
+        "positive_review_count": 286,
+        "positive_percentage": 70.62,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 405,
+        "reviews_with_rating": 405,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

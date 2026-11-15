@@ -159,68 +159,6 @@
     "tags": [
         {
             "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Base Building",
-            "slug": "base-building"
-        },
-        {
-            "name": "Managerial",
-            "slug": "managerial"
-        },
-        {
-            "name": "City builder",
-            "slug": "city-builder"
-        },
-        {
-            "name": "Modern",
-            "slug": "modern"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 160,
-        "positive_review_count": 63,
-        "positive_percentage": 39.38,
-        "average_rating": 3.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 160,
-        "reviews_with_rating": 160,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "2D",
             "slug": "two-dimensional",
             "name_en": "2D"
         },
@@ -279,5 +217,17 @@
             "slug": "modern",
             "name_en": "Modern"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 160,
+        "positive_review_count": 63,
+        "positive_percentage": 39.38,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 160,
+        "reviews_with_rating": 160,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

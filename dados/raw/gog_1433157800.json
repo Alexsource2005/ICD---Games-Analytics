@@ -1,0 +1,146 @@
+{
+    "id": 1433157800,
+    "title": "Armikrog",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/armikrog",
+    "slug": "armikrog",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/armikrog",
+        "product_card": "https://www.gog.com/game/armikrog",
+        "support": "https://www.gog.com/support/armikrog",
+        "forum": "https://www.gog.com/forum/armikrog"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2015-09-30T18:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/36934012a4c8507756a3ef371617d9d8a2a80265cc46596c5a320faa89441d08.jpg",
+        "logo": "//images-2.gog-statics.com/aa34fb86bbee0ec99a8cde6591df16340e5ed05fcb1d37926b4a969865a1994b_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/aa34fb86bbee0ec99a8cde6591df16340e5ed05fcb1d37926b4a969865a1994b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/67c5cfc0fe8ef9683eb55b459630a2d767a41a0dbd67b07a40164db5c5acd575_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/67c5cfc0fe8ef9683eb55b459630a2d767a41a0dbd67b07a40164db5c5acd575_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/67c5cfc0fe8ef9683eb55b459630a2d767a41a0dbd67b07a40164db5c5acd575_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/67c5cfc0fe8ef9683eb55b459630a2d767a41a0dbd67b07a40164db5c5acd575_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/67c5cfc0fe8ef9683eb55b459630a2d767a41a0dbd67b07a40164db5c5acd575.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1433324500,
+                "link": "https://api.gog.com/products/1433324500",
+                "expanded_link": "https://api.gog.com/products/1433324500"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1433324500",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1433324500"
+    },
+    "price": {
+        "final": "R$ 19,99",
+        "base": "R$ 19,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Good Old Game",
+            "slug": "good-old-game",
+            "name_en": "Good Old Game"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 73,
+        "positive_review_count": 28,
+        "positive_percentage": 38.36,
+        "average_rating": 3.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 73,
+        "reviews_with_rating": 73,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,621 @@
+{
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "purple",
+            "accent": "#ff00f0"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "purple",
+            "accent": "#ff00f0"
+        }
+    },
+    "namespace": "adenium",
+    "_title": "afterparty",
+    "regionBlock": "KR",
+    "productName": "Afterparty",
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/afterparty",
+    "_slug": "afterparty",
+    "_activeDate": "2019-02-25T15:58:03.226Z",
+    "lastModified": "2019-03-20T14:02:09.411Z",
+    "_locale": "pt-BR",
+    "_id": "c49df137-d6d1-46e7-90b4-bf0d2d8fbbee",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "purple",
+                    "accent": "#ff00f0"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "purple",
+                    "accent": "#ff00f0"
+                }
+            },
+            "namespace": "adenium",
+            "_title": "home",
+            "regionBlock": "KR",
+            "productName": "Afterparty",
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/afterparty/home",
+            "_slug": "home",
+            "_activeDate": "2019-02-25T15:58:32.695Z",
+            "lastModified": "2019-10-31T21:16:15.507Z",
+            "_locale": "pt-BR",
+            "_id": "78bbc4c3-dd5b-411d-a895-ce7ac0d496a9",
+            "_templateName": "productDetail",
+            "offer": {
+                "_type": "Diesel Offer",
+                "namespace": "adenium",
+                "id": "0a7cd03813b247fcbcb4329b8f56e8ea",
+                "hasOffer": true
+            },
+            "item": {
+                "catalogId": "93d2aeffecba447d900773b7fad299eb",
+                "appName": "Adenium",
+                "_type": "Diesel Product Item",
+                "namespace": "adenium",
+                "hasItem": true
+            },
+            "data": {
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/AfterpartyGame",
+                    "linkFacebook": "https://www.facebook.com/AfterpartyGame/",
+                    "_type": "Diesel Social Links",
+                    "title": "Siga Afterparty",
+                    "linkInstagram": "https://www.instagram.com/nightschoolstudio/"
+                },
+                "requirements": {
+                    "languages": [
+                        "Inglês"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "OS",
+                                    "minimum": "Windows 7 SP1",
+                                    "recommended": "Windows 10"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processor",
+                                    "minimum": "Intel Core i3 2.5GHz",
+                                    "recommended": "Intel Core i5 3.0 GHz"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memory",
+                                    "minimum": " 4GB",
+                                    "recommended": " 8GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Graphics",
+                                    "minimum": "Radeon HD 6850 or equivalent",
+                                    "recommended": "Radeon RX 460 or equivalent"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Direct X",
+                                    "minimum": " 11",
+                                    "recommended": " 11"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Storage",
+                                    "minimum": "5GB",
+                                    "recommended": "5GB"
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Mac",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "OS",
+                                    "minimum": "macOS 10.12",
+                                    "recommended": "macOS 10.12"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processor",
+                                    "minimum": " Intel Core i3 2.5GHz",
+                                    "recommended": " Intel Core i5 3.0 GHz"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Memory",
+                                    "minimum": "4GB",
+                                    "recommended": "8GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Graphics",
+                                    "minimum": "Radeon HD 6850 or equivalent",
+                                    "recommended": " Radeon RX 460 or equivalent"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Storage",
+                                    "minimum": "5GB",
+                                    "recommended": "5GB"
+                                }
+                            ]
+                        }
+                    ],
+                    "legalTags": [
+                        {
+                            "countryCodes": "DE",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FGermanSuggestedRating_18-390x450-b7d08bce393bc48877f052a24c366aa9e289e17b.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "SUGGESTED RATING"
+                        }
+                    ],
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating",
+                        "ratingImages": [
+                            {
+                                "_type": "Diesel Image"
+                            }
+                        ]
+                    }
+                },
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© 2019 Night School Studio, LLC.  Todos os direitos reservados.",
+                    "privacyPolicyLink": {
+                        "src": "http://nightschoolstudio.com/privacy-policy/",
+                        "_type": "Diesel Link",
+                        "title": "Night School Studio Privacy Policy"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_G2_1000x840-1000x840-bc69a7468746a5dec6201f0ae6bbb8573aeedfc5.png",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "Night School Studio",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Night School Studio",
+                    "description": "Em Afterparty, você é Milo e Lola, melhores amigos recém-falecidos que subitamente encontram-se diante de uma eternidade no Inferno. Mas há uma reviravolta: beba mais que Satã e ele concederá a você um retorno à Terra.\n\nControle Milo e Lola com um sistema de conversas inteligente que muda a história e seus relacionamentos baseado em cada decisão. Descubra suas peculiaridades pessoais e história obscura durante os eventos selvagens da noite.\n\nQue aventuras você encontrará no submundo? Você decide cada passo. Hora de entrar na melhor farra já vista, descobrir os mistérios da sua danação e beber mais que o cara grande.",
+                    "title": "É a festa de um homem morto...",
+                    "developerLogo": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FNight-School-Studio-Logo-white-3047x1640-7701256e3995bfdae10e0495246fd66dc469ebea.png",
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    }
+                },
+                "hero": {
+                    "logoImage": {
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FAfterpartyLogo_wSkull_DarkVersion_RGB-1184x567-5c4968d3e2e1c69cb0ad6173bbf3d01a53ba0f07.png",
+                        "_type": "Diesel Image"
+                    },
+                    "portraitBackgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_S3_1280x1420-1280x1420-3638dd0e48ab5fb9c39eb244ea8ea3a02d42bf27.jpg",
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action"
+                    },
+                    "video": {
+                        "sources": [
+                            {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FAfterparty_GamePage_Promo-b7684514de40f94fe32f71ce8fb8fd52b9440efe.webm",
+                                "_type": "Diesel Html Video Source",
+                                "type": "Video/Webm"
+                            },
+                            {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FAfterparty_GamePage_Promo-93b197595078342adbf2d0ecd7821f848d45677a.mp4",
+                                "_type": "Diesel Html Video Source",
+                                "type": "Video/Mp4"
+                            }
+                        ],
+                        "loop": true,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": true,
+                        "type": "htmlVideo",
+                        "title": "Afterparty",
+                        "muted": false,
+                        "autoplay": true
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_S2_2580x1450-2580x1450-97af4ff13ded5d709cce04675f1495ba1ce936e8.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "recipes": "{\n    \"en-US\": [\n        {\n            \"recipe\": \"video-webm\",\n            \"mediaRefId\": \"3b8041defc7d45a093d042c72409b0ff\"\n        },\n        {\n            \"recipe\": \"video-fmp4\",\n            \"mediaRefId\": \"b17053fe16374f0ba43ab72ec3e44733\"\n        },\n        {\n            \"recipe\": \"video-hls\",\n            \"mediaRefId\": \"a4fc0f771e6b49479751e7eef510bb01\"\n        }\n    ]\n}",
+                                "loop": true,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": true,
+                                "title": "Afterparty 01 Trailer",
+                                "type": "epicHosted",
+                                "muted": false,
+                                "autoplay": true
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_01_Rooftop-1920x1080-800f64e238f4edada28deaf2fc115856f536d10d.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_02_bar-1920x1080-2caefe67fa028e64191a99c7d50911925187bf82.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_03_Ordering-1980x1080-566d76b838086338b904da52b9b271ac04b92c5c.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_04_Processing-1980x1080-dd6dc0ab2a6ae49f1d1bd863c290092249ab4cba.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_05_DumpsterFire-1920x1080-f53667d9d3216c4bdfd903cf9695b4e1f08b6eb4.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_06_Town-1920x1080-a4099a8f7cd073ae470cd947f776fc9e8e2bcc56.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_07_ThrallElevator-1920x1038-082013997f50b66bbeadf5e9acf2fd3ee9850561.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_08_DancingAtSkoll-1920x1080-3bf200b1f929e43a15602ba6c13513de3806c776.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_09_BeerPong-1920x1080-4f5f364f63dcabd4b65e47c31f40c18bda2ef6d9.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_10_Bartender-1920x1080-2bdc69f723c9db54829ce5f969cc1023a1b2f5c5.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "releaseDate": "2019-10-29T14:59:00.000Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Night School Studio"
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Night School Studio"
+                    ],
+                    "customReleaseDate": "",
+                    "platform": [
+                        "Windows",
+                        "Mac"
+                    ],
+                    "tags": [
+                        "SINGLE_PLAYER",
+                        "ADVENTURE",
+                        "EXPLORATION"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "_type": "Epic Store Product SEO"
+                },
+                "productSections": [
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery",
+                    "galleryImages": [
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery03_DemonBartender_concept-1917x1038-b1bda536415ca69e72847e2fec35e73fb23cb3f2.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 1
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery01_bartender-1920x1080-f7a622a0e68d1fa27e1ed574492470730569db47.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 2
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery02_beerpong-1920x1080-a12afc45f63a68f6dadaa8e7089366458db29d12.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 2
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery05_Karaoke_concept-1920x1037-f266e6e7f7ef9b2009959ea5854d730ae90f7385.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 3
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery04_fire-demon-2554x1334-8386f977af7016e3151c65a09feda1d25756f1fb.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 4
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery07_schoolyard_strangler-1920x1080-2315f1ed852ad341806b235b387592da36eace65.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 4
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery07_Streetview_concept-1920x980-2c8ed690556a4ffb231b3d324e1775ee61dd3d5a.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 5
+                        },
+                        {
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery06_Rooftop_concept-1920x1038-6dcbe16edc48fea70ba47e889d3f4a698b5d6ba4.jpg",
+                            "_type": "Diesel Gallery Image",
+                            "row": 6
+                        }
+                    ]
+                },
+                "navTitle": "Afterparty"
+            },
+            "ageGate": {
+                "hasAgeGate": true,
+                "_type": "Epic Store Age Gate"
+            },
+            "theme": {
+                "buttonPrimaryBg": "#ff1c00",
+                "customPrimaryBg": "#240036",
+                "accentColor": "#ff00f0",
+                "_type": "Diesel Theme",
+                "colorScheme": "dark"
+            },
+            "type": "productHome",
+            "_noIndex": false,
+            "_images_": [
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery03_DemonBartender_concept-1917x1038-b1bda536415ca69e72847e2fec35e73fb23cb3f2.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FAfterparty_GamePage_Promo-93b197595078342adbf2d0ecd7821f848d45677a.mp4",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_02_bar-1920x1080-2caefe67fa028e64191a99c7d50911925187bf82.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FAfterpartyLogo_wSkull_DarkVersion_RGB-1184x567-5c4968d3e2e1c69cb0ad6173bbf3d01a53ba0f07.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_G2_1000x840-1000x840-bc69a7468746a5dec6201f0ae6bbb8573aeedfc5.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_01_Rooftop-1920x1080-800f64e238f4edada28deaf2fc115856f536d10d.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_03_Ordering-1980x1080-566d76b838086338b904da52b9b271ac04b92c5c.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery07_schoolyard_strangler-1920x1080-2315f1ed852ad341806b235b387592da36eace65.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_08_DancingAtSkoll-1920x1080-3bf200b1f929e43a15602ba6c13513de3806c776.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FNight-School-Studio-Logo-white-3047x1640-7701256e3995bfdae10e0495246fd66dc469ebea.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fratings%2FGermanSuggestedRating_18-390x450-b7d08bce393bc48877f052a24c366aa9e289e17b.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_09_BeerPong-1920x1080-4f5f364f63dcabd4b65e47c31f40c18bda2ef6d9.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_10_Bartender-1920x1080-2bdc69f723c9db54829ce5f969cc1023a1b2f5c5.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_S3_1280x1420-1280x1420-3638dd0e48ab5fb9c39eb244ea8ea3a02d42bf27.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_S2_2580x1450-2580x1450-97af4ff13ded5d709cce04675f1495ba1ce936e8.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FAfterparty_GamePage_Promo-b7684514de40f94fe32f71ce8fb8fd52b9440efe.webm",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery02_beerpong-1920x1080-a12afc45f63a68f6dadaa8e7089366458db29d12.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery07_Streetview_concept-1920x980-2c8ed690556a4ffb231b3d324e1775ee61dd3d5a.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_05_DumpsterFire-1920x1080-f53667d9d3216c4bdfd903cf9695b4e1f08b6eb4.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery05_Karaoke_concept-1920x1037-f266e6e7f7ef9b2009959ea5854d730ae90f7385.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_04_Processing-1980x1080-dd6dc0ab2a6ae49f1d1bd863c290092249ab4cba.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_07_ThrallElevator-1920x1038-082013997f50b66bbeadf5e9acf2fd3ee9850561.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery04_fire-demon-2554x1334-8386f977af7016e3151c65a09feda1d25756f1fb.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery01_bartender-1920x1080-f7a622a0e68d1fa27e1ed574492470730569db47.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fadenium%2Fhome%2FEGS_NightSchoolStudio_Afterparty_Gallery06_Rooftop_concept-1920x1038-6dcbe16edc48fea70ba47e889d3f4a698b5d6ba4.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproductv2%2Fafterparty%2Fhome%2FScreenshot_06_Town-1920x1080-a4099a8f7cd073ae470cd947f776fc9e8e2bcc56.jpg"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 3799,
+            "originalPrice": 3799,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 37,99",
+                "discountPrice": "R$ 37,99",
+                "intermediatePrice": "R$ 37,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Afterparty",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": null,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "adenium",
+        "page_slug": "afterparty",
+        "source": "Epic Games Store RatingsPolls",
+        "status": "nota_nao_disponivel"
+    }
+}

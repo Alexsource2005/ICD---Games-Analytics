@@ -1,0 +1,131 @@
+{
+    "id": 1164193173,
+    "title": "Blades of Time",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/blades_of_time",
+    "slug": "blades_of_time",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/blades_of_time",
+        "product_card": "https://www.gog.com/game/blades_of_time",
+        "support": "https://www.gog.com/support/blades_of_time",
+        "forum": "https://www.gog.com/forum/blades_of_time"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-07-27T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/8f702c610433d609e1971359450bf80ade6b341d9a9539fe6952a33b4c4ea060.jpg",
+        "logo": "//images-2.gog-statics.com/eb73638d89d12325c6826fb89356537e6fb962f583d39dc8868028092b5e0940_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/eb73638d89d12325c6826fb89356537e6fb962f583d39dc8868028092b5e0940_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/fecea638e563b548f2bd7c8a4da4d2eb97ea4e8a515b766c93ec7a2a672da8eb_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/fecea638e563b548f2bd7c8a4da4d2eb97ea4e8a515b766c93ec7a2a672da8eb_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/fecea638e563b548f2bd7c8a4da4d2eb97ea4e8a515b766c93ec7a2a672da8eb_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/fecea638e563b548f2bd7c8a4da4d2eb97ea4e8a515b766c93ec7a2a672da8eb_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/fecea638e563b548f2bd7c8a4da4d2eb97ea4e8a515b766c93ec7a2a672da8eb.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1262411622,
+                "link": "https://api.gog.com/products/1262411622",
+                "expanded_link": "https://api.gog.com/products/1262411622"
+            },
+            {
+                "id": 1613811126,
+                "link": "https://api.gog.com/products/1613811126",
+                "expanded_link": "https://api.gog.com/products/1613811126"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1262411622,1613811126",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1262411622,1613811126"
+    },
+    "price": {
+        "final": "R$ 3,99",
+        "base": "R$ 19,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "3.99",
+            "currency": "BRL",
+            "discount": "16.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 157,
+        "positive_review_count": 101,
+        "positive_percentage": 64.33,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 157,
+        "reviews_with_rating": 157,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

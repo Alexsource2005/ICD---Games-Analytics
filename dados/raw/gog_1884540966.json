@@ -77,60 +77,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Managerial",
-            "slug": "managerial"
-        },
-        {
-            "name": "Cooking",
-            "slug": "cooking"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 10,
-        "positive_review_count": 6,
-        "positive_percentage": 60.0,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 10,
-        "reviews_with_rating": 10,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -179,5 +125,17 @@
             "slug": "cooking",
             "name_en": "Cooking"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 6,
+        "positive_percentage": 60.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

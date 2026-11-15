@@ -1,0 +1,532 @@
+{
+    "productRatings": {
+        "_type": "Epic Store Product Ratings"
+    },
+    "disableNewAddons": false,
+    "modMarketplaceEnabled": false,
+    "_title": "shadow-complex",
+    "regionBlock": "",
+    "_noIndex": false,
+    "productName": "Shadow Complex Remastered",
+    "pageTheme": {
+        "preferredMode": "dark",
+        "light": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#121212"
+        },
+        "_type": "Epic Store Page Theme",
+        "dark": {
+            "_type": "Epic Store Page Theme Selection",
+            "theme": "gray",
+            "accent": "#7d0000"
+        }
+    },
+    "namespace": "vpr",
+    "theme": {
+        "_type": "Diesel Theme"
+    },
+    "reviewOptOut": false,
+    "externalNavLinks": {
+        "_type": "Epic Store Links"
+    },
+    "_urlPattern": "/pt-BR/productv2/shadow-complex",
+    "_slug": "shadow-complex",
+    "_activeDate": "2018-10-17T15:48:02.647Z",
+    "lastModified": "2024-05-01T14:27:43.554Z",
+    "_locale": "pt-BR",
+    "_id": "b2fe671a-aa9d-4533-85a9-c989e02e3c04",
+    "_templateName": "productNamespace",
+    "pages": [
+        {
+            "productRatings": {
+                "_type": "Epic Store Product Ratings"
+            },
+            "disableNewAddons": false,
+            "modMarketplaceEnabled": false,
+            "_title": "home",
+            "regionBlock": "",
+            "_noIndex": false,
+            "productName": "Shadow Complex Remastered",
+            "pageTheme": {
+                "preferredMode": "dark",
+                "light": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#121212"
+                },
+                "_type": "Epic Store Page Theme",
+                "dark": {
+                    "_type": "Epic Store Page Theme Selection",
+                    "theme": "gray",
+                    "accent": "#7d0000"
+                }
+            },
+            "namespace": "vpr",
+            "theme": {
+                "buttonPrimaryBg": "#7d0000",
+                "customPrimaryBg": "#000000",
+                "_type": "Diesel Theme",
+                "colorScheme": "dark"
+            },
+            "reviewOptOut": false,
+            "externalNavLinks": {
+                "_type": "Epic Store Links"
+            },
+            "_urlPattern": "/pt-BR/productv2/shadow-complex/home",
+            "_slug": "home",
+            "_activeDate": "2018-10-17T15:48:15.438Z",
+            "lastModified": "2024-05-30T18:00:51.828Z",
+            "_locale": "pt-BR",
+            "_id": "a343c2e5-c803-4fbd-b3eb-f3d1701eed67",
+            "_templateName": "productDetail",
+            "offer": {
+                "regionRestrictions": {
+                    "_type": "Store Region Filtering"
+                },
+                "_type": "Diesel Offer",
+                "namespace": "vpr",
+                "id": "497cdc35842e458ca10a1edae95ae181",
+                "hasOffer": true
+            },
+            "item": {
+                "catalogId": "afa04be9e4e5416c8641cc0398889220",
+                "appName": "Viper",
+                "_type": "Diesel Product Item",
+                "hasItem": true,
+                "namespace": "vpr"
+            },
+            "data": {
+                "requirements": {
+                    "languages": [
+                        "Inglês, francês, italiano, alemão, espanhol, português, japonês, coreano, chinês simplificado, russo (somente texto)"
+                    ],
+                    "systems": [
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Mac",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "OS X 10.10.5 (Yosemite)",
+                                    "recommended": "OS X 10.11 (El Capitan)"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Processador dual core de 2,5 GHz",
+                                    "recommended": "Processador quad core de 2,0 GHz"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "RAM",
+                                    "minimum": "4 GB",
+                                    "recommended": "8 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "NVIDIA GTX 670M 1 GB",
+                                    "recommended": "NVIDIA GTX 750M 2 GB"
+                                }
+                            ]
+                        },
+                        {
+                            "_type": "Diesel System Detail",
+                            "systemType": "Windows",
+                            "details": [
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Sistema operacional",
+                                    "minimum": "Windows 7 e superior",
+                                    "recommended": "Windows 7 e superior"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Processador",
+                                    "minimum": "Intel Core 2 Duo / AMD Athlon 2x2",
+                                    "recommended": "Intel i5 / AMD A4 "
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "RAM",
+                                    "minimum": "2 GB",
+                                    "recommended": "4 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Placa de vídeo",
+                                    "minimum": "NVIDIA GeForce 7800 (512 MB) / AMD Radeon HD 4600 (512 MB) / Intel HD 4000",
+                                    "recommended": "NVIDIA GT 540 1 GB / AMD 5550 1 GB"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "DirectX",
+                                    "minimum": "9.0c",
+                                    "recommended": "11"
+                                },
+                                {
+                                    "_type": "Diesel System Detail Item",
+                                    "title": "Espaço no HD",
+                                    "minimum": "1,5 GB de espaço disponível no HD",
+                                    "recommended": "1,5 GB de espaço disponível no HD"
+                                }
+                            ]
+                        }
+                    ],
+                    "legalTags": [
+                        {
+                            "countryCodes": "KR",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2Fhome%2FAgeRating-ContentInfo_01_Shadowcomplexremastered-210x117-280c7fb97f6e32aef15844817936ae22465f2739.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "12세이용가"
+                        },
+                        {
+                            "countryCodes": "US,CN",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2FESRB_Shadow-Complex-842x404-d47db77214e75a292e8082e2eb9d82cf1e4f044b.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "16 anos"
+                        },
+                        {
+                            "countryCodes": "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,GB",
+                            "visibility": "visibleToSpecific",
+                            "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2Fpegi16-181x220-24536759d15355505bfc5b97d6c42df0f1f90e33.png",
+                            "_type": "Epic Footer Legal Tag",
+                            "title": "16 anos"
+                        }
+                    ],
+                    "_type": "Diesel System Details",
+                    "rating": {
+                        "_type": "Diesel Rating",
+                        "ratingImages": [
+                            {
+                                "altText": "Ratings",
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FSC-ESRB-767x367-e3a40156051cd559208019bb137bf45afdc08f7a.png",
+                                "_type": "Diesel Image"
+                            }
+                        ]
+                    }
+                },
+                "productLinks": {
+                    "_type": "Diesel Product Lins"
+                },
+                "socialLinks": {
+                    "linkTwitter": "https://twitter.com/shadowcomplex",
+                    "linkTwitch": "http://www.twitch.tv/shadowcomplex/profile",
+                    "linkFacebook": "https://www.facebook.com/Shadow-Complex-167583452520/",
+                    "_type": "Diesel Social Links",
+                    "title": "Siga Shadow Complex",
+                    "linkInstagram": "https://www.instagram.com/chairgames/"
+                },
+                "footer": {
+                    "_type": "Diesel Product Footer",
+                    "copy": "© 2016-2018 Epic Games, Inc., Shadow Complex, and ChAIR (stylized) are registered trademarks (Reg. U.S. Pat. & Tm. Off.) in the United States and elsewhere of Chair Entertainment Group, LLC. Epic, Epic Games, Unreal, Unreal Engine, and their respective logos are registered trademarks (Reg. U.S. Pat. & Tm. Off.) in the United States and elsewhere of Epic Games, Inc. Unreal Engine 3 and the Shadow Complex logos are trademarks of Epic Games, Inc. and Chair Entertainment Group LLC, respectively in the United States of America and elsewhere. All rights reserved.   ",
+                    "privacyPolicyLink": {
+                        "_type": "Diesel Link"
+                    }
+                },
+                "_type": "Diesel Product Detail",
+                "about": {
+                    "image": {
+                        "altText": "Shadow Complex Hero",
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FPDP_About-1000x871-7340fe6d859292a15be0294247cd57cc41fae9b1.png",
+                        "_type": "Diesel Image"
+                    },
+                    "developerAttribution": "",
+                    "_type": "Diesel Product About",
+                    "publisherAttribution": "Epic Games",
+                    "description": "Com a tecnologia Unreal Engine 3 e vencedor de mais de 50 prêmios de Jogo do Ano e Escolha do Editor, Shadow Complex voltou com tudo\\!\n\nShadow Complex Remastered apresenta a excelente jogabilidade do clássico premiado, atualizada com novas e empolgantes otimizações e conquistas para apoiar sua estreia no PC, PlayStation 4 e Xbox One.\n\n",
+                    "shortDescription": "One more splat edit",
+                    "title": "SHADOW COMPLEX ESTÁ DE VOLTA.... E MELHOR DO QUE NUNCA!",
+                    "developerLogo": {
+                        "altText": "Epic Games",
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FlogoEpicGames-516x599-79662282838018b00ad305d45f1902b2eb4406a0.png",
+                        "_type": "Diesel Image"
+                    }
+                },
+                "banner": {
+                    "showPromotion": false,
+                    "_type": "Epic Store Product Banner",
+                    "link": {
+                        "_type": "Diesel Link"
+                    }
+                },
+                "hero": {
+                    "logoImage": {
+                        "altText": "Shadow Complex",
+                        "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FEpicStore_Logo_ShadowComplex-999x870-04bb45ae0e7325d9db011a0505d163e9c10e6883.png",
+                        "_type": "Diesel Image"
+                    },
+                    "_type": "Diesel Hero",
+                    "action": {
+                        "_type": "Diesel Action",
+                        "text": "",
+                        "href": ""
+                    },
+                    "video": {
+                        "loop": false,
+                        "_type": "Diesel Video",
+                        "hasFullScreen": false,
+                        "hasControls": false,
+                        "muted": false,
+                        "autoplay": false
+                    },
+                    "isFullBleed": false,
+                    "altContentPosition": false,
+                    "backgroundImageUrl": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FEpicStore_Hero_NoLogo_2580x1450-2580x1450-b5ab039e0cb0bfd4ec8cd70de8072b44d97090ea.jpg"
+                },
+                "carousel": {
+                    "_type": "Diesel Carousel",
+                    "items": [
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen01-1280x720-6194de8f4f2b6ba21b3c4ef9276efc7ba1d94096.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen03-1280x720-72f5b6e0bf78080d4f03161c5fdfb698466e4823.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "epicStillDurationSeconds": 0,
+                                "epicStillType": "OVERLAY_TL",
+                                "accentColor": "",
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen05-1280x720-2141141772-1280x720-7f2762ce9e3697cf0fe35a8266eaa96b51f81c4c.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen04-1280x720-5a86276e7203f7a9e7375b78005f3873c40f642e.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "epicStillDurationSeconds": 0,
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen06-1280x720-eeccb01742c6bf1259983c03c8115816ec892c3e.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        },
+                        {
+                            "image": {
+                                "src": "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen02-1280x720-5d88d032ddc357e32e508da1c97d186c4a18b1dd.jpg",
+                                "_type": "Diesel Image"
+                            },
+                            "_type": "Diesel Carousel Item - Image OR Video",
+                            "video": {
+                                "loop": false,
+                                "_type": "Diesel Video",
+                                "hasFullScreen": false,
+                                "hasControls": false,
+                                "muted": false,
+                                "autoplay": false
+                            }
+                        }
+                    ]
+                },
+                "experiences": {
+                    "_type": "Epic Store Experience"
+                },
+                "editions": {
+                    "_type": "Epic Store Editions",
+                    "enableImages": false
+                },
+                "meta": {
+                    "releaseDate": "2009-08-19T04:00:00.000Z",
+                    "_type": "Epic Store Meta",
+                    "publisher": [
+                        "Epic Games"
+                    ],
+                    "logo": {
+                        "_type": "Epic Store Image"
+                    },
+                    "developer": [
+                        "Epic Games"
+                    ],
+                    "customReleaseDate": "",
+                    "platform": [
+                        "Mac",
+                        "Windows"
+                    ],
+                    "tags": [
+                        "ACTION"
+                    ]
+                },
+                "markdown": {
+                    "_type": "Epic Store Markdown",
+                    "title": "Test",
+                    "content": "This is just a test"
+                },
+                "dlc": {
+                    "contingentOffer": {
+                        "regionRestrictions": {
+                            "_type": "Store Region Filtering"
+                        },
+                        "_type": "Diesel Offer",
+                        "hasOffer": false
+                    },
+                    "_type": "Epic Store DLC",
+                    "enableImages": false
+                },
+                "seo": {
+                    "image": {
+                        "_type": "Epic Store Image"
+                    },
+                    "twitter": {
+                        "_type": "SEO Twitter Metadata"
+                    },
+                    "_type": "Epic Store Product SEO",
+                    "og": {
+                        "_type": "SEO OG Metadata"
+                    },
+                    "description": "",
+                    "title": ""
+                },
+                "productSections": [
+                    {
+                        "productSection": "CAROUSEL",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "HERO",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "ABOUT",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "SOCIAL_LINKS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "GALLERY",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "REQUIREMENTS",
+                        "_type": "Diesel Product Section"
+                    },
+                    {
+                        "productSection": "FOOTER",
+                        "_type": "Diesel Product Section"
+                    }
+                ],
+                "gallery": {
+                    "_type": "Diesel Gallery"
+                },
+                "navTitle": "Shadow Complex Remastered"
+            },
+            "overwriteMapping": false,
+            "ageGate": {
+                "hasAgeGate": false,
+                "_type": "Epic Store Age Gate"
+            },
+            "type": "productHome",
+            "_images_": [
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FSC-ESRB-767x367-e3a40156051cd559208019bb137bf45afdc08f7a.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FPDP_About-1000x871-7340fe6d859292a15be0294247cd57cc41fae9b1.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen01-1280x720-6194de8f4f2b6ba21b3c4ef9276efc7ba1d94096.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2FESRB_Shadow-Complex-842x404-d47db77214e75a292e8082e2eb9d82cf1e4f044b.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2Fhome%2FAgeRating-ContentInfo_01_Shadowcomplexremastered-210x117-280c7fb97f6e32aef15844817936ae22465f2739.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen04-1280x720-5a86276e7203f7a9e7375b78005f3873c40f642e.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen05-1280x720-2141141772-1280x720-7f2762ce9e3697cf0fe35a8266eaa96b51f81c4c.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen06-1280x720-eeccb01742c6bf1259983c03c8115816ec892c3e.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FEpicStore_Hero_NoLogo_2580x1450-2580x1450-b5ab039e0cb0bfd4ec8cd70de8072b44d97090ea.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FEpicStore_Logo_ShadowComplex-999x870-04bb45ae0e7325d9db011a0505d163e9c10e6883.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FlogoEpicGames-516x599-79662282838018b00ad305d45f1902b2eb4406a0.png",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen02-1280x720-5d88d032ddc357e32e508da1c97d186c4a18b1dd.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2FShadowComplex_Screen03-1280x720-72f5b6e0bf78080d4f03161c5fdfb698466e4823.jpg",
+                "https://cdn2.unrealengine.com/Diesel%2Fproduct%2Fshadow-complex%2Fpegi16-181x220-24536759d15355505bfc5b97d6c42df0f1f90e33.png"
+            ]
+        }
+    ],
+    "price": {
+        "totalPrice": {
+            "discountPrice": 2899,
+            "originalPrice": 2899,
+            "voucherDiscount": 0,
+            "discount": 0,
+            "currencyCode": "BRL",
+            "currencyInfo": {
+                "decimals": 2
+            },
+            "fmtPrice": {
+                "originalPrice": "R$ 28,99",
+                "discountPrice": "R$ 28,99",
+                "intermediatePrice": "R$ 28,99"
+            }
+        },
+        "lineOffers": [
+            {
+                "appliedRules": []
+            }
+        ]
+    },
+    "title": "Shadow Complex Remastered",
+    "_store_country_requested": "BR",
+    "_store_locale_requested": "pt-BR",
+    "rating_polls": {
+        "average_rating": 4.34,
+        "rating_scale": 5,
+        "rating_count": null,
+        "sandbox_id": "vpr",
+        "page_slug": null,
+        "source": "Epic Games Store RatingsPolls",
+        "status": "ok",
+        "identifier_source": "namespace_or_sandboxId"
+    }
+}

@@ -1,0 +1,165 @@
+{
+    "id": 1449227594,
+    "title": "Overfall",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/overfall",
+    "slug": "overfall",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/overfall",
+        "product_card": "https://www.gog.com/game/overfall",
+        "support": "https://www.gog.com/support/overfall",
+        "forum": "https://www.gog.com/forum/overfall"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-05-17T18:55:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/cba6eafebd8ccae8fb33912592e63d7acc41491147ad6db0f0e25011ce367816.jpg",
+        "logo": "//images-4.gog-statics.com/ebe8adc3b2856ed81ed73b2a0735fce9ace15ad08f22b0f446567da31cde915d_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/ebe8adc3b2856ed81ed73b2a0735fce9ace15ad08f22b0f446567da31cde915d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/d32bec8a96457f8ab43d484099482db343b827b48b52073d4865308a0e88d687_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/d32bec8a96457f8ab43d484099482db343b827b48b52073d4865308a0e88d687_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/d32bec8a96457f8ab43d484099482db343b827b48b52073d4865308a0e88d687_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/d32bec8a96457f8ab43d484099482db343b827b48b52073d4865308a0e88d687_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/d32bec8a96457f8ab43d484099482db343b827b48b52073d4865308a0e88d687.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1163019077,
+                "link": "https://api.gog.com/products/1163019077",
+                "expanded_link": "https://api.gog.com/products/1163019077"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1163019077",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1163019077"
+    },
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Multiple Endings",
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        },
+        {
+            "name": "CRPG",
+            "slug": "crpg",
+            "name_en": "CRPG"
+        },
+        {
+            "name": "Card Game",
+            "slug": "card-game",
+            "name_en": "Card Game"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 4,
+        "positive_percentage": 66.67,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

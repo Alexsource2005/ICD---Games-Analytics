@@ -1,0 +1,178 @@
+{
+    "id": 1207658861,
+    "title": "Two Worlds Epic Edition",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/two_worlds",
+    "slug": "two_worlds",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/two_worlds",
+        "product_card": "https://www.gog.com/game/two_worlds",
+        "support": "https://www.gog.com/support/two_worlds",
+        "forum": "https://www.gog.com/forum/two_worlds_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2010-05-13T05:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/756aac38cf1cf6ba6896d7e780e50aa151a587ef5ed2574efd96bb5d491741d0.jpg",
+        "logo": "//images-3.gog-statics.com/30fb125072e2bde261106686569392e8cb62b9000a3eee0184b217e43bd20981_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/30fb125072e2bde261106686569392e8cb62b9000a3eee0184b217e43bd20981_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/8bb28e26d5efdada9feaec400099f8e75a441f22e8fe8e14a5e7b401178fefd8_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/8bb28e26d5efdada9feaec400099f8e75a441f22e8fe8e14a5e7b401178fefd8_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/8bb28e26d5efdada9feaec400099f8e75a441f22e8fe8e14a5e7b401178fefd8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/8bb28e26d5efdada9feaec400099f8e75a441f22e8fe8e14a5e7b401178fefd8_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/8bb28e26d5efdada9feaec400099f8e75a441f22e8fe8e14a5e7b401178fefd8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1809874057,
+                "link": "https://api.gog.com/products/1809874057",
+                "expanded_link": "https://api.gog.com/products/1809874057"
+            },
+            {
+                "id": 1877501601,
+                "link": "https://api.gog.com/products/1877501601",
+                "expanded_link": "https://api.gog.com/products/1877501601"
+            },
+            {
+                "id": 2025035965,
+                "link": "https://api.gog.com/products/2025035965",
+                "expanded_link": "https://api.gog.com/products/2025035965"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1809874057,1877501601,2025035965",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1809874057,1877501601,2025035965"
+    },
+    "price": {
+        "final": "R$ 11,75",
+        "base": "R$ 46,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "11.75",
+            "currency": "BRL",
+            "discount": "35.24"
+        },
+        "baseMoney": {
+            "amount": "46.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Third Person",
+            "slug": "third-person",
+            "name_en": "Third Person"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 246,
+        "positive_review_count": 154,
+        "positive_percentage": 62.6,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 246,
+        "reviews_with_rating": 246,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "Two Worlds Epic Edition"
+}

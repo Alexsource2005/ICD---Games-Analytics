@@ -1,0 +1,137 @@
+{
+    "id": 1091958310,
+    "title": "Phantom Trigger",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/phantom_trigger",
+    "slug": "phantom_trigger",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "ko": "한국어",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/phantom_trigger",
+        "product_card": "https://www.gog.com/game/phantom_trigger",
+        "support": "https://www.gog.com/support/phantom_trigger",
+        "forum": "https://www.gog.com/forum/phantom_trigger"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-08-10T18:00:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/c4da9a8f561ccea68e53ed9aa7bbfcf50318013ae8c16e693261f41a714cf491.jpg",
+        "logo": "//images-1.gog-statics.com/12f36b31fc277906011c56519e0f102afe92a790935e344bee57ca55b0515268_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/12f36b31fc277906011c56519e0f102afe92a790935e344bee57ca55b0515268_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/28ce4979a48268ef6d38b1c9ad13a0e29e4b01e2004a9681877cc1ea96ac29a8_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/28ce4979a48268ef6d38b1c9ad13a0e29e4b01e2004a9681877cc1ea96ac29a8_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/28ce4979a48268ef6d38b1c9ad13a0e29e4b01e2004a9681877cc1ea96ac29a8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/28ce4979a48268ef6d38b1c9ad13a0e29e4b01e2004a9681877cc1ea96ac29a8_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/28ce4979a48268ef6d38b1c9ad13a0e29e4b01e2004a9681877cc1ea96ac29a8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1606386326,
+                "link": "https://api.gog.com/products/1606386326",
+                "expanded_link": "https://api.gog.com/products/1606386326"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1606386326",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1606386326"
+    },
+    "price": {
+        "final": "R$ 5,59",
+        "base": "R$ 27,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "5.59",
+            "currency": "BRL",
+            "discount": "22.40"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 0,
+        "positive_percentage": 0.0,
+        "average_rating": 2.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

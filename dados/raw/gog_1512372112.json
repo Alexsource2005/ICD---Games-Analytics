@@ -1,0 +1,140 @@
+{
+    "id": 1512372112,
+    "title": "Cold Waters",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/cold_waters",
+    "slug": "cold_waters",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/cold_waters",
+        "product_card": "https://www.gog.com/game/cold_waters",
+        "support": "https://www.gog.com/support/cold_waters",
+        "forum": "https://www.gog.com/forum/cold_waters"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-01-04T14:50:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/7b83636070fc0dac33206ef6a580776ac9c9e8045b4b28e7f13c4784719f27c1.jpg",
+        "logo": "//images-3.gog-statics.com/5f5618e66472faa5bb86e52b37f3c7571f73b654f2b2d76126030881300c1734_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/5f5618e66472faa5bb86e52b37f3c7571f73b654f2b2d76126030881300c1734_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/4a89389f932306020ec9f1f2b7fc84fc5db74bfa804d6c941c5fc5896cf4649b_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/4a89389f932306020ec9f1f2b7fc84fc5db74bfa804d6c941c5fc5896cf4649b_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/4a89389f932306020ec9f1f2b7fc84fc5db74bfa804d6c941c5fc5896cf4649b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/4a89389f932306020ec9f1f2b7fc84fc5db74bfa804d6c941c5fc5896cf4649b_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/4a89389f932306020ec9f1f2b7fc84fc5db74bfa804d6c941c5fc5896cf4649b.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1120912052,
+                "link": "https://api.gog.com/products/1120912052",
+                "expanded_link": "https://api.gog.com/products/1120912052"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1120912052",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1120912052"
+    },
+    "price": {
+        "final": "R$ 18,25",
+        "base": "R$ 72,99",
+        "discount": "-75%",
+        "finalMoney": {
+            "amount": "18.25",
+            "currency": "BRL",
+            "discount": "54.74"
+        },
+        "baseMoney": {
+            "amount": "72.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Naval",
+            "slug": "naval",
+            "name_en": "Naval"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Military",
+            "slug": "military",
+            "name_en": "Military"
+        },
+        {
+            "name": "World War II",
+            "slug": "world-war-ii",
+            "name_en": "World War II"
+        },
+        {
+            "name": "Naval",
+            "slug": "naval",
+            "name_en": "Naval"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 115,
+        "positive_review_count": 83,
+        "positive_percentage": 72.17,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 115,
+        "reviews_with_rating": 115,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

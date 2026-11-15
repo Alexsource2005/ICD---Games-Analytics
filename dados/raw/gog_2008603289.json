@@ -1,0 +1,135 @@
+{
+    "id": 2008603289,
+    "title": "Sky Force Anniversary",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/sky_force_anniversary",
+    "slug": "sky_force_anniversary",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/sky_force_anniversary",
+        "product_card": "https://www.gog.com/game/sky_force_anniversary",
+        "support": "https://www.gog.com/support/sky_force_anniversary",
+        "forum": "https://www.gog.com/forum/sky_force_anniversary"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2026-10-12T15:00:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/3c134d89a275cf73bef66710a423b2fe07cf72d4399a631a2b9ed913d15f0aee.jpg",
+        "logo": "//images-2.gog-statics.com/a44b8410111478fd7778171a31cb5b1e868886247e6276d8949d61d024b10463_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/a44b8410111478fd7778171a31cb5b1e868886247e6276d8949d61d024b10463_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/c16d9c3e7049eb20d685783f1059dfa47d948e75b172f208dcccad27db39fb11_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/c16d9c3e7049eb20d685783f1059dfa47d948e75b172f208dcccad27db39fb11_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/c16d9c3e7049eb20d685783f1059dfa47d948e75b172f208dcccad27db39fb11_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/c16d9c3e7049eb20d685783f1059dfa47d948e75b172f208dcccad27db39fb11_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/c16d9c3e7049eb20d685783f1059dfa47d948e75b172f208dcccad27db39fb11.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1783450385,
+                "link": "https://api.gog.com/products/1783450385",
+                "expanded_link": "https://api.gog.com/products/1783450385"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1783450385",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1783450385"
+    },
+    "price": {
+        "final": "R$ 32,99",
+        "base": "R$ 32,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "32.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Shoot 'em Up",
+            "slug": "shoot-em-up",
+            "name_en": "Shoot 'em Up"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Bullet Hell",
+            "slug": "bullet-hell",
+            "name_en": "Bullet Hell"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 9,
+        "positive_review_count": 8,
+        "positive_percentage": 88.89,
+        "average_rating": 4.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 9,
+        "reviews_with_rating": 9,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,146 @@
+{
+    "id": 1491580335,
+    "title": "The Guest",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_guest",
+    "slug": "the_guest",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_guest",
+        "product_card": "https://www.gog.com/game/the_guest",
+        "support": "https://www.gog.com/support/the_guest",
+        "forum": "https://www.gog.com/forum/the_guest"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-12-15T14:50:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/21ada052b25bb540eadce58f8ff5c1e727fc5b123ac92aaeea8d402b03038e5a.jpg",
+        "logo": "//images-4.gog-statics.com/22b03970380e672e91ea1ded5a89cb7491e28e59641d21484083d14f59b3d26d_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/22b03970380e672e91ea1ded5a89cb7491e28e59641d21484083d14f59b3d26d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/856aef6dd56f4bd4ae8015b9ad05583049fd9816c006208eec8295f80c959ee0_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/856aef6dd56f4bd4ae8015b9ad05583049fd9816c006208eec8295f80c959ee0_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/856aef6dd56f4bd4ae8015b9ad05583049fd9816c006208eec8295f80c959ee0_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/856aef6dd56f4bd4ae8015b9ad05583049fd9816c006208eec8295f80c959ee0_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/856aef6dd56f4bd4ae8015b9ad05583049fd9816c006208eec8295f80c959ee0.png"
+    },
+    "dlcs": [],
+    "price": {
+        "final": "R$ 19,99",
+        "base": "R$ 19,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        },
+        {
+            "name": "Walking Simulator",
+            "slug": "walking-simulator",
+            "name_en": "Walking Simulator"
+        },
+        {
+            "name": "Short",
+            "slug": "short",
+            "name_en": "Short"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 20,
+        "positive_review_count": 4,
+        "positive_percentage": 20.0,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 20,
+        "reviews_with_rating": 20,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

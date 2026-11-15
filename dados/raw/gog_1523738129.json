@@ -45,13 +45,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 28,99",
+        "final": "R$ 14,49",
         "base": "R$ 28,99",
-        "discount": null,
+        "discount": "-50%",
         "finalMoney": {
-            "amount": "28.99",
+            "amount": "14.49",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "14.50"
         },
         "baseMoney": {
             "amount": "28.99",
@@ -76,44 +76,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Hack and Slash",
-            "slug": "hack-and-slash"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        },
-        {
-            "name": "Pinball",
-            "slug": "pinball"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 17,
-        "positive_review_count": 11,
-        "positive_percentage": 64.71,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 17,
-        "reviews_with_rating": 17,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -144,5 +106,17 @@
             "slug": "pinball",
             "name_en": "Pinball"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 17,
+        "positive_review_count": 11,
+        "positive_percentage": 64.71,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 17,
+        "reviews_with_rating": 17,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

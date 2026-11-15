@@ -45,13 +45,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 15,39",
+        "final": "R$ 38,49",
         "base": "R$ 38,49",
-        "discount": "-60%",
+        "discount": null,
         "finalMoney": {
-            "amount": "15.39",
+            "amount": "38.49",
             "currency": "BRL",
-            "discount": "23.10"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "38.49",
@@ -60,70 +60,86 @@
     },
     "genres": [
         {
-            "name": "Simulation",
-            "slug": "simulation"
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
         },
         {
             "name": "Building",
-            "slug": "building"
+            "slug": "building",
+            "name_en": "Building"
         },
         {
             "name": "Sandbox",
-            "slug": "sandbox"
+            "slug": "sandbox",
+            "name_en": "Sandbox"
         }
     ],
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
+            "slug": "indie",
+            "name_en": "Indie"
         },
         {
             "name": "Puzzle",
-            "slug": "puzzle"
+            "slug": "puzzle",
+            "name_en": "Puzzle"
         },
         {
-            "name": "Simulation",
-            "slug": "simulation"
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
         },
         {
             "name": "Casual",
-            "slug": "casual"
+            "slug": "casual",
+            "name_en": "Casual"
         },
         {
             "name": "Funny",
-            "slug": "funny"
+            "slug": "funny",
+            "name_en": "Funny"
         },
         {
             "name": "Sandbox",
-            "slug": "sandbox"
+            "slug": "sandbox",
+            "name_en": "Sandbox"
         },
         {
             "name": "Family Friendly",
-            "slug": "family-friendly"
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
         },
         {
             "name": "Building",
-            "slug": "building"
+            "slug": "building",
+            "name_en": "Building"
         },
         {
             "name": "Cartoony",
-            "slug": "cartoony"
+            "slug": "cartoony",
+            "name_en": "Cartoony"
         },
         {
             "name": "Crafting",
-            "slug": "crafting"
+            "slug": "crafting",
+            "name_en": "Crafting"
         },
         {
-            "name": "Physics",
-            "slug": "physics"
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
         },
         {
             "name": "Education",
-            "slug": "education"
+            "slug": "education",
+            "name_en": "Education"
         },
         {
             "name": "VR",
-            "slug": "vr"
+            "slug": "vr",
+            "name_en": "VR"
         }
     ],
     "gog_reviews": {

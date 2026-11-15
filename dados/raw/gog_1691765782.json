@@ -1,0 +1,164 @@
+{
+    "id": 1691765782,
+    "title": "Unto The End",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/unto_the_end",
+    "slug": "unto_the_end",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "ar": "العربية",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "da": "Dansk",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fi": "suomi",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "nl": "nederlands",
+        "no": "norsk",
+        "pl": "polski",
+        "pt": "português",
+        "ru": "русский",
+        "sv": "svenska",
+        "tr": "Türkçe",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/unto_the_end",
+        "product_card": "https://www.gog.com/game/unto_the_end",
+        "support": "https://www.gog.com/support/unto_the_end",
+        "forum": "https://www.gog.com/forum/unto_the_end"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-05-24T14:50:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/2cf022c8e4eb4884b0cf86f6f5f8152ab1ce5f18f67dd7f6f179e2bd3f6bee2d.jpg",
+        "logo": "//images-3.gog-statics.com/937b3240bd98367fd88192d292bf240a9c3089c8770cec69234722ce2a7a527c_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/937b3240bd98367fd88192d292bf240a9c3089c8770cec69234722ce2a7a527c_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/e526409602a1d85152b8ba2056a464510f0353952498421b207eb8cacbbc786a_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/e526409602a1d85152b8ba2056a464510f0353952498421b207eb8cacbbc786a_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/e526409602a1d85152b8ba2056a464510f0353952498421b207eb8cacbbc786a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/e526409602a1d85152b8ba2056a464510f0353952498421b207eb8cacbbc786a_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/e526409602a1d85152b8ba2056a464510f0353952498421b207eb8cacbbc786a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1434674035,
+                "link": "https://api.gog.com/products/1434674035",
+                "expanded_link": "https://api.gog.com/products/1434674035"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1434674035",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1434674035"
+    },
+    "price": {
+        "final": "R$ 46,99",
+        "base": "R$ 46,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "46.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "46.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Crafting",
+            "slug": "crafting",
+            "name_en": "Crafting"
+        },
+        {
+            "name": "Realistic",
+            "slug": "realistic",
+            "name_en": "Realistic"
+        },
+        {
+            "name": "Short",
+            "slug": "short",
+            "name_en": "Short"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 11,
+        "positive_review_count": 8,
+        "positive_percentage": 72.73,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 11,
+        "reviews_with_rating": 11,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

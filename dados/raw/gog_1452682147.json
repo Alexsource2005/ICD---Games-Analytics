@@ -1,0 +1,171 @@
+{
+    "id": 1452682147,
+    "title": "Silence",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/silence",
+    "slug": "silence",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "gk": "Ελληνικά",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/silence",
+        "product_card": "https://www.gog.com/game/silence",
+        "support": "https://www.gog.com/support/silence",
+        "forum": "https://www.gog.com/forum/silence"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-11-15T11:50:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/7f325205d2220e3dd2c4b2f614645da38a80701b398533d397d053d46ae1590c.jpg",
+        "logo": "//images-3.gog-statics.com/d52232cd694349166ac529cd8527d95b1e245d440bfcb47e222d46668b7a3338_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/d52232cd694349166ac529cd8527d95b1e245d440bfcb47e222d46668b7a3338_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/bc080eeeb7278285fd1b967006456aeddeab66d39692eb6d3cec4d8e0cb49edd_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/bc080eeeb7278285fd1b967006456aeddeab66d39692eb6d3cec4d8e0cb49edd_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/bc080eeeb7278285fd1b967006456aeddeab66d39692eb6d3cec4d8e0cb49edd_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/bc080eeeb7278285fd1b967006456aeddeab66d39692eb6d3cec4d8e0cb49edd_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/bc080eeeb7278285fd1b967006456aeddeab66d39692eb6d3cec4d8e0cb49edd.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1745548673,
+                "link": "https://api.gog.com/products/1745548673",
+                "expanded_link": "https://api.gog.com/products/1745548673"
+            },
+            {
+                "id": 2038860941,
+                "link": "https://api.gog.com/products/2038860941",
+                "expanded_link": "https://api.gog.com/products/2038860941"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1745548673,2038860941",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1745548673,2038860941"
+    },
+    "price": {
+        "final": "R$ 3,79",
+        "base": "R$ 37,89",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "3.79",
+            "currency": "BRL",
+            "discount": "34.10"
+        },
+        "baseMoney": {
+            "amount": "37.89",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Short",
+            "slug": "short",
+            "name_en": "Short"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 56,
+        "positive_review_count": 38,
+        "positive_percentage": 67.86,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 56,
+        "reviews_with_rating": 56,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

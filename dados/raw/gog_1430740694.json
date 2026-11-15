@@ -61,44 +61,51 @@
     },
     "genres": [
         {
-            "name": "Action",
-            "slug": "action"
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
         },
         {
             "name": "TPP",
-            "slug": "tpp"
+            "slug": "tpp",
+            "name_en": "TPP"
         },
         {
             "name": "Modern",
-            "slug": "modern"
+            "slug": "modern",
+            "name_en": "Modern"
         }
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
         },
         {
             "name": "Classic",
-            "slug": "classic"
+            "slug": "classic",
+            "name_en": "Classic"
         },
         {
             "name": "Third Person",
-            "slug": "third-person"
+            "slug": "third-person",
+            "name_en": "Third Person"
         },
         {
             "name": "Modern",
-            "slug": "modern"
+            "slug": "modern",
+            "name_en": "Modern"
         }
     ],
     "gog_reviews": {
-        "review_count": 165,
-        "positive_review_count": 137,
-        "positive_percentage": 83.03,
+        "review_count": 166,
+        "positive_review_count": 138,
+        "positive_percentage": 83.13,
         "average_rating": 4.3,
         "positive_threshold_stars": 3,
-        "reviews_collected": 165,
-        "reviews_with_rating": 165,
+        "reviews_collected": 166,
+        "reviews_with_rating": 166,
         "all_reviews_collected": true,
         "source": "GOG reviews API",
         "status": "calculado_com_todas_as_reviews"

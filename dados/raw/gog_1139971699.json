@@ -1,0 +1,155 @@
+{
+    "id": 1139971699,
+    "title": "Papetura",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/papetura",
+    "slug": "papetura",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/papetura",
+        "product_card": "https://www.gog.com/game/papetura",
+        "support": "https://www.gog.com/support/papetura",
+        "forum": "https://www.gog.com/forum/papetura"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-05-07T14:50:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/970135f0f116ae7c109ccdf1a0eef17015900c2ef9c6fb38a9604e7421540efa.jpg",
+        "logo": "//images-1.gog-statics.com/1182d65b46a2fee890535e510fc48e89a40c0ce2a45831624813b92b378269cd_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/1182d65b46a2fee890535e510fc48e89a40c0ce2a45831624813b92b378269cd_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/89143442a413ef992ff95419a724e7f444650a63446e05ff0ae9599d064c0469_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/89143442a413ef992ff95419a724e7f444650a63446e05ff0ae9599d064c0469_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/89143442a413ef992ff95419a724e7f444650a63446e05ff0ae9599d064c0469_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/89143442a413ef992ff95419a724e7f444650a63446e05ff0ae9599d064c0469_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/89143442a413ef992ff95419a724e7f444650a63446e05ff0ae9599d064c0469.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1115592483,
+                "link": "https://api.gog.com/products/1115592483",
+                "expanded_link": "https://api.gog.com/products/1115592483"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1115592483",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1115592483"
+    },
+    "price": {
+        "final": "R$ 9,95",
+        "base": "R$ 24,89",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "9.95",
+            "currency": "BRL",
+            "discount": "14.94"
+        },
+        "baseMoney": {
+            "amount": "24.89",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Relaxante",
+            "slug": "relaxing",
+            "name_en": "Relaxing"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Surreal",
+            "slug": "surreal",
+            "name_en": "Surreal"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 32,
+        "positive_review_count": 28,
+        "positive_percentage": 87.5,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 32,
+        "reviews_with_rating": 32,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

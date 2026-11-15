@@ -84,64 +84,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Sexual Content",
-            "slug": "sexual-content"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "JRPG",
-            "slug": "jrpg"
-        },
-        {
-            "name": "NSFW",
-            "slug": "nsfw"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 0,
-        "positive_review_count": 0,
-        "positive_percentage": null,
-        "average_rating": 3.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 0,
-        "reviews_with_rating": 0,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "sem_avaliacoes"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -195,5 +137,17 @@
             "slug": "nsfw",
             "name_en": "NSFW"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 1,
+        "positive_percentage": 100.0,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

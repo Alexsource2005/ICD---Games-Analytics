@@ -80,80 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Combat",
-            "slug": "combat"
-        },
-        {
-            "name": "Fighting",
-            "slug": "fighting"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        },
-        {
-            "name": "Party Game",
-            "slug": "party-game"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 16,
-        "positive_review_count": 13,
-        "positive_percentage": 81.25,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 16,
-        "reviews_with_rating": 16,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -228,5 +154,17 @@
             "slug": "party-game",
             "name_en": "Party Game"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 16,
+        "positive_review_count": 13,
+        "positive_percentage": 81.25,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 16,
+        "reviews_with_rating": 16,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

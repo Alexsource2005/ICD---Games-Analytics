@@ -100,64 +100,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "FPS",
-            "slug": "fps"
-        },
-        {
-            "name": "Walking Simulator",
-            "slug": "walking-simulator"
-        },
-        {
-            "name": "Steampunk",
-            "slug": "steampunk"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 125,
-        "positive_review_count": 58,
-        "positive_percentage": 46.4,
-        "average_rating": 3.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 125,
-        "reviews_with_rating": 125,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -212,5 +154,17 @@
             "slug": "steampunk",
             "name_en": "Steampunk"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 128,
+        "positive_review_count": 59,
+        "positive_percentage": 46.09,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 128,
+        "reviews_with_rating": 128,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -82,72 +82,6 @@
     "tags": [
         {
             "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Resource Management",
-            "slug": "resource-management"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Base Building",
-            "slug": "base-building"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "Procedural Generation",
-            "slug": "procedural-generation"
-        },
-        {
-            "name": "City builder",
-            "slug": "city-builder"
-        },
-        {
-            "name": "Nature",
-            "slug": "nature"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 14,
-        "positive_review_count": 8,
-        "positive_percentage": 57.14,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 14,
-        "reviews_with_rating": 14,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Exploration",
             "slug": "exploration",
             "name_en": "Exploration"
         },
@@ -211,5 +145,17 @@
             "slug": "nature",
             "name_en": "Nature"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 14,
+        "positive_review_count": 8,
+        "positive_percentage": 57.14,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 14,
+        "reviews_with_rating": 14,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

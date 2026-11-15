@@ -1,0 +1,175 @@
+{
+    "id": 1544161518,
+    "title": "BallisticNG",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/ballisticng",
+    "slug": "ballisticng",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/ballisticng",
+        "product_card": "https://www.gog.com/game/ballisticng",
+        "support": "https://www.gog.com/support/ballisticng",
+        "forum": "https://www.gog.com/forum/ballisticng"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-11-22T14:50:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/04aace0972d0c61ce925f7b0c9d356c2d1c0032b5adba9a133b5523e0f0f9ad6.jpg",
+        "logo": "//images-1.gog-statics.com/cde99e5287a3d06519afb0113f16a4526502baf1d4ace115ec064608afc96e48_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/cde99e5287a3d06519afb0113f16a4526502baf1d4ace115ec064608afc96e48_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/f5b8145e9d886789843b5c3c87eae7e117291b38c98f9fdc9cfaa82423d10932_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/f5b8145e9d886789843b5c3c87eae7e117291b38c98f9fdc9cfaa82423d10932_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/f5b8145e9d886789843b5c3c87eae7e117291b38c98f9fdc9cfaa82423d10932_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/f5b8145e9d886789843b5c3c87eae7e117291b38c98f9fdc9cfaa82423d10932_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/f5b8145e9d886789843b5c3c87eae7e117291b38c98f9fdc9cfaa82423d10932.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1226497150,
+                "link": "https://api.gog.com/products/1226497150",
+                "expanded_link": "https://api.gog.com/products/1226497150"
+            },
+            {
+                "id": 1259126985,
+                "link": "https://api.gog.com/products/1259126985",
+                "expanded_link": "https://api.gog.com/products/1259126985"
+            },
+            {
+                "id": 1297894300,
+                "link": "https://api.gog.com/products/1297894300",
+                "expanded_link": "https://api.gog.com/products/1297894300"
+            },
+            {
+                "id": 1632185522,
+                "link": "https://api.gog.com/products/1632185522",
+                "expanded_link": "https://api.gog.com/products/1632185522"
+            },
+            {
+                "id": 1742262652,
+                "link": "https://api.gog.com/products/1742262652",
+                "expanded_link": "https://api.gog.com/products/1742262652"
+            },
+            {
+                "id": 1828032047,
+                "link": "https://api.gog.com/products/1828032047",
+                "expanded_link": "https://api.gog.com/products/1828032047"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1226497150,1259126985,1297894300,1632185522,1742262652,1828032047",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1226497150,1259126985,1297894300,1632185522,1742262652,1828032047"
+    },
+    "price": {
+        "final": "R$ 18,85",
+        "base": "R$ 28,99",
+        "discount": "-35%",
+        "finalMoney": {
+            "amount": "18.85",
+            "currency": "BRL",
+            "discount": "10.14"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Corrida",
+            "slug": "racing",
+            "name_en": "Racing"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Third Person",
+            "slug": "third-person",
+            "name_en": "Third Person"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Retro",
+            "slug": "retro",
+            "name_en": "Retro"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Flight",
+            "slug": "flight",
+            "name_en": "Flight"
+        },
+        {
+            "name": "Corrida",
+            "slug": "racing",
+            "name_en": "Racing"
+        },
+        {
+            "name": "Split Screen",
+            "slug": "split-screen",
+            "name_en": "Split Screen"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 36,
+        "positive_review_count": 32,
+        "positive_percentage": 88.89,
+        "average_rating": 4.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 36,
+        "reviews_with_rating": 36,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -78,64 +78,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Platformer",
-            "slug": "platformer"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Local Co-Op",
-            "slug": "local-co-op"
-        },
-        {
-            "name": "Local Multiplayer",
-            "slug": "local-multiplayer"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 20,
-        "positive_review_count": 17,
-        "positive_percentage": 85.0,
-        "average_rating": 4.1,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 20,
-        "reviews_with_rating": 20,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -161,14 +103,14 @@
             "name_en": "Funny"
         },
         {
-            "name": "Platformer",
-            "slug": "platformer",
-            "name_en": "Platformer"
-        },
-        {
             "name": "Multiplayer",
             "slug": "multiplayer",
             "name_en": "Multiplayer"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
         },
         {
             "name": "Family Friendly",
@@ -190,5 +132,17 @@
             "slug": "local-multiplayer",
             "name_en": "Local Multiplayer"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 21,
+        "positive_review_count": 18,
+        "positive_percentage": 85.71,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 21,
+        "reviews_with_rating": 21,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

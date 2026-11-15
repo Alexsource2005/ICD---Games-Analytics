@@ -75,64 +75,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Hack and Slash",
-            "slug": "hack-and-slash"
-        },
-        {
-            "name": "Dungeon Crawler",
-            "slug": "dungeon-crawler"
-        },
-        {
-            "name": "Steampunk",
-            "slug": "steampunk"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 320,
-        "positive_review_count": 268,
-        "positive_percentage": 83.75,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 320,
-        "reviews_with_rating": 320,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -187,5 +129,17 @@
             "slug": "steampunk",
             "name_en": "Steampunk"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 320,
+        "positive_review_count": 268,
+        "positive_percentage": 83.75,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 320,
+        "reviews_with_rating": 320,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

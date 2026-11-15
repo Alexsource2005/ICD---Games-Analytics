@@ -92,56 +92,6 @@
     ],
     "tags": [
         {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Violent",
-            "slug": "violent"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Souls-like",
-            "slug": "souls-like"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 73,
-        "positive_review_count": 42,
-        "positive_percentage": 57.53,
-        "average_rating": 3.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 73,
-        "reviews_with_rating": 73,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Ação",
             "slug": "action",
             "name_en": "Action"
@@ -186,5 +136,17 @@
             "slug": "souls-like",
             "name_en": "Souls-like"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 73,
+        "positive_review_count": 42,
+        "positive_percentage": 57.53,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 73,
+        "reviews_with_rating": 73,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

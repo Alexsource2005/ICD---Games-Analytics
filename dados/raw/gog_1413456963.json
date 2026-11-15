@@ -74,64 +74,6 @@
     "tags": [
         {
             "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Medieval",
-            "slug": "medieval"
-        },
-        {
-            "name": "Stealth",
-            "slug": "stealth"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 6,
-        "positive_review_count": 6,
-        "positive_percentage": 100.0,
-        "average_rating": 4.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 6,
-        "reviews_with_rating": 6,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Fantasy",
             "slug": "fantasy",
             "name_en": "Fantasy"
         },
@@ -185,5 +127,17 @@
             "slug": "stealth",
             "name_en": "Stealth"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 6,
+        "positive_percentage": 100.0,
+        "average_rating": 4.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

@@ -79,80 +79,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Survival",
-            "slug": "survival"
-        },
-        {
-            "name": "Survival Horror",
-            "slug": "survival-horror"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Supernatural",
-            "slug": "supernatural"
-        },
-        {
-            "name": "Thriller",
-            "slug": "thriller"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 510,
-        "positive_review_count": null,
-        "positive_percentage": null,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 511,
-        "reviews_with_rating": 511,
-        "all_reviews_collected": false,
-        "source": "GOG reviews API",
-        "status": "dados_agregados_disponiveis_percentual_indisponivel"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -227,5 +153,17 @@
             "slug": "thriller",
             "name_en": "Thriller"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 513,
+        "positive_review_count": 378,
+        "positive_percentage": 73.68,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 513,
+        "reviews_with_rating": 513,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

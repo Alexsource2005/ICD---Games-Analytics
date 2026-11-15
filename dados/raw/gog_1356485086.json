@@ -1,0 +1,175 @@
+{
+    "id": 1356485086,
+    "title": "Brigador: Up-Armored Edition",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/brigador",
+    "slug": "brigador",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/brigador",
+        "product_card": "https://www.gog.com/game/brigador",
+        "support": "https://www.gog.com/support/brigador",
+        "forum": "https://www.gog.com/forum/brigador_uparmored_edition"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-06-02T18:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/318be8c210adf24eb55aab2883e8f680f10f029131bc6e10ce3cf2ca578b8961.jpg",
+        "logo": "//images-1.gog-statics.com/3bb05cca0d068d50abab3901a991422d5dcef071a0163cc33aa9705cc38b35bb_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/3bb05cca0d068d50abab3901a991422d5dcef071a0163cc33aa9705cc38b35bb_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/986c656e521c51cb763640f13f93f14a73962e5df6b38edd7781feb163b068f7_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/986c656e521c51cb763640f13f93f14a73962e5df6b38edd7781feb163b068f7_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/986c656e521c51cb763640f13f93f14a73962e5df6b38edd7781feb163b068f7_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/986c656e521c51cb763640f13f93f14a73962e5df6b38edd7781feb163b068f7_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/986c656e521c51cb763640f13f93f14a73962e5df6b38edd7781feb163b068f7.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1118047580,
+                "link": "https://api.gog.com/products/1118047580",
+                "expanded_link": "https://api.gog.com/products/1118047580"
+            },
+            {
+                "id": 1624719164,
+                "link": "https://api.gog.com/products/1624719164",
+                "expanded_link": "https://api.gog.com/products/1624719164"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1118047580,1624719164",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1118047580,1624719164"
+    },
+    "price": {
+        "final": "R$ 11,95",
+        "base": "R$ 45,99",
+        "discount": "-74%",
+        "finalMoney": {
+            "amount": "11.95",
+            "currency": "BRL",
+            "discount": "34.04"
+        },
+        "baseMoney": {
+            "amount": "45.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Top-Down",
+            "slug": "top-down",
+            "name_en": "Top-Down"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Cyberpunk",
+            "slug": "cyberpunk",
+            "name_en": "Cyberpunk"
+        },
+        {
+            "name": "Dystopian",
+            "slug": "dystopian",
+            "name_en": "Dystopian"
+        },
+        {
+            "name": "Twin Stick Shooter",
+            "slug": "twin-stick-shooter",
+            "name_en": "Twin Stick Shooter"
+        },
+        {
+            "name": "Tanks",
+            "slug": "tanks",
+            "name_en": "Tanks"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 326,
+        "positive_review_count": 288,
+        "positive_percentage": 88.34,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 326,
+        "reviews_with_rating": 326,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

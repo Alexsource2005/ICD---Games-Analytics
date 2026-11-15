@@ -1,0 +1,142 @@
+{
+    "id": 1404707143,
+    "title": "Alchemist Quest",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/alchemist_quest",
+    "slug": "alchemist_quest",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "en": "English",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/alchemist_quest",
+        "product_card": "https://www.gog.com/game/alchemist_quest",
+        "support": "https://www.gog.com/support/alchemist_quest",
+        "forum": "https://www.gog.com/forum/general"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-02-12T14:55:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/585c7aee054b3edf2c62231c7a4a71c13e16827bed547f6851877ca8d7e6625e.jpg",
+        "logo": "//images-1.gog-statics.com/e68fb9f3cec8e80f4daea696474e4da67fa7586c3ecdecf6c317f2aac38b22ec_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/e68fb9f3cec8e80f4daea696474e4da67fa7586c3ecdecf6c317f2aac38b22ec_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/61dfe5a0a81129d16ebb922932362336f591ecb57f5ad3ade5ef8f3ae770aead_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/61dfe5a0a81129d16ebb922932362336f591ecb57f5ad3ade5ef8f3ae770aead_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/61dfe5a0a81129d16ebb922932362336f591ecb57f5ad3ade5ef8f3ae770aead_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/61dfe5a0a81129d16ebb922932362336f591ecb57f5ad3ade5ef8f3ae770aead_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/61dfe5a0a81129d16ebb922932362336f591ecb57f5ad3ade5ef8f3ae770aead.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1775128529,
+                "link": "https://api.gog.com/products/1775128529",
+                "expanded_link": "https://api.gog.com/products/1775128529"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1775128529",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1775128529"
+    },
+    "price": {
+        "final": "R$ 29,39",
+        "base": "R$ 41,99",
+        "discount": "-30%",
+        "finalMoney": {
+            "amount": "29.39",
+            "currency": "BRL",
+            "discount": "12.60"
+        },
+        "baseMoney": {
+            "amount": "41.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Mature",
+            "slug": "mature",
+            "name_en": "Mature"
+        },
+        {
+            "name": "Sexual Content",
+            "slug": "sexual-content",
+            "name_en": "Sexual Content"
+        },
+        {
+            "name": "Nudity",
+            "slug": "nudity",
+            "name_en": "Nudity"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        },
+        {
+            "name": "NSFW",
+            "slug": "nsfw",
+            "name_en": "NSFW"
+        },
+        {
+            "name": "Hentai",
+            "slug": "hentai",
+            "name_en": "Hentai"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 0,
+        "positive_percentage": 0.0,
+        "average_rating": 3.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,160 @@
+{
+    "id": 1661530902,
+    "title": "Clustertruck",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/clustertruck",
+    "slug": "clustertruck",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/clustertruck",
+        "product_card": "https://www.gog.com/game/clustertruck",
+        "support": "https://www.gog.com/support/clustertruck",
+        "forum": "https://www.gog.com/forum/clustertruck"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-09-27T18:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/2aa1e450d8e8e358201f62e7b7d93d5b77f2d2295f32bdd4a74065c44e4ed663.jpg",
+        "logo": "//images-3.gog-statics.com/c1b8e3b349eb01b5542c0d0ee7696a1920bcb71b6dfed56e240f9e269c5545db_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/c1b8e3b349eb01b5542c0d0ee7696a1920bcb71b6dfed56e240f9e269c5545db_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/fef2c4815dc8d2bbc4439b3b97a0930e154bb3ffbf2c52f0747ed62c5a13fc65_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/fef2c4815dc8d2bbc4439b3b97a0930e154bb3ffbf2c52f0747ed62c5a13fc65_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/fef2c4815dc8d2bbc4439b3b97a0930e154bb3ffbf2c52f0747ed62c5a13fc65_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/fef2c4815dc8d2bbc4439b3b97a0930e154bb3ffbf2c52f0747ed62c5a13fc65_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/fef2c4815dc8d2bbc4439b3b97a0930e154bb3ffbf2c52f0747ed62c5a13fc65.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1784856172,
+                "link": "https://api.gog.com/products/1784856172",
+                "expanded_link": "https://api.gog.com/products/1784856172"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1784856172",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1784856172"
+    },
+    "price": {
+        "final": "R$ 14,65",
+        "base": "R$ 73,25",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "14.65",
+            "currency": "BRL",
+            "discount": "58.60"
+        },
+        "baseMoney": {
+            "amount": "73.25",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        },
+        {
+            "name": "LevelEditor",
+            "slug": "leveleditor",
+            "name_en": "LevelEditor"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 18,
+        "positive_review_count": 9,
+        "positive_percentage": 50.0,
+        "average_rating": 2.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 18,
+        "reviews_with_rating": 18,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

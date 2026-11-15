@@ -71,68 +71,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Historical",
-            "slug": "historical"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Post-apocalyptic",
-            "slug": "post-apocalyptic"
-        },
-        {
-            "name": "CRPG",
-            "slug": "crpg"
-        },
-        {
-            "name": "Card Game",
-            "slug": "card-game"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 72,
-        "positive_review_count": 48,
-        "positive_percentage": 66.67,
-        "average_rating": 3.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 72,
-        "reviews_with_rating": 72,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -191,5 +129,17 @@
             "slug": "card-game",
             "name_en": "Card Game"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 72,
+        "positive_review_count": 48,
+        "positive_percentage": 66.67,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 72,
+        "reviews_with_rating": 72,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

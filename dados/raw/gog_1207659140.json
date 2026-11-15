@@ -1,0 +1,120 @@
+{
+    "id": 1207659140,
+    "title": "The Real Texas",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_real_texas",
+    "slug": "the_real_texas",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_real_texas",
+        "product_card": "https://www.gog.com/game/the_real_texas",
+        "support": "https://www.gog.com/support/the_real_texas",
+        "forum": "https://www.gog.com/forum/the_real_texas"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2012-11-20T02:00:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/3c39675d98bcc4795336ecb5e3e9f123f3443cad133d2a6ae8f7b8a56f6e3329.jpg",
+        "logo": "//images-3.gog-statics.com/6142008224699d6e73d516d2b09e8f7210a26495e32bb2c9af80b9d600ca32c1_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/6142008224699d6e73d516d2b09e8f7210a26495e32bb2c9af80b9d600ca32c1_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/84545773497741e9201f893568134870c88991f901600f0b7def63ce92114dc5_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/84545773497741e9201f893568134870c88991f901600f0b7def63ce92114dc5_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/84545773497741e9201f893568134870c88991f901600f0b7def63ce92114dc5_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/84545773497741e9201f893568134870c88991f901600f0b7def63ce92114dc5_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/84545773497741e9201f893568134870c88991f901600f0b7def63ce92114dc5.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1839729056,
+                "link": "https://api.gog.com/products/1839729056",
+                "expanded_link": "https://api.gog.com/products/1839729056"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1839729056",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1839729056"
+    },
+    "price": {
+        "final": "R$ 27,99",
+        "base": "R$ 27,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "27.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 25,
+        "positive_review_count": 19,
+        "positive_percentage": 76.0,
+        "average_rating": 4.1,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 25,
+        "reviews_with_rating": 25,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

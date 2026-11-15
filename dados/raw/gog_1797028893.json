@@ -79,32 +79,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Comedy",
-            "slug": "comedy"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 22,
-        "positive_review_count": 20,
-        "positive_percentage": 90.91,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 22,
-        "reviews_with_rating": 22,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -119,5 +93,17 @@
             "slug": "comedy",
             "name_en": "Comedy"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 22,
+        "positive_review_count": 20,
+        "positive_percentage": 90.91,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 22,
+        "reviews_with_rating": 22,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

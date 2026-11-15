@@ -1,0 +1,167 @@
+{
+    "id": 1838054499,
+    "title": "BLACKHOLE",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/blackhole",
+    "slug": "blackhole",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/blackhole",
+        "product_card": "https://www.gog.com/game/blackhole",
+        "support": "https://www.gog.com/support/blackhole",
+        "forum": "https://www.gog.com/forum/blackhole"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-11-17T14:50:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/df9d03f202407a1591f0ccc81a152197861ba0eb5fe922715773305e1442c358.jpg",
+        "logo": "//images-3.gog-statics.com/b64f18d43cd0e69aed931f94291ab5f03cc29f4919f6b95be62378f2ba1e93a2_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/b64f18d43cd0e69aed931f94291ab5f03cc29f4919f6b95be62378f2ba1e93a2_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/832b9d550e0e9d32a0ab64203c0249c06f574515807f6864780967751b3a751a_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/832b9d550e0e9d32a0ab64203c0249c06f574515807f6864780967751b3a751a_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/832b9d550e0e9d32a0ab64203c0249c06f574515807f6864780967751b3a751a_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/832b9d550e0e9d32a0ab64203c0249c06f574515807f6864780967751b3a751a_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/832b9d550e0e9d32a0ab64203c0249c06f574515807f6864780967751b3a751a.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1638499829,
+                "link": "https://api.gog.com/products/1638499829",
+                "expanded_link": "https://api.gog.com/products/1638499829"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1638499829",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1638499829"
+    },
+    "price": {
+        "final": "R$ 3,39",
+        "base": "R$ 33,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "3.39",
+            "currency": "BRL",
+            "discount": "30.60"
+        },
+        "baseMoney": {
+            "amount": "33.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Funny",
+            "slug": "funny",
+            "name_en": "Funny"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 14,
+        "positive_review_count": 8,
+        "positive_percentage": 57.14,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 14,
+        "reviews_with_rating": 14,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

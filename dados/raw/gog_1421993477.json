@@ -1,0 +1,152 @@
+{
+    "id": 1421993477,
+    "title": "Pizza Connection 3",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/pizza_connection_3",
+    "slug": "pizza_connection_3",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/pizza_connection_3",
+        "product_card": "https://www.gog.com/game/pizza_connection_3",
+        "support": "https://www.gog.com/support/pizza_connection_3",
+        "forum": "https://www.gog.com/forum/pizza_connection_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-03-22T08:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/38bf2c6cd412768e1ad488b56652c9d33fe154646620c9caf048a9763a4952ac.jpg",
+        "logo": "//images-4.gog-statics.com/b08e2b1dfd92a131834e3699598393b56a3e44a3232e5454f12adad63cc5d86b_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/b08e2b1dfd92a131834e3699598393b56a3e44a3232e5454f12adad63cc5d86b_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/a1f5d25eed7139540e942a2c12a575cb19bed43f4f737d3736af0ed4f9808de6_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/a1f5d25eed7139540e942a2c12a575cb19bed43f4f737d3736af0ed4f9808de6_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/a1f5d25eed7139540e942a2c12a575cb19bed43f4f737d3736af0ed4f9808de6_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/a1f5d25eed7139540e942a2c12a575cb19bed43f4f737d3736af0ed4f9808de6_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/a1f5d25eed7139540e942a2c12a575cb19bed43f4f737d3736af0ed4f9808de6.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1377044054,
+                "link": "https://api.gog.com/products/1377044054",
+                "expanded_link": "https://api.gog.com/products/1377044054"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1377044054",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1377044054"
+    },
+    "price": {
+        "final": "R$ 3,79",
+        "base": "R$ 37,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "3.79",
+            "currency": "BRL",
+            "discount": "34.20"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Cooking",
+            "slug": "cooking",
+            "name_en": "Cooking"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 35,
+        "positive_review_count": 19,
+        "positive_percentage": 54.29,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 35,
+        "reviews_with_rating": 35,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

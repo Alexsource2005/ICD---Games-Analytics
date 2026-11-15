@@ -1,0 +1,162 @@
+{
+    "id": 2031186910,
+    "title": "City Game Studio: Your Game Dev Adventure Begins",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/city_game_studio_your_game_dev_adventure_begins",
+    "slug": "city_game_studio_your_game_dev_adventure_begins",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "nl": "nederlands",
+        "pt": "português",
+        "ru": "русский",
+        "th": "ไทย",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/city_game_studio_your_game_dev_adventure_begins",
+        "product_card": "https://www.gog.com/game/city_game_studio_your_game_dev_adventure_begins",
+        "support": "https://www.gog.com/support/city_game_studio_your_game_dev_adventure_begins",
+        "forum": "https://www.gog.com/forum/city_game_studio"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-06-03T14:45:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/52ffa531ec5299f6372714b148bf5981343c69bc8a405a3cee6bb1afadb79478.jpg",
+        "logo": "//images-2.gog-statics.com/b08fc64ae8297dd80aef2cc086ea578d6765fa73ad5fc2fdc07acbb46ef7e314_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/b08fc64ae8297dd80aef2cc086ea578d6765fa73ad5fc2fdc07acbb46ef7e314_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/2147d88d42e39626ac691427c77577f847d68a0c7922a4568a97c3fffa1eb605_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/2147d88d42e39626ac691427c77577f847d68a0c7922a4568a97c3fffa1eb605_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/2147d88d42e39626ac691427c77577f847d68a0c7922a4568a97c3fffa1eb605_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/2147d88d42e39626ac691427c77577f847d68a0c7922a4568a97c3fffa1eb605_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/2147d88d42e39626ac691427c77577f847d68a0c7922a4568a97c3fffa1eb605.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 2025908237,
+                "link": "https://api.gog.com/products/2025908237",
+                "expanded_link": "https://api.gog.com/products/2025908237"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=2025908237",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=2025908237"
+    },
+    "price": {
+        "final": "R$ 39,99",
+        "base": "R$ 39,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "39.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "39.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 12,
+        "positive_review_count": 9,
+        "positive_percentage": 75.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 12,
+        "reviews_with_rating": 12,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

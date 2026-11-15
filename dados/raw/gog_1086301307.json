@@ -83,68 +83,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Funny",
-            "slug": "funny"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Retro",
-            "slug": "retro"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 47,
-        "positive_review_count": 38,
-        "positive_percentage": 80.85,
-        "average_rating": 4.4,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 47,
-        "reviews_with_rating": 47,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -204,5 +142,17 @@
             "slug": "dystopian",
             "name_en": "Dystopian"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 47,
+        "positive_review_count": 38,
+        "positive_percentage": 80.85,
+        "average_rating": 4.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 47,
+        "reviews_with_rating": 47,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

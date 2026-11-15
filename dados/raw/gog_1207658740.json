@@ -1,0 +1,181 @@
+{
+    "id": 1207658740,
+    "title": "Earth 2160",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/earth_2160",
+    "slug": "earth_2160",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/earth_2160",
+        "product_card": "https://www.gog.com/game/earth_2160",
+        "support": "https://www.gog.com/support/earth_2160",
+        "forum": "https://www.gog.com/forum/earth_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2009-06-23T05:00:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/bfb02523b14aa3589d5324f11033828d084c8ec1593ea9516184edd00a7b61b3.jpg",
+        "logo": "//images-3.gog-statics.com/9a4822585b3df8d8ab78c7a8f5b1ac948e722f64160743bb876d6b0b02538505_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/9a4822585b3df8d8ab78c7a8f5b1ac948e722f64160743bb876d6b0b02538505_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/23d77238bfa01371242df7cd830d5ad77383b659a8496957966123c89fc0b778_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/23d77238bfa01371242df7cd830d5ad77383b659a8496957966123c89fc0b778_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/23d77238bfa01371242df7cd830d5ad77383b659a8496957966123c89fc0b778_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/23d77238bfa01371242df7cd830d5ad77383b659a8496957966123c89fc0b778_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/23d77238bfa01371242df7cd830d5ad77383b659a8496957966123c89fc0b778.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1914082510,
+                "link": "https://api.gog.com/products/1914082510",
+                "expanded_link": "https://api.gog.com/products/1914082510"
+            },
+            {
+                "id": 1974164720,
+                "link": "https://api.gog.com/products/1974164720",
+                "expanded_link": "https://api.gog.com/products/1974164720"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1914082510,1974164720",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1914082510,1974164720"
+    },
+    "price": {
+        "final": "R$ 13,19",
+        "base": "R$ 32,99",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "13.19",
+            "currency": "BRL",
+            "discount": "19.80"
+        },
+        "baseMoney": {
+            "amount": "32.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Real-time",
+            "slug": "realtime",
+            "name_en": "Real-time"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Real-Time",
+            "slug": "real-time",
+            "name_en": "Real-Time"
+        },
+        {
+            "name": "Space",
+            "slug": "space",
+            "name_en": "Space"
+        },
+        {
+            "name": "Realistic",
+            "slug": "realistic",
+            "name_en": "Realistic"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "RTS",
+            "slug": "rts",
+            "name_en": "RTS"
+        },
+        {
+            "name": "Tactical RPG",
+            "slug": "tactical-rpg",
+            "name_en": "Tactical RPG"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 67,
+        "positive_review_count": 30,
+        "positive_percentage": 44.78,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 67,
+        "reviews_with_rating": 67,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

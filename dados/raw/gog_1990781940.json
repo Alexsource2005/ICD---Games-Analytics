@@ -1,0 +1,172 @@
+{
+    "id": 1990781940,
+    "title": "Dead In Vinland",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/dead_in_vinland",
+    "slug": "dead_in_vinland",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es_mx": "Español (AL)",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/dead_in_vinland",
+        "product_card": "https://www.gog.com/game/dead_in_vinland",
+        "support": "https://www.gog.com/support/dead_in_vinland",
+        "forum": "https://www.gog.com/forum/dead_in_vinland"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2024-11-04T14:55:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/df5d6bf3f664c0d98d16b725ea402b5ccf2fc716495fe49b386dd529245b57e0.jpg",
+        "logo": "//images-1.gog-statics.com/38b59bed6594aad09d09cd135c44fda6c9a008dba6531a88889e096c6a8cc36d_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/38b59bed6594aad09d09cd135c44fda6c9a008dba6531a88889e096c6a8cc36d_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/f36a041151f471abf1f0e4938cd0b800bb52835d66774a7c069bf74900e73dcb_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/f36a041151f471abf1f0e4938cd0b800bb52835d66774a7c069bf74900e73dcb_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/f36a041151f471abf1f0e4938cd0b800bb52835d66774a7c069bf74900e73dcb_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/f36a041151f471abf1f0e4938cd0b800bb52835d66774a7c069bf74900e73dcb_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/f36a041151f471abf1f0e4938cd0b800bb52835d66774a7c069bf74900e73dcb.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1149405850,
+                "link": "https://api.gog.com/products/1149405850",
+                "expanded_link": "https://api.gog.com/products/1149405850"
+            },
+            {
+                "id": 1444387969,
+                "link": "https://api.gog.com/products/1444387969",
+                "expanded_link": "https://api.gog.com/products/1444387969"
+            },
+            {
+                "id": 2076327415,
+                "link": "https://api.gog.com/products/2076327415",
+                "expanded_link": "https://api.gog.com/products/2076327415"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1149405850,1444387969,2076327415",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1149405850,1444387969,2076327415"
+    },
+    "price": {
+        "final": "R$ 5,99",
+        "base": "R$ 59,99",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "5.99",
+            "currency": "BRL",
+            "discount": "54.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "LGBTQ+",
+            "slug": "lgbtq-plus",
+            "name_en": "LGBTQ+"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        },
+        {
+            "name": "Vikings",
+            "slug": "vikings",
+            "name_en": "Vikings"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 51,
+        "positive_review_count": 29,
+        "positive_percentage": 56.86,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 51,
+        "reviews_with_rating": 51,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

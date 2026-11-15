@@ -83,68 +83,6 @@
     "tags": [
         {
             "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "First-Person",
-            "slug": "first-person"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Multiplayer",
-            "slug": "multiplayer"
-        },
-        {
-            "name": "Real-Time",
-            "slug": "real-time"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Realistic",
-            "slug": "realistic"
-        },
-        {
-            "name": "Modern",
-            "slug": "modern"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 2,
-        "positive_review_count": 1,
-        "positive_percentage": 50.0,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 2,
-        "reviews_with_rating": 2,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Exploration",
             "slug": "exploration",
             "name_en": "Exploration"
         },
@@ -203,5 +141,17 @@
             "slug": "modern",
             "name_en": "Modern"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 1,
+        "positive_percentage": 50.0,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

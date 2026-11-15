@@ -73,88 +73,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Mature",
-            "slug": "mature"
-        },
-        {
-            "name": "Nudity",
-            "slug": "nudity"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Good Old Game",
-            "slug": "good-old-game"
-        },
-        {
-            "name": "Noir",
-            "slug": "noir"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 121,
-        "positive_review_count": 106,
-        "positive_percentage": 87.6,
-        "average_rating": 4.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 121,
-        "reviews_with_rating": 121,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -205,14 +123,14 @@
             "name_en": "Visual Novel"
         },
         {
-            "name": "Point&Click",
-            "slug": "point-and-click",
-            "name_en": "Point&Click"
-        },
-        {
             "name": "Mature",
             "slug": "mature",
             "name_en": "Mature"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
         },
         {
             "name": "Nudity",
@@ -239,5 +157,17 @@
             "slug": "noir",
             "name_en": "Noir"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 121,
+        "positive_review_count": 106,
+        "positive_percentage": 87.6,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 121,
+        "reviews_with_rating": 121,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

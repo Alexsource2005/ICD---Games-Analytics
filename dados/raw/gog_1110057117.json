@@ -1,0 +1,160 @@
+{
+    "id": 1110057117,
+    "title": "The Crow's Eye",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/the_crows_eye",
+    "slug": "the_crows_eye",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/the_crows_eye",
+        "product_card": "https://www.gog.com/game/the_crows_eye",
+        "support": "https://www.gog.com/support/the_crows_eye",
+        "forum": "https://www.gog.com/forum/the_crows_eye"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-01-17T14:55:00+0100",
+    "images": {
+        "background": "//images-4.gog-statics.com/b176ffe8f2443aea09ea0dbe9355578ef59db72c7fdf3960ada0dfe34dc395f3.jpg",
+        "logo": "//images-2.gog-statics.com/8207a516ab71ff3bfbfc22c7073b5a7ec0063728da70f6eb2beeff6d2e3368ba_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/8207a516ab71ff3bfbfc22c7073b5a7ec0063728da70f6eb2beeff6d2e3368ba_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/19cea15ddc4f2a896ab162a49e96f47f7fdab0de530770f0df249123bf5b8ebe_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/19cea15ddc4f2a896ab162a49e96f47f7fdab0de530770f0df249123bf5b8ebe_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/19cea15ddc4f2a896ab162a49e96f47f7fdab0de530770f0df249123bf5b8ebe_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/19cea15ddc4f2a896ab162a49e96f47f7fdab0de530770f0df249123bf5b8ebe_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/19cea15ddc4f2a896ab162a49e96f47f7fdab0de530770f0df249123bf5b8ebe.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1236960892,
+                "link": "https://api.gog.com/products/1236960892",
+                "expanded_link": "https://api.gog.com/products/1236960892"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1236960892",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1236960892"
+    },
+    "price": {
+        "final": "R$ 29,99",
+        "base": "R$ 29,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "29.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "29.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Investigation",
+            "slug": "investigation",
+            "name_en": "Investigation"
+        },
+        {
+            "name": "Psychological Horror",
+            "slug": "psychological-horror",
+            "name_en": "Psychological Horror"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 4,
+        "positive_review_count": 1,
+        "positive_percentage": 25.0,
+        "average_rating": 3.4,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 4,
+        "reviews_with_rating": 4,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

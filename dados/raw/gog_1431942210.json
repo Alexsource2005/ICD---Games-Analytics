@@ -74,44 +74,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Lovecraftian",
-            "slug": "lovecraftian"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 66,
-        "positive_review_count": 30,
-        "positive_percentage": 45.45,
-        "average_rating": 3.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 66,
-        "reviews_with_rating": 66,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -141,5 +103,17 @@
             "slug": "lovecraftian",
             "name_en": "Lovecraftian"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 66,
+        "positive_review_count": 30,
+        "positive_percentage": 45.45,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 66,
+        "reviews_with_rating": 66,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

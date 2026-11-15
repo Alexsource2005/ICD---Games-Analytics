@@ -97,100 +97,6 @@
     "tags": [
         {
             "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Strategy",
-            "slug": "strategy"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Tactical",
-            "slug": "tactical"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Family Friendly",
-            "slug": "family-friendly"
-        },
-        {
-            "name": "Relaxing",
-            "slug": "relaxing"
-        },
-        {
-            "name": "Isometric",
-            "slug": "isometric"
-        },
-        {
-            "name": "Top-Down",
-            "slug": "top-down"
-        },
-        {
-            "name": "Building",
-            "slug": "building"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Cartoony",
-            "slug": "cartoony"
-        },
-        {
-            "name": "Cozy",
-            "slug": "cozy"
-        },
-        {
-            "name": "Robots",
-            "slug": "robots"
-        },
-        {
-            "name": "Non Violent",
-            "slug": "non-violent"
-        },
-        {
-            "name": "Cooking",
-            "slug": "cooking"
-        },
-        {
-            "name": "Programming",
-            "slug": "programming"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 2,
-        "positive_review_count": 1,
-        "positive_percentage": 50.0,
-        "average_rating": 3.5,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 2,
-        "reviews_with_rating": 2,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
-            "name": "Indie",
             "slug": "indie",
             "name_en": "Indie"
         },
@@ -289,5 +195,17 @@
             "slug": "programming",
             "name_en": "Programming"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 2,
+        "positive_review_count": 1,
+        "positive_percentage": 50.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 2,
+        "reviews_with_rating": 2,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

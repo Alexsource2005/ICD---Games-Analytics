@@ -1,0 +1,125 @@
+{
+    "id": 1460735677,
+    "title": "BIT.TRIP CORE",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/bittrip_core",
+    "slug": "bittrip_core",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/bittrip_core",
+        "product_card": "https://www.gog.com/game/bittrip_core",
+        "support": "https://www.gog.com/support/bittrip_core",
+        "forum": "https://www.gog.com/forum/bittrip_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-04-25T14:30:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/c8397d1554b2eb3d318174eb9f7740b70d0dbdfbaf56e95e6798a57063167369.jpg",
+        "logo": "//images-1.gog-statics.com/baa49ec51fb7f8d773fa0df8de2f5638291a106d5aec19ccd9b78a09d406cc75_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/baa49ec51fb7f8d773fa0df8de2f5638291a106d5aec19ccd9b78a09d406cc75_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/fd7f2653379a43bac0d2d54fd9a580727889891723670116819ddeac15ee3911_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/fd7f2653379a43bac0d2d54fd9a580727889891723670116819ddeac15ee3911_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/fd7f2653379a43bac0d2d54fd9a580727889891723670116819ddeac15ee3911_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/fd7f2653379a43bac0d2d54fd9a580727889891723670116819ddeac15ee3911_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/fd7f2653379a43bac0d2d54fd9a580727889891723670116819ddeac15ee3911.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1460735771,
+                "link": "https://api.gog.com/products/1460735771",
+                "expanded_link": "https://api.gog.com/products/1460735771"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1460735771",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1460735771"
+    },
+    "price": {
+        "final": "R$ 16,99",
+        "base": "R$ 16,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "16.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "16.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "scifi",
+            "name_en": "Sci-fi"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Arcade",
+            "slug": "arcade",
+            "name_en": "Arcade"
+        },
+        {
+            "name": "Rhythm",
+            "slug": "rhythm",
+            "name_en": "Rhythm"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 0,
+        "positive_review_count": 0,
+        "positive_percentage": null,
+        "average_rating": 3.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 0,
+        "reviews_with_rating": 0,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "sem_avaliacoes"
+    }
+}

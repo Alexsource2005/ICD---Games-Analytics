@@ -88,80 +88,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Difficult",
-            "slug": "difficult"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Politics",
-            "slug": "politics"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        },
-        {
-            "name": "LifeSim",
-            "slug": "lifesim"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 26,
-        "positive_review_count": 16,
-        "positive_percentage": 61.54,
-        "average_rating": 2.7,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 26,
-        "reviews_with_rating": 26,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -236,5 +162,17 @@
             "slug": "lifesim",
             "name_en": "LifeSim"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 26,
+        "positive_review_count": 16,
+        "positive_percentage": 61.54,
+        "average_rating": 2.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 26,
+        "reviews_with_rating": 26,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

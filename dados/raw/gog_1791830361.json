@@ -1,0 +1,165 @@
+{
+    "id": 1791830361,
+    "title": "Good Night, Knight",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/good_night_knight",
+    "slug": "good_night_knight",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/good_night_knight",
+        "product_card": "https://www.gog.com/game/good_night_knight",
+        "support": "https://www.gog.com/support/good_night_knight",
+        "forum": "https://www.gog.com/forum/good_night_knight"
+    },
+    "in_development": {
+        "active": true,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2021-02-16T17:50:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/99fa41cc2beab51cefe6f5bb72cbfcfe68c777a57d02642416ed0a5379f1fa4e.jpg",
+        "logo": "//images-1.gog-statics.com/d623bd7dfba142950bbbce79204732fb05bc1468210d3993ac366356f56ea3a0_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/d623bd7dfba142950bbbce79204732fb05bc1468210d3993ac366356f56ea3a0_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/aa8ed825eea9a2f63f4fef69d7f3ed00b8038f1f4e0bf075fb61ebb0a303b3c8_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/aa8ed825eea9a2f63f4fef69d7f3ed00b8038f1f4e0bf075fb61ebb0a303b3c8_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/aa8ed825eea9a2f63f4fef69d7f3ed00b8038f1f4e0bf075fb61ebb0a303b3c8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-4.gog-statics.com/aa8ed825eea9a2f63f4fef69d7f3ed00b8038f1f4e0bf075fb61ebb0a303b3c8_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/aa8ed825eea9a2f63f4fef69d7f3ed00b8038f1f4e0bf075fb61ebb0a303b3c8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1588221095,
+                "link": "https://api.gog.com/products/1588221095",
+                "expanded_link": "https://api.gog.com/products/1588221095"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1588221095",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1588221095"
+    },
+    "price": {
+        "final": "R$ 5,79",
+        "base": "R$ 28,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "5.79",
+            "currency": "BRL",
+            "discount": "23.20"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Hack and Slash",
+            "slug": "hack-and-slash",
+            "name_en": "Hack and Slash"
+        },
+        {
+            "name": "Procedural Generation",
+            "slug": "procedural-generation",
+            "name_en": "Procedural Generation"
+        },
+        {
+            "name": "Stealth",
+            "slug": "stealth",
+            "name_en": "Stealth"
+        },
+        {
+            "name": "Combat",
+            "slug": "combat",
+            "name_en": "Combat"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Dark Comedy",
+            "slug": "dark-comedy",
+            "name_en": "Dark Comedy"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 5,
+        "positive_review_count": 1,
+        "positive_percentage": 20.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 5,
+        "reviews_with_rating": 5,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

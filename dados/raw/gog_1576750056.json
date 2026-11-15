@@ -1,0 +1,203 @@
+{
+    "id": 1576750056,
+    "title": "Heart of the Machine",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/heart_of_the_machine",
+    "slug": "heart_of_the_machine",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "jp": "日本語",
+        "ko": "한국어",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/heart_of_the_machine",
+        "product_card": "https://www.gog.com/game/heart_of_the_machine",
+        "support": "https://www.gog.com/support/heart_of_the_machine",
+        "forum": "https://www.gog.com/forum/heart_of_the_machine"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2025-01-31T14:55:00+0100",
+    "images": {
+        "background": "//images-2.gog-statics.com/4dcc761a692f2d59aabf8285f6bde5f73f7778da6bbbec0560bd2eb6bd666af7.jpg",
+        "logo": "//images-3.gog-statics.com/5be62baa7c08f30eb738c548605cc5a15ab14ceb045c9eb064538a9de5c7e764_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/5be62baa7c08f30eb738c548605cc5a15ab14ceb045c9eb064538a9de5c7e764_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/8064ac6797e71c08b969c2b4f86917ffef8647992bf53c1bf71ef6c9d6b9172d_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/8064ac6797e71c08b969c2b4f86917ffef8647992bf53c1bf71ef6c9d6b9172d_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/8064ac6797e71c08b969c2b4f86917ffef8647992bf53c1bf71ef6c9d6b9172d_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/8064ac6797e71c08b969c2b4f86917ffef8647992bf53c1bf71ef6c9d6b9172d_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/8064ac6797e71c08b969c2b4f86917ffef8647992bf53c1bf71ef6c9d6b9172d.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1680347485,
+                "link": "https://api.gog.com/products/1680347485",
+                "expanded_link": "https://api.gog.com/products/1680347485"
+            },
+            {
+                "id": 2044359215,
+                "link": "https://api.gog.com/products/2044359215",
+                "expanded_link": "https://api.gog.com/products/2044359215"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1680347485,2044359215",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1680347485,2044359215"
+    },
+    "price": {
+        "final": "R$ 17,99",
+        "base": "R$ 59,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "17.99",
+            "currency": "BRL",
+            "discount": "42.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Sci-fi",
+            "slug": "sci-fi",
+            "name_en": "Sci-fi"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "War",
+            "slug": "war",
+            "name_en": "War"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Managerial",
+            "slug": "managerial",
+            "name_en": "Managerial"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Military",
+            "slug": "military",
+            "name_en": "Military"
+        },
+        {
+            "name": "Grand Strategy",
+            "slug": "grand-strategy",
+            "name_en": "Grand Strategy"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 23,
+        "positive_review_count": 19,
+        "positive_percentage": 82.61,
+        "average_rating": 4.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 23,
+        "reviews_with_rating": 23,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

@@ -1,0 +1,129 @@
+{
+    "id": 1442285576,
+    "title": "Shadows: Awakening",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/shadows_awakening",
+    "slug": "shadows_awakening",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "ru": "русский"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/shadows_awakening",
+        "product_card": "https://www.gog.com/game/shadows_awakening",
+        "support": "https://www.gog.com/support/shadows_awakening",
+        "forum": "https://www.gog.com/forum/shadows_awakening"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2018-08-31T18:56:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/a3f74491e5f2503b551409b4ef308eb5295d24a39b0f8eae9da2743ce0373356.jpg",
+        "logo": "//images-1.gog-statics.com/5f8cba7a7a088af20ece417986347b40b3e9d0ada4d0972335702d06aa6e642e_glx_logo.jpg",
+        "logo2x": "//images-3.gog-statics.com/5f8cba7a7a088af20ece417986347b40b3e9d0ada4d0972335702d06aa6e642e_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/1085036889d4678928350dd7c0b8a30c065b7cdaf9daac74880f9f6554cf26b3_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/1085036889d4678928350dd7c0b8a30c065b7cdaf9daac74880f9f6554cf26b3_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/1085036889d4678928350dd7c0b8a30c065b7cdaf9daac74880f9f6554cf26b3_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/1085036889d4678928350dd7c0b8a30c065b7cdaf9daac74880f9f6554cf26b3_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/1085036889d4678928350dd7c0b8a30c065b7cdaf9daac74880f9f6554cf26b3.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1101335428,
+                "link": "https://api.gog.com/products/1101335428",
+                "expanded_link": "https://api.gog.com/products/1101335428"
+            },
+            {
+                "id": 1397025388,
+                "link": "https://api.gog.com/products/1397025388",
+                "expanded_link": "https://api.gog.com/products/1397025388"
+            },
+            {
+                "id": 1684964684,
+                "link": "https://api.gog.com/products/1684964684",
+                "expanded_link": "https://api.gog.com/products/1684964684"
+            },
+            {
+                "id": 2120958400,
+                "link": "https://api.gog.com/products/2120958400",
+                "expanded_link": "https://api.gog.com/products/2120958400"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1101335428,1397025388,1684964684,2120958400",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1101335428,1397025388,1684964684,2120958400"
+    },
+    "price": {
+        "final": "R$ 5,89",
+        "base": "R$ 59,00",
+        "discount": "-90%",
+        "finalMoney": {
+            "amount": "5.89",
+            "currency": "BRL",
+            "discount": "53.11"
+        },
+        "baseMoney": {
+            "amount": "59.00",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 140,
+        "positive_review_count": 98,
+        "positive_percentage": 70.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 140,
+        "reviews_with_rating": 140,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

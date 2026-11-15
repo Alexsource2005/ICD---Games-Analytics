@@ -1,0 +1,156 @@
+{
+    "id": 1119875193,
+    "title": "Night Call",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/night_call",
+    "slug": "night_call",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "fr": "français"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/night_call",
+        "product_card": "https://www.gog.com/game/night_call",
+        "support": "https://www.gog.com/support/night_call",
+        "forum": "https://www.gog.com/forum/night_call"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2019-07-17T14:53:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/4edbce1e2a25a98dca47ba4a3b54dee8d28ab91d8d2a5ac7d408abd53af6c6c7.jpg",
+        "logo": "//images-3.gog-statics.com/57ba043d4fd6e10d9784c7fbd687d3fc7ebeb80468932d9a124d6ce691ca7f08_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/57ba043d4fd6e10d9784c7fbd687d3fc7ebeb80468932d9a124d6ce691ca7f08_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/00c2da58e712d47ee6608f71e7da2471d64bba5dc64cb0e62f80ffd5b2b7be27_sbicon.png",
+        "sidebarIcon2x": "//images-2.gog-statics.com/00c2da58e712d47ee6608f71e7da2471d64bba5dc64cb0e62f80ffd5b2b7be27_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/00c2da58e712d47ee6608f71e7da2471d64bba5dc64cb0e62f80ffd5b2b7be27_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/00c2da58e712d47ee6608f71e7da2471d64bba5dc64cb0e62f80ffd5b2b7be27_menu_notification_av2.png",
+        "icon": "//images-1.gog-statics.com/00c2da58e712d47ee6608f71e7da2471d64bba5dc64cb0e62f80ffd5b2b7be27.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1423381799,
+                "link": "https://api.gog.com/products/1423381799",
+                "expanded_link": "https://api.gog.com/products/1423381799"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1423381799",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1423381799"
+    },
+    "price": {
+        "final": "R$ 7,59",
+        "base": "R$ 37,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "7.59",
+            "currency": "BRL",
+            "discount": "30.40"
+        },
+        "baseMoney": {
+            "amount": "37.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Detective-mystery",
+            "slug": "detective",
+            "name_en": "Detective-mystery"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Choices Matter",
+            "slug": "choices-matter",
+            "name_en": "Choices Matter"
+        },
+        {
+            "name": "Mystery",
+            "slug": "mystery",
+            "name_en": "Mystery"
+        },
+        {
+            "name": "Visual Novel",
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
+        },
+        {
+            "name": "Investigation",
+            "slug": "investigation",
+            "name_en": "Investigation"
+        },
+        {
+            "name": "Detective-mystery",
+            "slug": "detective",
+            "name_en": "Detective-mystery"
+        },
+        {
+            "name": "Noir",
+            "slug": "noir",
+            "name_en": "Noir"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 22,
+        "positive_review_count": 15,
+        "positive_percentage": 68.18,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 22,
+        "reviews_with_rating": 22,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

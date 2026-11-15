@@ -101,44 +101,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "Turn-Based",
-            "slug": "turn-based"
-        },
-        {
-            "name": "JRPG",
-            "slug": "jrpg"
-        },
-        {
-            "name": "Farming",
-            "slug": "farming"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 12,
-        "positive_review_count": 3,
-        "positive_percentage": 25.0,
-        "average_rating": 3.3,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 12,
-        "reviews_with_rating": 12,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -168,5 +130,17 @@
             "slug": "farming",
             "name_en": "Farming"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 12,
+        "positive_review_count": 3,
+        "positive_percentage": 25.0,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 12,
+        "reviews_with_rating": 12,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

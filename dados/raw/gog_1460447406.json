@@ -1,0 +1,187 @@
+{
+    "id": 1460447406,
+    "title": "Against the Storm",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/against_the_storm",
+    "slug": "against_the_storm",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "cz": "český",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "hu": "magyar",
+        "it": "italiano",
+        "jp": "日本語",
+        "ko": "한국어",
+        "pl": "polski",
+        "ru": "русский",
+        "th": "ไทย",
+        "tr": "Türkçe",
+        "uk": "yкраїнська",
+        "zh": "中文(繁體)"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/against_the_storm",
+        "product_card": "https://www.gog.com/game/against_the_storm",
+        "support": "https://www.gog.com/support/against_the_storm",
+        "forum": "https://www.gog.com/forum/against_the_storm"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-11-01T09:50:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/1203fc631139dbe820b8d04bf98ad1889b5198a6964ed043c192cc0f089f7ec1.jpg",
+        "logo": "//images-4.gog-statics.com/6a5aa5095f696369a6a4dbd382f6565a61d22f59d8c7c330128d4ed367d01974_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/6a5aa5095f696369a6a4dbd382f6565a61d22f59d8c7c330128d4ed367d01974_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-2.gog-statics.com/dd489be809a77fdecf44365db7c3143e84b84789e4129eb36d941916c993ea2e_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/dd489be809a77fdecf44365db7c3143e84b84789e4129eb36d941916c993ea2e_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/dd489be809a77fdecf44365db7c3143e84b84789e4129eb36d941916c993ea2e_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/dd489be809a77fdecf44365db7c3143e84b84789e4129eb36d941916c993ea2e_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/dd489be809a77fdecf44365db7c3143e84b84789e4129eb36d941916c993ea2e.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1147917659,
+                "link": "https://api.gog.com/products/1147917659",
+                "expanded_link": "https://api.gog.com/products/1147917659"
+            },
+            {
+                "id": 1440688316,
+                "link": "https://api.gog.com/products/1440688316",
+                "expanded_link": "https://api.gog.com/products/1440688316"
+            },
+            {
+                "id": 2029824167,
+                "link": "https://api.gog.com/products/2029824167",
+                "expanded_link": "https://api.gog.com/products/2029824167"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1147917659,1440688316,2029824167",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1147917659,1440688316,2029824167"
+    },
+    "price": {
+        "final": "R$ 17,99",
+        "base": "R$ 59,99",
+        "discount": "-70%",
+        "finalMoney": {
+            "amount": "17.99",
+            "currency": "BRL",
+            "discount": "42.00"
+        },
+        "baseMoney": {
+            "amount": "59.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Mundo Aberto",
+            "slug": "open-world",
+            "name_en": "Open World"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Historical",
+            "slug": "historical",
+            "name_en": "Historical"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "RTS",
+            "slug": "rts",
+            "name_en": "RTS"
+        },
+        {
+            "name": "Grand Strategy",
+            "slug": "grand-strategy",
+            "name_en": "Grand Strategy"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 291,
+        "positive_review_count": 261,
+        "positive_percentage": 89.69,
+        "average_rating": 4.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 291,
+        "reviews_with_rating": 291,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "The House"
+}

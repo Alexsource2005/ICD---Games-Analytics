@@ -76,80 +76,6 @@
     ],
     "tags": [
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Role-playing",
-            "slug": "role-playing"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Sci-fi",
-            "slug": "sci-fi"
-        },
-        {
-            "name": "Simulation",
-            "slug": "simulation"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Pixel Graphics",
-            "slug": "pixel-graphics"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Management",
-            "slug": "management"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Cyberpunk",
-            "slug": "cyberpunk"
-        },
-        {
-            "name": "Psychological",
-            "slug": "psychological"
-        },
-        {
-            "name": "Dystopian",
-            "slug": "dystopian"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 10,
-        "positive_review_count": 7,
-        "positive_percentage": 70.0,
-        "average_rating": 3.8,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 10,
-        "reviews_with_rating": 10,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Rico em História",
             "slug": "story-rich",
             "name_en": "Story Rich"
@@ -224,5 +150,17 @@
             "slug": "dystopian",
             "name_en": "Dystopian"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 10,
+        "positive_review_count": 7,
+        "positive_percentage": 70.0,
+        "average_rating": 3.8,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 10,
+        "reviews_with_rating": 10,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

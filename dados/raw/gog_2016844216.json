@@ -1,0 +1,167 @@
+{
+    "id": 2016844216,
+    "title": "CAYNE",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/cayne",
+    "slug": "cayne",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/cayne",
+        "product_card": "https://www.gog.com/game/cayne",
+        "support": "https://www.gog.com/support/cayne",
+        "forum": "https://www.gog.com/forum/stasis_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-02-01T14:55:00+0100",
+    "images": {
+        "background": "//images-1.gog-statics.com/9f7189be4eca2ccd8bfb83e11bd3d8dc130d08199a97767a640a98435dad31f4.jpg",
+        "logo": "//images-1.gog-statics.com/cbcce9d6ab1b18f8c4a8630fa9b6f566b5fa61ac7e316ec2d39042377bc0e8eb_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/cbcce9d6ab1b18f8c4a8630fa9b6f566b5fa61ac7e316ec2d39042377bc0e8eb_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/d2d1ad058978bbe8cfd5be89271650279af59edc18b94601f11872d06463bbea_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/d2d1ad058978bbe8cfd5be89271650279af59edc18b94601f11872d06463bbea_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/d2d1ad058978bbe8cfd5be89271650279af59edc18b94601f11872d06463bbea_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/d2d1ad058978bbe8cfd5be89271650279af59edc18b94601f11872d06463bbea_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/d2d1ad058978bbe8cfd5be89271650279af59edc18b94601f11872d06463bbea.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1900378284,
+                "link": "https://api.gog.com/products/1900378284",
+                "expanded_link": "https://api.gog.com/products/1900378284"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1900378284",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1900378284"
+    },
+    "price": {
+        "final": "R$ 0,00",
+        "base": "R$ 0,00",
+        "discount": null,
+        "finalMoney": {
+            "amount": "0.00",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "0.00",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Point-and-click",
+            "slug": "pointandclick",
+            "name_en": "Point-and-click"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Science",
+            "slug": "science",
+            "name_en": "Science"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Dark",
+            "slug": "dark",
+            "name_en": "Dark"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Point&Click",
+            "slug": "point-and-click",
+            "name_en": "Point&Click"
+        },
+        {
+            "name": "Violent",
+            "slug": "violent",
+            "name_en": "Violent"
+        },
+        {
+            "name": "Gore",
+            "slug": "gore",
+            "name_en": "Gore"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Post-apocalyptic",
+            "slug": "post-apocalyptic",
+            "name_en": "Post-apocalyptic"
+        },
+        {
+            "name": "Free Game",
+            "slug": "freegame",
+            "name_en": "Free Game"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 129,
+        "positive_review_count": 56,
+        "positive_percentage": 43.41,
+        "average_rating": 3.3,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 129,
+        "reviews_with_rating": 129,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

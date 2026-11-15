@@ -44,13 +44,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 6,49",
+        "final": "R$ 64,99",
         "base": "R$ 64,99",
-        "discount": "-90%",
+        "discount": null,
         "finalMoney": {
-            "amount": "6.49",
+            "amount": "64.99",
             "currency": "BRL",
-            "discount": "58.50"
+            "discount": "0.00"
         },
         "baseMoney": {
             "amount": "64.99",
@@ -75,68 +75,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Action",
-            "slug": "action"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Exploration",
-            "slug": "exploration"
-        },
-        {
-            "name": "Science",
-            "slug": "science"
-        },
-        {
-            "name": "Great Soundtrack",
-            "slug": "great-soundtrack"
-        },
-        {
-            "name": "Third Person",
-            "slug": "third-person"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Sandbox",
-            "slug": "sandbox"
-        },
-        {
-            "name": "Space",
-            "slug": "space"
-        },
-        {
-            "name": "Trading",
-            "slug": "trading"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 368,
-        "positive_review_count": 269,
-        "positive_percentage": 73.1,
-        "average_rating": 4.0,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 368,
-        "reviews_with_rating": 368,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Aventura",
             "slug": "adventure",
@@ -197,5 +135,17 @@
             "slug": "trading",
             "name_en": "Trading"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 371,
+        "positive_review_count": 271,
+        "positive_percentage": 73.05,
+        "average_rating": 4.0,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 371,
+        "reviews_with_rating": 371,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

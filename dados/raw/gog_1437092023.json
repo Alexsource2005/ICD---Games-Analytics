@@ -1,0 +1,147 @@
+{
+    "id": 1437092023,
+    "title": "Ruin of the Reckless",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/ruin_of_the_reckless",
+    "slug": "ruin_of_the_reckless",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "en": "English",
+        "fr": "français",
+        "pt": "português"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/ruin_of_the_reckless",
+        "product_card": "https://www.gog.com/game/ruin_of_the_reckless",
+        "support": "https://www.gog.com/support/ruin_of_the_reckless",
+        "forum": "https://www.gog.com/forum/ruin_of_the_reckless"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2017-04-26T15:55:00+0200",
+    "images": {
+        "background": "//images-4.gog-statics.com/3a12e062e8a5a5b4f901a47b6433db51c82fdc73af982fc00bf090c41b735ac6.jpg",
+        "logo": "//images-1.gog-statics.com/0d3bb4c43f72abfab6d9e2df969eccb5d8fc46c14471d1e4e9f4e38b248fa9bd_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/0d3bb4c43f72abfab6d9e2df969eccb5d8fc46c14471d1e4e9f4e38b248fa9bd_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/27c00e30f9b4d6f0ad9a82a583c0867094a64e6efdb22a4c1bfbac2d706c2922_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/27c00e30f9b4d6f0ad9a82a583c0867094a64e6efdb22a4c1bfbac2d706c2922_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/27c00e30f9b4d6f0ad9a82a583c0867094a64e6efdb22a4c1bfbac2d706c2922_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/27c00e30f9b4d6f0ad9a82a583c0867094a64e6efdb22a4c1bfbac2d706c2922_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/27c00e30f9b4d6f0ad9a82a583c0867094a64e6efdb22a4c1bfbac2d706c2922.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1155838992,
+                "link": "https://api.gog.com/products/1155838992",
+                "expanded_link": "https://api.gog.com/products/1155838992"
+            },
+            {
+                "id": 2111384383,
+                "link": "https://api.gog.com/products/2111384383",
+                "expanded_link": "https://api.gog.com/products/2111384383"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1155838992,2111384383",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1155838992,2111384383"
+    },
+    "price": {
+        "final": "R$ 19,99",
+        "base": "R$ 19,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "19.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "19.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Difícil",
+            "slug": "difficult",
+            "name_en": "Difficult"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Roguelite",
+            "slug": "roguelite",
+            "name_en": "Roguelite"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 1,
+        "positive_review_count": 1,
+        "positive_percentage": 100.0,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 1,
+        "reviews_with_rating": 1,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

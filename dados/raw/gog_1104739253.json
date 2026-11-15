@@ -1,0 +1,153 @@
+{
+    "id": 1104739253,
+    "title": "8-bit Hordes",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/8bit_hordes",
+    "slug": "8bit_hordes",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "ar": "العربية",
+        "br": "Português do Brasil",
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "hu": "magyar",
+        "it": "italiano",
+        "nl": "nederlands",
+        "pl": "polski",
+        "ro": "română",
+        "ru": "русский",
+        "tr": "Türkçe"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/8bit_hordes",
+        "product_card": "https://www.gog.com/game/8bit_hordes",
+        "support": "https://www.gog.com/support/8bit_hordes",
+        "forum": "https://www.gog.com/forum/8bit_hordes"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2016-08-12T18:59:00+0200",
+    "images": {
+        "background": "//images-1.gog-statics.com/65682ea3104d626723b20f2bf44754696069496adc0ffeb8280bebccbcc722b1.jpg",
+        "logo": "//images-2.gog-statics.com/8b7758a58ae60cc32d2aca74054d4f41ed090978c3722ba5da467aebd04eb143_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/8b7758a58ae60cc32d2aca74054d4f41ed090978c3722ba5da467aebd04eb143_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/bcab23884ad407c5353e7adf5cbc341b1153517db085e34d9d9dd3d4918e844e_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/bcab23884ad407c5353e7adf5cbc341b1153517db085e34d9d9dd3d4918e844e_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/bcab23884ad407c5353e7adf5cbc341b1153517db085e34d9d9dd3d4918e844e_menu_notification_av.png",
+        "menuNotificationAv2": "//images-2.gog-statics.com/bcab23884ad407c5353e7adf5cbc341b1153517db085e34d9d9dd3d4918e844e_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/bcab23884ad407c5353e7adf5cbc341b1153517db085e34d9d9dd3d4918e844e.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1099102953,
+                "link": "https://api.gog.com/products/1099102953",
+                "expanded_link": "https://api.gog.com/products/1099102953"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1099102953",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1099102953"
+    },
+    "price": {
+        "final": "R$ 21,75",
+        "base": "R$ 43,49",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "21.75",
+            "currency": "BRL",
+            "discount": "21.74"
+        },
+        "baseMoney": {
+            "amount": "43.49",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Real-time",
+            "slug": "realtime",
+            "name_en": "Real-time"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Pixel Graphics",
+            "slug": "pixel-graphics",
+            "name_en": "Pixel Graphics"
+        },
+        {
+            "name": "Horror",
+            "slug": "horror",
+            "name_en": "Horror"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Real-Time",
+            "slug": "real-time",
+            "name_en": "Real-Time"
+        },
+        {
+            "name": "RTS",
+            "slug": "rts",
+            "name_en": "RTS"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 6,
+        "positive_review_count": 3,
+        "positive_percentage": 50.0,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 6,
+        "reviews_with_rating": 6,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

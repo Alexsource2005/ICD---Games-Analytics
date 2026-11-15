@@ -856,31 +856,23 @@
     ],
     "price": {
         "totalPrice": {
-            "discountPrice": 869,
+            "discountPrice": 2899,
             "originalPrice": 2899,
             "voucherDiscount": 0,
-            "discount": 2030,
+            "discount": 0,
             "currencyCode": "BRL",
             "currencyInfo": {
                 "decimals": 2
             },
             "fmtPrice": {
                 "originalPrice": "R$ 28,99",
-                "discountPrice": "R$ 8,69",
-                "intermediatePrice": "R$ 8,69"
+                "discountPrice": "R$ 28,99",
+                "intermediatePrice": "R$ 28,99"
             }
         },
         "lineOffers": [
             {
-                "appliedRules": [
-                    {
-                        "id": "f7e6f0e64ff04137be19f17a38f28db2",
-                        "endDate": "2026-11-10T06:59:00.000Z",
-                        "discountSetting": {
-                            "discountType": "PERCENTAGE"
-                        }
-                    }
-                ]
+                "appliedRules": []
             }
         ]
     },

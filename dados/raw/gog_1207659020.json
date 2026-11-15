@@ -1,0 +1,190 @@
+{
+    "id": 1207659020,
+    "title": "Trine Enchanted Edition",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/trine_enchanted_edition",
+    "slug": "trine_enchanted_edition",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/trine_enchanted_edition",
+        "product_card": "https://www.gog.com/game/trine_enchanted_edition",
+        "support": "https://www.gog.com/support/trine_enchanted_edition",
+        "forum": "https://www.gog.com/forum/trine_series"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2012-03-26T23:00:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/38b3ec4ffba58d5d2111921ed928eb41ab39c94ad142b956139bf691678b6974.jpg",
+        "logo": "//images-4.gog-statics.com/e03d77574b811baeff006ca44afde98cf02d6187a182180417aacfa8d4250b16_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/e03d77574b811baeff006ca44afde98cf02d6187a182180417aacfa8d4250b16_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/6f01b5e919fb47f59923a38c5212bbbba62a092845a946561b56b97a9db496c8_sbicon.png",
+        "sidebarIcon2x": "//images-3.gog-statics.com/6f01b5e919fb47f59923a38c5212bbbba62a092845a946561b56b97a9db496c8_sbicon_2x.png",
+        "menuNotificationAv": "//images-1.gog-statics.com/6f01b5e919fb47f59923a38c5212bbbba62a092845a946561b56b97a9db496c8_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/6f01b5e919fb47f59923a38c5212bbbba62a092845a946561b56b97a9db496c8_menu_notification_av2.png",
+        "icon": "//images-4.gog-statics.com/6f01b5e919fb47f59923a38c5212bbbba62a092845a946561b56b97a9db496c8.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1362493010,
+                "link": "https://api.gog.com/products/1362493010",
+                "expanded_link": "https://api.gog.com/products/1362493010"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1362493010",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1362493010"
+    },
+    "price": {
+        "final": "R$ 5,59",
+        "base": "R$ 27,99",
+        "discount": "-80%",
+        "finalMoney": {
+            "amount": "5.59",
+            "currency": "BRL",
+            "discount": "22.40"
+        },
+        "baseMoney": {
+            "amount": "27.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
+        },
+        {
+            "name": "Ação",
+            "slug": "action",
+            "name_en": "Action"
+        },
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Classic",
+            "slug": "classic",
+            "name_en": "Classic"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Female Protagonist",
+            "slug": "female-protagonist",
+            "name_en": "Female Protagonist"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Multiplayer",
+            "slug": "multiplayer",
+            "name_en": "Multiplayer"
+        },
+        {
+            "name": "Platformer",
+            "slug": "platformer",
+            "name_en": "Platformer"
+        },
+        {
+            "name": "Logic",
+            "slug": "logic",
+            "name_en": "Logic"
+        },
+        {
+            "name": "Local Co-Op",
+            "slug": "local-co-op",
+            "name_en": "Local Co-Op"
+        },
+        {
+            "name": "Local Multiplayer",
+            "slug": "local-multiplayer",
+            "name_en": "Local Multiplayer"
+        },
+        {
+            "name": "Puzzle Platformer",
+            "slug": "puzzle-platformer",
+            "name_en": "Puzzle Platformer"
+        },
+        {
+            "name": "Física",
+            "slug": "physics",
+            "name_en": "Physics"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 109,
+        "positive_review_count": 96,
+        "positive_percentage": 88.07,
+        "average_rating": 4.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 109,
+        "reviews_with_rating": 109,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    },
+    "termo_busca_origem": "Trine Enchanted Edition"
+}

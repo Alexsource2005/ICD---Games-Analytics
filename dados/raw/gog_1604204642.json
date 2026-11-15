@@ -41,13 +41,13 @@
     },
     "dlcs": [],
     "price": {
-        "final": "R$ 13,35",
+        "final": "R$ 4,45",
         "base": "R$ 44,49",
-        "discount": "-70%",
+        "discount": "-90%",
         "finalMoney": {
-            "amount": "13.35",
+            "amount": "4.45",
             "currency": "BRL",
-            "discount": "31.14"
+            "discount": "40.04"
         },
         "baseMoney": {
             "amount": "44.49",
@@ -72,72 +72,6 @@
         }
     ],
     "tags": [
-        {
-            "name": "Indie",
-            "slug": "indie"
-        },
-        {
-            "name": "Fantasy",
-            "slug": "fantasy"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Casual",
-            "slug": "casual"
-        },
-        {
-            "name": "Female Protagonist",
-            "slug": "female-protagonist"
-        },
-        {
-            "name": "Choices Matter",
-            "slug": "choices-matter"
-        },
-        {
-            "name": "Mystery",
-            "slug": "mystery"
-        },
-        {
-            "name": "Visual Novel",
-            "slug": "visual-novel"
-        },
-        {
-            "name": "Multiple Endings",
-            "slug": "multiple-endings"
-        },
-        {
-            "name": "Magic",
-            "slug": "magic"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Choose Your Own Adventure",
-            "slug": "choose-your-own-adventure"
-        },
-        {
-            "name": "Romance",
-            "slug": "romance"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 7,
-        "positive_review_count": 6,
-        "positive_percentage": 85.71,
-        "average_rating": 3.6,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 7,
-        "reviews_with_rating": 7,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
         {
             "name": "Indie",
             "slug": "indie",
@@ -203,5 +137,17 @@
             "slug": "romance",
             "name_en": "Romance"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 7,
+        "positive_review_count": 6,
+        "positive_percentage": 85.71,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 7,
+        "reviews_with_rating": 7,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

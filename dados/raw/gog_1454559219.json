@@ -1,0 +1,145 @@
+{
+    "id": 1454559219,
+    "title": "Rise to Ruins",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/rise_to_ruins",
+    "slug": "rise_to_ruins",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": true,
+        "linux": true
+    },
+    "languages": {
+        "en": "English"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/rise_to_ruins",
+        "product_card": "https://www.gog.com/game/rise_to_ruins",
+        "support": "https://www.gog.com/support/rise_to_ruins",
+        "forum": "https://www.gog.com/forum/rise_to_ruins"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2020-11-06T14:50:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/6caca7520a4fe0315b9048123a381f7bbebdb0cb0e5ca45893d9c6576896b835.jpg",
+        "logo": "//images-4.gog-statics.com/2f288a964694bba7068e1fc28dbcd7d2fcae7eb854a2ddd92b3793fe62e81ef4_glx_logo.jpg",
+        "logo2x": "//images-4.gog-statics.com/2f288a964694bba7068e1fc28dbcd7d2fcae7eb854a2ddd92b3793fe62e81ef4_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/0f00f0941d49f465f5eea1fcb4feeceb8ef7097aef1240cac2576787a16d4bbb_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/0f00f0941d49f465f5eea1fcb4feeceb8ef7097aef1240cac2576787a16d4bbb_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/0f00f0941d49f465f5eea1fcb4feeceb8ef7097aef1240cac2576787a16d4bbb_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/0f00f0941d49f465f5eea1fcb4feeceb8ef7097aef1240cac2576787a16d4bbb_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/0f00f0941d49f465f5eea1fcb4feeceb8ef7097aef1240cac2576787a16d4bbb.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1364447283,
+                "link": "https://api.gog.com/products/1364447283",
+                "expanded_link": "https://api.gog.com/products/1364447283"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1364447283",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1364447283"
+    },
+    "price": {
+        "final": "R$ 28,99",
+        "base": "R$ 28,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "28.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "28.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Sobrevivência",
+            "slug": "survival",
+            "name_en": "Survival"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Roguelike",
+            "slug": "roguelike",
+            "name_en": "Roguelike"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "City builder",
+            "slug": "city-builder",
+            "name_en": "City builder"
+        },
+        {
+            "name": "Tower Defense",
+            "slug": "tower-defense",
+            "name_en": "Tower Defense"
+        },
+        {
+            "name": "LevelEditor",
+            "slug": "leveleditor",
+            "name_en": "LevelEditor"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 24,
+        "positive_review_count": 13,
+        "positive_percentage": 54.17,
+        "average_rating": 3.6,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 24,
+        "reviews_with_rating": 24,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

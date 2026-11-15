@@ -1,0 +1,151 @@
+{
+    "id": 1074533562,
+    "title": "Master of Magic",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/master_of_magic",
+    "slug": "master_of_magic",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": false
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "it": "italiano",
+        "pl": "polski"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/master_of_magic",
+        "product_card": "https://www.gog.com/game/master_of_magic",
+        "support": "https://www.gog.com/support/master_of_magic",
+        "forum": "https://www.gog.com/forum/master_of_magic"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2022-12-13T16:35:00+0100",
+    "images": {
+        "background": "//images-3.gog-statics.com/fa6d980565329c684d5e55ff99fe1eac1e779ee4eaa24b1a35cd022ba1d0a7a7.jpg",
+        "logo": "//images-4.gog-statics.com/9c4b306fb475677f85a0516d2a16632e6b356f2eae8be50393747a6596fe8ded_glx_logo.jpg",
+        "logo2x": "//images-1.gog-statics.com/9c4b306fb475677f85a0516d2a16632e6b356f2eae8be50393747a6596fe8ded_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-3.gog-statics.com/4e22bce19dd437264c7d5f4ba24ad872473e1143faf60474160566936c7c8139_sbicon.png",
+        "sidebarIcon2x": "//images-1.gog-statics.com/4e22bce19dd437264c7d5f4ba24ad872473e1143faf60474160566936c7c8139_sbicon_2x.png",
+        "menuNotificationAv": "//images-4.gog-statics.com/4e22bce19dd437264c7d5f4ba24ad872473e1143faf60474160566936c7c8139_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/4e22bce19dd437264c7d5f4ba24ad872473e1143faf60474160566936c7c8139_menu_notification_av2.png",
+        "icon": "//images-2.gog-statics.com/4e22bce19dd437264c7d5f4ba24ad872473e1143faf60474160566936c7c8139.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1707627596,
+                "link": "https://api.gog.com/products/1707627596",
+                "expanded_link": "https://api.gog.com/products/1707627596"
+            },
+            {
+                "id": 1983428612,
+                "link": "https://api.gog.com/products/1983428612",
+                "expanded_link": "https://api.gog.com/products/1983428612"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1707627596,1983428612",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1707627596,1983428612"
+    },
+    "price": {
+        "final": "R$ 43,19",
+        "base": "R$ 107,99",
+        "discount": "-60%",
+        "finalMoney": {
+            "amount": "43.19",
+            "currency": "BRL",
+            "discount": "64.80"
+        },
+        "baseMoney": {
+            "amount": "107.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        },
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "name_en": "Fantasy"
+        },
+        {
+            "name": "Estratégia",
+            "slug": "strategy",
+            "name_en": "Strategy"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "Tactical",
+            "slug": "tactical",
+            "name_en": "Tactical"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Magic",
+            "slug": "magic",
+            "name_en": "Magic"
+        },
+        {
+            "name": "Building",
+            "slug": "building",
+            "name_en": "Building"
+        },
+        {
+            "name": "Grand Strategy",
+            "slug": "grand-strategy",
+            "name_en": "Grand Strategy"
+        },
+        {
+            "name": "4X",
+            "slug": "four-x",
+            "name_en": "4X"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 145,
+        "positive_review_count": 100,
+        "positive_percentage": 68.97,
+        "average_rating": 3.7,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 145,
+        "reviews_with_rating": 145,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

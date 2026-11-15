@@ -1,0 +1,170 @@
+{
+    "id": 1440407371,
+    "title": "Big Pharma",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/big_pharma",
+    "slug": "big_pharma",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "cn": "中文",
+        "de": "Deutsch",
+        "en": "English",
+        "es": "español",
+        "fr": "français",
+        "pl": "polski"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/big_pharma",
+        "product_card": "https://www.gog.com/game/big_pharma",
+        "support": "https://www.gog.com/support/big_pharma",
+        "forum": "https://www.gog.com/forum/big_pharma"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2015-08-27T08:00:00+0200",
+    "images": {
+        "background": "//images-2.gog-statics.com/c7a9cd2cc241ed4fb0101218172328b8ad5805cd3599a9eb87789ad0a22cca6f.jpg",
+        "logo": "//images-2.gog-statics.com/c9ae6d26013daefaafa4406bd02bb1a8ec46c76f26bbedc7f4a0b5f3761e9c27_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/c9ae6d26013daefaafa4406bd02bb1a8ec46c76f26bbedc7f4a0b5f3761e9c27_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-1.gog-statics.com/32779b6c68d2dd604767788d5c58f08ca81799643366102d73ae55e0c292779b_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/32779b6c68d2dd604767788d5c58f08ca81799643366102d73ae55e0c292779b_sbicon_2x.png",
+        "menuNotificationAv": "//images-2.gog-statics.com/32779b6c68d2dd604767788d5c58f08ca81799643366102d73ae55e0c292779b_menu_notification_av.png",
+        "menuNotificationAv2": "//images-3.gog-statics.com/32779b6c68d2dd604767788d5c58f08ca81799643366102d73ae55e0c292779b_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/32779b6c68d2dd604767788d5c58f08ca81799643366102d73ae55e0c292779b.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1460728253,
+                "link": "https://api.gog.com/products/1460728253",
+                "expanded_link": "https://api.gog.com/products/1460728253"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1460728253",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1460728253"
+    },
+    "price": {
+        "final": "R$ 45,99",
+        "base": "R$ 45,99",
+        "discount": null,
+        "finalMoney": {
+            "amount": "45.99",
+            "currency": "BRL",
+            "discount": "0.00"
+        },
+        "baseMoney": {
+            "amount": "45.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Indie",
+            "slug": "indie",
+            "name_en": "Indie"
+        },
+        {
+            "name": "2D",
+            "slug": "two-dimensional",
+            "name_en": "2D"
+        },
+        {
+            "name": "Puzzle",
+            "slug": "puzzle",
+            "name_en": "Puzzle"
+        },
+        {
+            "name": "Simulação",
+            "slug": "simulation",
+            "name_en": "Simulation"
+        },
+        {
+            "name": "Casual",
+            "slug": "casual",
+            "name_en": "Casual"
+        },
+        {
+            "name": "Great Soundtrack",
+            "slug": "great-soundtrack",
+            "name_en": "Great Soundtrack"
+        },
+        {
+            "name": "Management",
+            "slug": "management",
+            "name_en": "Management"
+        },
+        {
+            "name": "Sandbox",
+            "slug": "sandbox",
+            "name_en": "Sandbox"
+        },
+        {
+            "name": "Resource Management",
+            "slug": "resource-management",
+            "name_en": "Resource Management"
+        },
+        {
+            "name": "Family Friendly",
+            "slug": "family-friendly",
+            "name_en": "Family Friendly"
+        },
+        {
+            "name": "Isometric",
+            "slug": "isometric",
+            "name_en": "Isometric"
+        },
+        {
+            "name": "Base Building",
+            "slug": "base-building",
+            "name_en": "Base Building"
+        },
+        {
+            "name": "Modern",
+            "slug": "modern",
+            "name_en": "Modern"
+        },
+        {
+            "name": "Economic",
+            "slug": "economic",
+            "name_en": "Economic"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 17,
+        "positive_review_count": 7,
+        "positive_percentage": 41.18,
+        "average_rating": 3.5,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 17,
+        "reviews_with_rating": 17,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

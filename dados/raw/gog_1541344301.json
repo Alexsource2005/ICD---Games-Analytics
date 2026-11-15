@@ -49,13 +49,13 @@
         "expanded_all_products_url": "https://api.gog.com/products?ids=1984160164"
     },
     "price": {
-        "final": "R$ 37,99",
+        "final": "R$ 9,49",
         "base": "R$ 37,99",
-        "discount": null,
+        "discount": "-75%",
         "finalMoney": {
-            "amount": "37.99",
+            "amount": "9.49",
             "currency": "BRL",
-            "discount": "0.00"
+            "discount": "28.50"
         },
         "baseMoney": {
             "amount": "37.99",
@@ -64,62 +64,76 @@
     },
     "genres": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Narrative",
-            "slug": "narrative"
+            "slug": "narrative",
+            "name_en": "Narrative"
         }
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
+            "name": "Aventura",
+            "slug": "adventure",
+            "name_en": "Adventure"
         },
         {
             "name": "Indie",
-            "slug": "indie"
+            "slug": "indie",
+            "name_en": "Indie"
         },
         {
-            "name": "Story Rich",
-            "slug": "story-rich"
+            "name": "Rico em História",
+            "slug": "story-rich",
+            "name_en": "Story Rich"
         },
         {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
         },
         {
             "name": "Third Person",
-            "slug": "third-person"
+            "slug": "third-person",
+            "name_en": "Third Person"
         },
         {
             "name": "Visual Novel",
-            "slug": "visual-novel"
+            "slug": "visual-novel",
+            "name_en": "Visual Novel"
         },
         {
             "name": "Multiple Endings",
-            "slug": "multiple-endings"
+            "slug": "multiple-endings",
+            "name_en": "Multiple Endings"
         },
         {
             "name": "Retro",
-            "slug": "retro"
+            "slug": "retro",
+            "name_en": "Retro"
         },
         {
             "name": "Narrative",
-            "slug": "narrative"
+            "slug": "narrative",
+            "name_en": "Narrative"
         },
         {
             "name": "Realistic",
-            "slug": "realistic"
+            "slug": "realistic",
+            "name_en": "Realistic"
         },
         {
             "name": "Emotional",
-            "slug": "emotional"
+            "slug": "emotional",
+            "name_en": "Emotional"
         },
         {
             "name": "Romance",
-            "slug": "romance"
+            "slug": "romance",
+            "name_en": "Romance"
         }
     ],
     "gog_reviews": {

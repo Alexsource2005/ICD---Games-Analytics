@@ -81,60 +81,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Story Rich",
-            "slug": "story-rich"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Classic",
-            "slug": "classic"
-        },
-        {
-            "name": "Open World",
-            "slug": "open-world"
-        },
-        {
-            "name": "Logic",
-            "slug": "logic"
-        },
-        {
-            "name": "Investigation",
-            "slug": "investigation"
-        },
-        {
-            "name": "Puzzle Platformer",
-            "slug": "puzzle-platformer"
-        },
-        {
-            "name": "Detective-mystery",
-            "slug": "detective"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 92,
-        "positive_review_count": 69,
-        "positive_percentage": 75.0,
-        "average_rating": 4.2,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 92,
-        "reviews_with_rating": 92,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -184,5 +130,17 @@
             "slug": "detective",
             "name_en": "Detective-mystery"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 92,
+        "positive_review_count": 69,
+        "positive_percentage": 75.0,
+        "average_rating": 4.2,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 92,
+        "reviews_with_rating": 92,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }

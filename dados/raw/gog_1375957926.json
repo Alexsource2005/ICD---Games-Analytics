@@ -1,0 +1,146 @@
+{
+    "id": 1375957926,
+    "title": "Demon Lord Reincarnation",
+    "purchase_link": "https://www.gog.com/en/checkout/manual/demon_lord_reincarnation",
+    "slug": "demon_lord_reincarnation",
+    "content_system_compatibility": {
+        "windows": true,
+        "osx": false,
+        "linux": true
+    },
+    "languages": {
+        "en": "English",
+        "jp": "日本語"
+    },
+    "links": {
+        "purchase_link": "https://www.gog.com/en/checkout/manual/demon_lord_reincarnation",
+        "product_card": "https://www.gog.com/game/demon_lord_reincarnation",
+        "support": "https://www.gog.com/support/demon_lord_reincarnation",
+        "forum": "https://www.gog.com/forum/demon_lord_reincarnation"
+    },
+    "in_development": {
+        "active": false,
+        "until": null
+    },
+    "is_secret": false,
+    "is_installable": true,
+    "game_type": "game",
+    "is_pre_order": false,
+    "release_date": "2023-07-20T12:30:00+0200",
+    "images": {
+        "background": "//images-3.gog-statics.com/4217a31ba9e9b72532c4c3bd8674d5cd3ba0d0a3430b6b11d706b3edf79ad742.jpg",
+        "logo": "//images-1.gog-statics.com/3cbd710964f865c5beab072b6a93f8488f5d4a7b445d2e05dcf88d131e517a4f_glx_logo.jpg",
+        "logo2x": "//images-2.gog-statics.com/3cbd710964f865c5beab072b6a93f8488f5d4a7b445d2e05dcf88d131e517a4f_glx_logo_2x.jpg",
+        "sidebarIcon": "//images-4.gog-statics.com/48e8f06384495b823e86732613da2d6f682b925ca1a2e97e5eeff01df5331269_sbicon.png",
+        "sidebarIcon2x": "//images-4.gog-statics.com/48e8f06384495b823e86732613da2d6f682b925ca1a2e97e5eeff01df5331269_sbicon_2x.png",
+        "menuNotificationAv": "//images-3.gog-statics.com/48e8f06384495b823e86732613da2d6f682b925ca1a2e97e5eeff01df5331269_menu_notification_av.png",
+        "menuNotificationAv2": "//images-1.gog-statics.com/48e8f06384495b823e86732613da2d6f682b925ca1a2e97e5eeff01df5331269_menu_notification_av2.png",
+        "icon": "//images-3.gog-statics.com/48e8f06384495b823e86732613da2d6f682b925ca1a2e97e5eeff01df5331269.png"
+    },
+    "dlcs": {
+        "products": [
+            {
+                "id": 1639261270,
+                "link": "https://api.gog.com/products/1639261270",
+                "expanded_link": "https://api.gog.com/products/1639261270"
+            },
+            {
+                "id": 1783165718,
+                "link": "https://api.gog.com/products/1783165718",
+                "expanded_link": "https://api.gog.com/products/1783165718"
+            }
+        ],
+        "all_products_url": "https://api.gog.com/products?ids=1639261270,1783165718",
+        "expanded_all_products_url": "https://api.gog.com/products?ids=1639261270,1783165718"
+    },
+    "price": {
+        "final": "R$ 8,99",
+        "base": "R$ 17,99",
+        "discount": "-50%",
+        "finalMoney": {
+            "amount": "8.99",
+            "currency": "BRL",
+            "discount": "9.00"
+        },
+        "baseMoney": {
+            "amount": "17.99",
+            "currency": "BRL"
+        }
+    },
+    "genres": [
+        {
+            "name": "Role-playing",
+            "slug": "rpg",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Turn-based",
+            "slug": "turnbased",
+            "name_en": "Turn-based"
+        }
+    ],
+    "tags": [
+        {
+            "name": "Atmosférico",
+            "slug": "atmospheric",
+            "name_en": "Atmospheric"
+        },
+        {
+            "name": "Role-playing",
+            "slug": "role-playing",
+            "name_en": "Role-playing"
+        },
+        {
+            "name": "Exploration",
+            "slug": "exploration",
+            "name_en": "Exploration"
+        },
+        {
+            "name": "Turn-Based",
+            "slug": "turn-based",
+            "name_en": "Turn-Based"
+        },
+        {
+            "name": "First-Person",
+            "slug": "first-person",
+            "name_en": "First-Person"
+        },
+        {
+            "name": "JRPG",
+            "slug": "jrpg",
+            "name_en": "JRPG"
+        },
+        {
+            "name": "Medieval",
+            "slug": "medieval",
+            "name_en": "Medieval"
+        },
+        {
+            "name": "Dungeon Crawler",
+            "slug": "dungeon-crawler",
+            "name_en": "Dungeon Crawler"
+        },
+        {
+            "name": "Perma Death",
+            "slug": "perma-death",
+            "name_en": "Perma Death"
+        },
+        {
+            "name": "Underground",
+            "slug": "underground",
+            "name_en": "Underground"
+        }
+    ],
+    "gog_reviews": {
+        "review_count": 15,
+        "positive_review_count": 9,
+        "positive_percentage": 60.0,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 15,
+        "reviews_with_rating": 15,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
+}

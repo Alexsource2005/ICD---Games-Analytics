@@ -80,60 +80,6 @@
     ],
     "tags": [
         {
-            "name": "Adventure",
-            "slug": "adventure"
-        },
-        {
-            "name": "Atmospheric",
-            "slug": "atmospheric"
-        },
-        {
-            "name": "2D",
-            "slug": "two-dimensional"
-        },
-        {
-            "name": "Puzzle",
-            "slug": "puzzle"
-        },
-        {
-            "name": "Dark",
-            "slug": "dark"
-        },
-        {
-            "name": "Horror",
-            "slug": "horror"
-        },
-        {
-            "name": "Point&Click",
-            "slug": "point-and-click"
-        },
-        {
-            "name": "Gore",
-            "slug": "gore"
-        },
-        {
-            "name": "Psychological Horror",
-            "slug": "psychological-horror"
-        },
-        {
-            "name": "Surreal",
-            "slug": "surreal"
-        }
-    ],
-    "gog_reviews": {
-        "review_count": 17,
-        "positive_review_count": 11,
-        "positive_percentage": 64.71,
-        "average_rating": 3.9,
-        "positive_threshold_stars": 3,
-        "reviews_collected": 17,
-        "reviews_with_rating": 17,
-        "all_reviews_collected": true,
-        "source": "GOG reviews API",
-        "status": "calculado_com_todas_as_reviews"
-    },
-    "tages": [
-        {
             "name": "Aventura",
             "slug": "adventure",
             "name_en": "Adventure"
@@ -183,5 +129,17 @@
             "slug": "surreal",
             "name_en": "Surreal"
         }
-    ]
+    ],
+    "gog_reviews": {
+        "review_count": 17,
+        "positive_review_count": 11,
+        "positive_percentage": 64.71,
+        "average_rating": 3.9,
+        "positive_threshold_stars": 3,
+        "reviews_collected": 17,
+        "reviews_with_rating": 17,
+        "all_reviews_collected": true,
+        "source": "GOG reviews API",
+        "status": "calculado_com_todas_as_reviews"
+    }
 }
