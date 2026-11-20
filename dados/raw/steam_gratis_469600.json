@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 6936,
-                    "total_negative": 1125,
-                    "total_reviews": 8061
+                    "total_positive": 6952,
+                    "total_negative": 1131,
+                    "total_reviews": 8083
                 },
-                "total_matching": 35,
+                "total_matching": 34,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/469600/c479d6518d32066b33ed4d7451bc6fa569b35904/header.jpg?t=1786564865",
@@ -52,14 +52,14 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 7399,
-                "final": 7399,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 73,99"
+                "final": 1479,
+                "discount_percent": 80,
+                "initial_formatted": "R$ 73,99",
+                "final_formatted": "R$ 14,79"
             },
             "packages": [
-                557174,
-                222681
+                222681,
+                557174
             ],
             "package_groups": [
                 {
@@ -72,6 +72,16 @@
                     "is_recurring_subscription": "false",
                     "subs": [
                         {
+                            "packageid": 222681,
+                            "percent_savings_text": " -80%",
+                            "percent_savings": 0,
+                            "option_text": "Legion TD 2 - <span class=\"discount_original_price\">R$ 73,99</span> R$ 14,79",
+                            "option_description": "",
+                            "can_get_free_license": "0",
+                            "is_free_license": false,
+                            "price_in_cents_with_discount": 1479
+                        },
+                        {
                             "packageid": 557174,
                             "percent_savings_text": " ",
                             "percent_savings": 0,
@@ -80,16 +90,6 @@
                             "can_get_free_license": "0",
                             "is_free_license": false,
                             "price_in_cents_with_discount": 6999
-                        },
-                        {
-                            "packageid": 222681,
-                            "percent_savings_text": " ",
-                            "percent_savings": 0,
-                            "option_text": "Legion TD 2 - R$ 73,99",
-                            "option_description": "",
-                            "can_get_free_license": "0",
-                            "is_free_license": false,
-                            "price_in_cents_with_discount": 7399
                         }
                     ]
                 }
@@ -281,7 +281,7 @@
                 }
             ],
             "recommendations": {
-                "total": 12672
+                "total": 12708
             },
             "achievements": {
                 "total": 78,
@@ -396,14 +396,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt\nAlkohol / Tabak"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Interaksi Daring\nRokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -415,8 +407,8 @@
                 "Replay Value",
                 "Competitive",
                 "Online Co-Op",
-                "PvE",
                 "Co-op",
+                "PvE",
                 "Base-Building",
                 "Resource Management",
                 "Fantasy",
@@ -427,7 +419,17 @@
                 "Survival",
                 "2D",
                 "Medieval"
-            ]
+            ],
+            "epic_free_period": "24/07/2025 - 31/07/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 65,
+                "preco_steam_epoca": 25.89,
+                "preco_regular_epoca": 73.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-07-21"
+            }
         }
     }
 }

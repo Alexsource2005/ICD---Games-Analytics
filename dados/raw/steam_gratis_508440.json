@@ -19,11 +19,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 89001,
+                    "total_positive": 89002,
                     "total_negative": 1752,
-                    "total_reviews": 90753
+                    "total_reviews": 90754
                 },
-                "total_matching": 483,
+                "total_matching": 484,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/508440/header.jpg?t=1730715415",
@@ -212,7 +212,7 @@
                 }
             ],
             "recommendations": {
-                "total": 145594
+                "total": 145595
             },
             "achievements": {
                 "total": 64,
@@ -350,7 +350,15 @@
                 "Memes"
             ],
             "epic_free_period": "25/12/2019 - 26/12/2019",
-            "steam_price_during_epic_free": null
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 25,
+                "preco_steam_epoca": 21.74,
+                "preco_regular_epoca": 28.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-12-19"
+            }
         }
     }
 }

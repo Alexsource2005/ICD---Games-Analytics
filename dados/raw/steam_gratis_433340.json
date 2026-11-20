@@ -24,9 +24,9 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 74545,
+                    "total_positive": 74544,
                     "total_negative": 1461,
-                    "total_reviews": 76006
+                    "total_reviews": 76005
                 },
                 "total_matching": 268,
                 "day_range_used": 30
@@ -468,7 +468,15 @@
                 "Early Access"
             ],
             "epic_free_period": "07/03/2019 - 21/03/2019",
-            "steam_price_during_epic_free": null
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 18.49,
+                "preco_regular_epoca": 36.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-03-15"
+            }
         }
     }
 }

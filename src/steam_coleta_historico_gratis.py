@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 import re
 import time
+from logger_utils import ativar_logger
 import pandas as pd
 import requests
-from logger_utils import ativar_logger
 
 ativar_logger("Steam_epoca_epic_gratuita.txt")
 
@@ -19,7 +19,7 @@ ITAD_API_KEY = os.getenv(
     "ITAD_API_KEY", "4272029f8f5f530a34fc1eb693ca81aa1e87858d"
 )
 STEAM_SHOP_ID = 61
-CAMINHO_CSV = Path("../dados/processed/tabela_comparativa_jogos.csv") 
+CAMINHO_CSV = Path(PASTA_RAIZ) / "dados" / "processed" / "tabela_comparativa_jogos.csv"
 
 os.makedirs(DIRETORIO_SAIDA, exist_ok=True)
 
@@ -27,33 +27,20 @@ headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; x64) AppleWebKit/537.36"
 }
 
-
-def carregar_periodos_epic(caminho_csv=CAMINHO_CSV):
-  """Lê o CSV e retorna apenas os jogos gratuitos na Epic disponíveis na Steam."""
-  df = pd.read_csv(caminho_csv)
-  filtro = df["Data Aquisição Gratuita Epic"].notna() & (
-      df["Disponível na Steam"] == "Sim"
-  )
-  jogos = []
-
-  for _, row in df[filtro].iterrows():
-    periodo = str(row["Data Aquisição Gratuita Epic"]).strip()
-    inicio_str, fim_str = [p.strip() for p in periodo.split("-")]
-
-    dt_inicio = datetime.strptime(inicio_str, "%d/%m/%Y").replace(
-        hour=0, minute=0, second=0, tzinfo=timezone.utc
-    )
-    dt_fim = datetime.strptime(fim_str, "%d/%m/%Y").replace(
-        hour=23, minute=59, second=59, tzinfo=timezone.utc
-    )
-
-    jogos.append({
-        "nome": str(row["Jogo"]).strip(),
-        "periodo_str": periodo,
-        "inicio": dt_inicio,
-        "fim": dt_fim,
-    })
-  return jogos
+MESES = {
+    "janeiro": 1, "jan": 1, "january": 1,
+    "fevereiro": 2, "fev": 2, "february": 2, "feb": 2,
+    "março": 3, "marco": 3, "mar": 3, "march": 3,
+    "abril": 4, "abr": 4, "april": 4,
+    "maio": 5, "mai": 5, "may": 5,
+    "junho": 6, "jun": 6, "june": 6,
+    "julho": 7, "jul": 7, "july": 7,
+    "agosto": 8, "ago": 8, "august": 8, "aug": 8,
+    "setembro": 9, "set": 9, "september": 9, "sep": 9,
+    "outubro": 10, "out": 10, "october": 10, "oct": 10,
+    "novembro": 11, "nov": 11, "november": 11,
+    "dezembro": 12, "dez": 12, "december": 12, "dec": 12,
+}
 
 
 def limpar_nome_jogo(nome):
@@ -61,6 +48,221 @@ def limpar_nome_jogo(nome):
   nome_limpo = re.sub(r"[™®©]", "", nome)
   nome_limpo = re.sub(r"[^\w\s\-\']", "", nome_limpo)
   return nome_limpo.strip()
+
+
+def normalizar_chave_dedup(nome, periodo_str):
+  """Gera uma chave única (nome normalizado + período) para evitar coletas repetidas."""
+  nome_norm = re.sub(r"[™®©]", "", str(nome))
+  nome_norm = re.sub(r"[^\w\s]", "", nome_norm).lower().strip()
+  nome_norm = re.sub(r"\s+", " ", nome_norm)
+  return (nome_norm, periodo_str.strip())
+
+
+def padronizar_data_acquisicao(texto_data):
+  """Garante a formatação dd/mm/aaaa - dd/mm/aaaa a partir dos JSONs da Epic."""
+  if not texto_data or not isinstance(texto_data, str):
+    return None
+
+  texto = texto_data.strip()
+  if not texto or texto.lower() in ["desconhecida", "n/a", "none", "null"]:
+    return None
+
+  if re.fullmatch(r"\d{2}/\d{2}/\d{4}\s*-\s*\d{2}/\d{2}/\d{4}", texto):
+    return re.sub(r"\s*-\s*", " - ", texto)
+
+  texto_lower = texto.lower()
+  anos = re.findall(r"\b(20\d{2})\b", texto_lower)
+  ano_base = anos[0] if anos else "2020"
+
+  datas_completas = re.findall(
+      r"\b(\d{1,2})[\/\.-](\d{1,2})[\/\.-](\d{2,4})\b", texto_lower
+  )
+  if len(datas_completas) == 2:
+    d1, m1, y1 = datas_completas[0]
+    d2, m2, y2 = datas_completas[1]
+    y1 = f"20{y1}" if len(y1) == 2 else y1
+    y2 = f"20{y2}" if len(y2) == 2 else y2
+    return (
+        f"{int(d1):02d}/{int(m1):02d}/{y1} - {int(d2):02d}/{int(m2):02d}/{y2}"
+    )
+
+  m_range_num = re.search(
+      r"\b(\d{1,2})(?:[\/\.-](\d{1,2}))?\s*(?:a|-|–|à|até)\s*(\d{1,2})[\/\.-](\d{1,2})(?:[\/\.-](\d{2,4}))?\b",
+      texto_lower,
+  )
+  if m_range_num:
+    dia_ini, mes_ini, dia_fim, mes_fim, ano_str = m_range_num.groups()
+    ano = (
+        f"20{ano_str}"
+        if ano_str and len(ano_str) == 2
+        else (ano_str or ano_base)
+    )
+    m_ini = int(mes_ini) if mes_ini else int(mes_fim)
+    m_fim = int(mes_fim)
+    ano_fim = str(int(ano) + 1) if m_ini == 12 and m_fim == 1 else ano
+    return (
+        f"{int(dia_ini):02d}/{m_ini:02d}/{ano} -"
+        f" {int(dia_fim):02d}/{m_fim:02d}/{ano_fim}"
+    )
+
+  m_mes_primeiro = re.search(
+      r"([a-zç]+)\s*(\d{1,2})\s*[-–aà]\s*(?:([a-zç]+)\s*)?(\d{1,2})(?:[,\s]+(20\d{2}))?",
+      texto_lower,
+  )
+  if m_mes_primeiro and m_mes_primeiro.group(1) in MESES:
+    m1 = MESES[m_mes_primeiro.group(1)]
+    d1 = int(m_mes_primeiro.group(2))
+    m2_str = m_mes_primeiro.group(3)
+    m2 = MESES[m2_str] if m2_str and m2_str in MESES else m1
+    d2 = int(m_mes_primeiro.group(4))
+    ano = m_mes_primeiro.group(5) or ano_base
+    ano_fim = str(int(ano) + 1) if m1 == 12 and m2 == 1 else ano
+    return f"{d1:02d}/{m1:02d}/{ano} - {d2:02d}/{m2:02d}/{ano_fim}"
+
+  if len(datas_completas) == 1:
+    d, m, y = datas_completas[0]
+    y = f"20{y}" if len(y) == 2 else y
+    return f"{int(d):02d}/{int(m):02d}/{y} - {int(d):02d}/{int(m):02d}/{y}"
+
+  return None
+
+
+def parse_intervalo_datas(periodo_str):
+  """Converte 'DD/MM/YYYY - DD/MM/YYYY' em objetos datetime UTC de início e fim."""
+  if not periodo_str or "-" not in periodo_str:
+    return None, None
+  try:
+    inicio_str, fim_str = [p.strip() for p in periodo_str.split("-")]
+    dt_inicio = datetime.strptime(inicio_str, "%d/%m/%Y").replace(
+        hour=0, minute=0, second=0, tzinfo=timezone.utc
+    )
+    dt_fim = datetime.strptime(fim_str, "%d/%m/%Y").replace(
+        hour=23, minute=59, second=59, tzinfo=timezone.utc
+    )
+    return dt_inicio, dt_fim
+  except ValueError:
+    return None, None
+
+
+def extrair_nome_epic_json(data):
+  """Extrai o título do jogo suportando os formatos de JSON da Epic."""
+  nome = (
+      data.get("title")
+      or data.get("appName")
+      or data.get("productName")
+      or data.get("_title")
+  )
+  if not nome and "pages" in data and isinstance(data["pages"], list):
+    for page in data["pages"]:
+      if isinstance(page, dict):
+        nome = page.get("data", {}).get("about", {}).get("title")
+        if nome:
+          break
+  return str(nome).strip() if nome else None
+
+
+def carregar_periodos_epic_csv(caminho_csv=CAMINHO_CSV):
+  """Lê o CSV e retorna os jogos gratuitos na Epic disponíveis na Steam."""
+  if not os.path.exists(caminho_csv):
+    print(f"⚠️ CSV não encontrado em {caminho_csv}. Seguindo apenas com os JSONs.")
+    return []
+
+  df = pd.read_csv(caminho_csv)
+  filtro = df["Data Aquisição Gratuita Epic"].notna() & (
+      df["Disponível na Steam"] == "Sim"
+  )
+  jogos = []
+
+  for _, row in df[filtro].iterrows():
+    periodo = padronizar_data_acquisicao(
+        str(row["Data Aquisição Gratuita Epic"]).strip()
+    )
+    dt_inicio, dt_fim = parse_intervalo_datas(periodo)
+    if dt_inicio and dt_fim:
+      jogos.append({
+          "nome": str(row["Jogo"]).strip(),
+          "periodo_str": periodo,
+          "inicio": dt_inicio,
+          "fim": dt_fim,
+          "origem": "CSV",
+      })
+  return jogos
+
+
+def carregar_periodos_epic_jsons(diretorio_raw=DIRETORIO_SAIDA):
+  """Lê diretamente os arquivos JSON 'epic_gratis*' da pasta raw."""
+  if not os.path.exists(diretorio_raw):
+    return []
+
+  jogos = []
+  for arquivo in sorted(os.listdir(diretorio_raw)):
+    if not (
+        arquivo.startswith("epic_")
+        and "gratis" in arquivo
+        and arquivo.endswith(".json")
+    ):
+      continue
+
+    caminho = os.path.join(diretorio_raw, arquivo)
+    try:
+      with open(caminho, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    except Exception as e:
+      print(f"⚠️ Erro ao ler {arquivo}: {e}")
+      continue
+
+    if not isinstance(data, dict):
+      continue
+
+    # Ignora DLCs, demos e extras já marcados na estrutura da Epic
+    offer_type = str(data.get("offerType", "")).upper()
+    if offer_type in [
+        "DLC",
+        "ADD_ON",
+        "DIGITAL_EXTRA",
+        "AUDIOTRACK",
+        "DEMO",
+        "UNCONFIGURED",
+    ]:
+      continue
+
+    nome = extrair_nome_epic_json(data)
+    raw_gratis = data.get("data_aquisicao_gratis")
+    periodo = padronizar_data_acquisicao(raw_gratis)
+    dt_inicio, dt_fim = parse_intervalo_datas(periodo)
+
+    if nome and dt_inicio and dt_fim:
+      jogos.append({
+          "nome": nome,
+          "periodo_str": periodo,
+          "inicio": dt_inicio,
+          "fim": dt_fim,
+          "origem": arquivo,
+      })
+
+  return jogos
+
+
+def carregar_todos_periodos_epic(caminho_csv=CAMINHO_CSV, diretorio_raw=DIRETORIO_SAIDA):
+  """Unifica os jogos do CSV e dos JSONs 'epic_gratis' sem duplicatas."""
+  lista_csv = carregar_periodos_epic_csv(caminho_csv)
+  lista_jsons = carregar_periodos_epic_jsons(diretorio_raw)
+
+  unificados = []
+  vistos = set()
+
+  for item in lista_csv + lista_jsons:
+    chave = normalizar_chave_dedup(item["nome"], item["periodo_str"])
+    if chave[0] and chave not in vistos:
+      vistos.add(chave)
+      unificados.append(item)
+
+  print(
+      f"📊 Fontes carregadas: {len(lista_csv)} registros do CSV + "
+      f"{len(lista_jsons)} registros dos JSONs 'epic_gratis' -> "
+      f"{len(unificados)} jogos únicos para pesquisar."
+  )
+  return unificados
 
 
 def buscar_appid_steam(nome):
@@ -290,21 +492,21 @@ def verificar_desconto_steam_na_epoca(app_id, dt_inicio, dt_fim):
 
 
 # ==================== LOOP PRINCIPAL ====================
-jogos_epic = carregar_periodos_epic(CAMINHO_CSV)
+jogos_epic = carregar_todos_periodos_epic(CAMINHO_CSV, DIRETORIO_SAIDA)
 print(
-    f"🔍 Carregados {len(jogos_epic)} jogos do CSV para verificação na Steam e"
-    " ITAD."
+    f"🔍 Iniciando verificação de {len(jogos_epic)} jogos na Steam e ITAD."
 )
 
 for indice, item in enumerate(jogos_epic, start=1):
   nome_original = item["nome"]
   periodo_epic = item["periodo_str"]
+  origem_dado = item["origem"]
   print(
-      f"\n[{indice}/{len(jogos_epic)}] Pesquisando: {nome_original} (Grátis na"
-      f" Epic: {periodo_epic})"
+      f"\n[{indice}/{len(jogos_epic)}] Pesquisando: {nome_original} "
+      f"(Grátis na Epic: {periodo_epic} | Fonte: {origem_dado})"
   )
 
-  # Tenta buscar pelo nome exato do CSV; se não achar, tenta com o nome limpo
+  # Tenta buscar pelo nome exato; se não achar, tenta com o nome limpo
   app_id, nome_encontrado = buscar_appid_steam(nome_original)
   if not app_id:
     nome_limpo = limpar_nome_jogo(nome_original)
@@ -371,7 +573,9 @@ for indice, item in enumerate(jogos_epic, start=1):
         else:
           print("⚠️  [ITAD] Sem histórico de preço registrado nessa data.")
 
-        caminho_saida = DIRETORIO_SAIDA + f"/steam_gratis_{app_id}.json"
+        caminho_saida = os.path.join(
+            DIRETORIO_SAIDA, f"steam_gratis_{app_id}.json"
+        )
         with open(caminho_saida, "w", encoding="utf-8") as f:
           json.dump(detalhes_json, f, ensure_ascii=False, indent=4)
 

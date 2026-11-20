@@ -241,14 +241,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drogen\nVerbrechen\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nPenggunaan bahasa\nKekerasan"
                 }
             },
             "reviews": {
@@ -263,7 +255,12 @@
                 "total_matching": 1,
                 "day_range_used": 30
             },
-            "steamspy_tags": []
+            "steamspy_tags": [],
+            "epic_free_period": "28/04/2022 - 05/05/2022",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": false,
+                "motivo": "Jogo ainda não estava catalogado/lançado na Steam nessa data"
+            }
         }
     }
 }
