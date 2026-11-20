@@ -242,7 +242,7 @@
                 }
             ],
             "recommendations": {
-                "total": 17352
+                "total": 17364
             },
             "achievements": {
                 "total": 19,
@@ -359,14 +359,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "reviews": {
@@ -374,11 +366,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 8483,
-                    "total_negative": 938,
-                    "total_reviews": 9421
+                    "total_positive": 8488,
+                    "total_negative": 939,
+                    "total_reviews": 9427
                 },
-                "total_matching": 18,
+                "total_matching": 15,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -387,22 +379,32 @@
                 "Rogue-like",
                 "Dungeon Crawler",
                 "Local Co-Op",
-                "Action",
                 "Magic",
+                "Action",
                 "Multiplayer",
-                "Adventure",
                 "Rogue-lite",
+                "Adventure",
                 "Co-op",
                 "Indie",
                 "Hack and Slash",
-                "Local Multiplayer",
                 "Difficult",
+                "Local Multiplayer",
                 "2D",
                 "Singleplayer",
                 "RPG",
-                "Procedural Generation",
-                "Fast-Paced"
-            ]
+                "Fast-Paced",
+                "Procedural Generation"
+            ],
+            "epic_free_period": "22/12/2024 - 23/12/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 70,
+                "preco_steam_epoca": 9.29,
+                "preco_regular_epoca": 30.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-12-19"
+            }
         }
     }
 }

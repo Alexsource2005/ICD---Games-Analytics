@@ -47,3 +47,7 @@
 | **Disponível na Steam** | Indica se o jogo possui página de venda na Steam | "sim" |
 | **Disponível na Epic** | Indica se o jogo possui página de venda na Epic | "sim" |
 | **Disponível na GOG** | Indica se o jogo possui página de venda na GOG | "sim" |
+
+
+# Mudança de ultima hora: Tentarei adicionar uma nova coluna "preço Steam Data Aquisição Gratuita Epic", assim
+# Poderei analisar diretamente a resposta da Steam a essa Gratuiticidade

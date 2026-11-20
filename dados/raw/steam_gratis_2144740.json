@@ -25,11 +25,11 @@
                     "num_reviews": 1,
                     "review_score": 6,
                     "review_score_desc": "Mostly Positive",
-                    "total_positive": 3391,
-                    "total_negative": 950,
-                    "total_reviews": 4341
+                    "total_positive": 3400,
+                    "total_negative": 959,
+                    "total_reviews": 4359
                 },
-                "total_matching": 42,
+                "total_matching": 40,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2144740/header.jpg?t=1793370527",
@@ -52,10 +52,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 16199,
-                "final": 16199,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 161,99"
+                "final": 3239,
+                "discount_percent": 80,
+                "initial_formatted": "R$ 161,99",
+                "final_formatted": "R$ 32,39"
             },
             "packages": [
                 767206,
@@ -74,23 +74,23 @@
                     "subs": [
                         {
                             "packageid": 767206,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Ghostrunner 2 - R$ 161,99",
+                            "option_text": "Ghostrunner 2 - <span class=\"discount_original_price\">R$ 161,99</span> R$ 32,39",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 16199
+                            "price_in_cents_with_discount": 3239
                         },
                         {
                             "packageid": 894782,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Ghostrunner 2 Deluxe Edition - R$ 199,99",
+                            "option_text": "Ghostrunner 2 Deluxe Edition - <span class=\"discount_original_price\">R$ 199,99</span> R$ 39,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 19999
+                            "price_in_cents_with_discount": 3999
                         },
                         {
                             "packageid": 894783,
@@ -272,7 +272,7 @@
                 }
             ],
             "recommendations": {
-                "total": 8145
+                "total": 8173
             },
             "achievements": {
                 "total": 34,
@@ -409,14 +409,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nPenggunaan bahasa"
                 }
             },
             "steamspy_tags": [
@@ -440,7 +432,17 @@
                 "Motorbike",
                 "Fighting",
                 "Strategy"
-            ]
+            ],
+            "epic_free_period": "26/12/2024 - 27/12/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 75,
+                "preco_steam_epoca": 40.49,
+                "preco_regular_epoca": 161.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-12-12"
+            }
         }
     }
 }

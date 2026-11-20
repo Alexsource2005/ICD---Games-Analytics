@@ -19,11 +19,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 882,
+                    "total_positive": 884,
                     "total_negative": 55,
-                    "total_reviews": 937
+                    "total_reviews": 939
                 },
-                "total_matching": 3,
+                "total_matching": 5,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1456760/6deea24de35cafe95a4b3693ff925608b44bc4a2/header.jpg?t=1791474999",
@@ -52,10 +52,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 5999,
-                "final": 2699,
-                "discount_percent": 55,
-                "initial_formatted": "R$ 59,99",
-                "final_formatted": "R$ 26,99"
+                "final": 5999,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 59,99"
             },
             "packages": [
                 512868
@@ -72,13 +72,13 @@
                     "subs": [
                         {
                             "packageid": 512868,
-                            "percent_savings_text": " -55%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "ROBOBEAT - <span class=\"discount_original_price\">R$ 59,99</span> R$ 26,99",
+                            "option_text": "ROBOBEAT - R$ 59,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 2699
+                            "price_in_cents_with_discount": 5999
                         }
                     ]
                 }
@@ -225,7 +225,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1710
+                "total": 1716
             },
             "achievements": {
                 "total": 38,
@@ -342,14 +342,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -373,7 +365,17 @@
                 "First-Person",
                 "Arcade",
                 "Looter Shooter"
-            ]
+            ],
+            "epic_free_period": "18/06/2026 - 25/06/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 55,
+                "preco_steam_epoca": 26.99,
+                "preco_regular_epoca": 59.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-06-25"
+            }
         }
     }
 }

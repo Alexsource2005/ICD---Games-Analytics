@@ -54,11 +54,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 72444,
-                    "total_negative": 16397,
-                    "total_reviews": 88841
+                    "total_positive": 72493,
+                    "total_negative": 16415,
+                    "total_reviews": 88908
                 },
-                "total_matching": 196,
+                "total_matching": 156,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686810/7655099ca004b09198b83713ad0d8215b98f7d5f/header_alt_assets_6.jpg?t=1790181050",
@@ -86,17 +86,17 @@
             ],
             "price_overview": {
                 "currency": "BRL",
-                "initial": 20499,
-                "final": 5124,
-                "discount_percent": 75,
-                "initial_formatted": "R$ 204,99",
-                "final_formatted": "R$ 51,24"
+                "initial": 16990,
+                "final": 16990,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 169,90"
             },
             "packages": [
                 589120,
                 196643,
-                939455,
-                939454
+                939454,
+                939455
             ],
             "package_groups": [
                 {
@@ -108,16 +108,6 @@
                     "display_type": 0,
                     "is_recurring_subscription": "false",
                     "subs": [
-                        {
-                            "packageid": 939455,
-                            "percent_savings_text": " -75%",
-                            "percent_savings": 0,
-                            "option_text": "Hell Let Loose - Ultimate Edition - <span class=\"discount_original_price\">R$ 204,99</span> R$ 51,24",
-                            "option_description": "",
-                            "can_get_free_license": "0",
-                            "is_free_license": false,
-                            "price_in_cents_with_discount": 5124
-                        },
                         {
                             "packageid": 589120,
                             "percent_savings_text": " ",
@@ -147,6 +137,16 @@
                             "can_get_free_license": "0",
                             "is_free_license": false,
                             "price_in_cents_with_discount": 19490
+                        },
+                        {
+                            "packageid": 939455,
+                            "percent_savings_text": " ",
+                            "percent_savings": 0,
+                            "option_text": "Hell Let Loose - Ultimate Edition - R$ 204,99",
+                            "option_description": "",
+                            "can_get_free_license": "0",
+                            "is_free_license": false,
+                            "price_in_cents_with_discount": 20499
                         }
                     ]
                 }
@@ -320,7 +320,7 @@
                 }
             ],
             "recommendations": {
-                "total": 100062
+                "total": 100195
             },
             "achievements": {
                 "total": 195,
@@ -443,14 +443,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -461,20 +453,30 @@
                 "FPS",
                 "Singleplayer",
                 "War",
-                "Action",
                 "Military",
+                "Action",
                 "Tactical",
-                "Simulation",
                 "First-Person",
+                "Simulation",
                 "Massively Multiplayer",
                 "Gore",
                 "Historical",
-                "PvP",
                 "Strategy",
-                "Mature",
+                "PvP",
                 "Violent",
-                "Indie"
-            ]
+                "Indie",
+                "Tanks"
+            ],
+            "epic_free_period": "02/01/2025 - 09/01/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 117.45,
+                "preco_regular_epoca": 234.9,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-12-11"
+            }
         }
     }
 }

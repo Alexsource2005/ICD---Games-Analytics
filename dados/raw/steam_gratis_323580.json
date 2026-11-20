@@ -21,10 +21,10 @@
                     "review_score": 6,
                     "review_score_desc": "Mostly Positive",
                     "total_positive": 2632,
-                    "total_negative": 1077,
-                    "total_reviews": 3709
+                    "total_negative": 1079,
+                    "total_reviews": 3711
                 },
-                "total_matching": 6,
+                "total_matching": 7,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323580/header.jpg?t=1752500989",
@@ -50,14 +50,14 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 5349,
-                "final": 534,
-                "discount_percent": 90,
-                "initial_formatted": "R$ 53,49",
-                "final_formatted": "R$ 5,34"
+                "final": 5349,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 53,49"
             },
             "packages": [
-                51002,
-                291576
+                291576,
+                51002
             ],
             "package_groups": [
                 {
@@ -70,16 +70,6 @@
                     "is_recurring_subscription": "false",
                     "subs": [
                         {
-                            "packageid": 51002,
-                            "percent_savings_text": " -90%",
-                            "percent_savings": 0,
-                            "option_text": "Jotun: Valhalla Edition - <span class=\"discount_original_price\">R$ 53,49</span> R$ 5,34",
-                            "option_description": "",
-                            "can_get_free_license": "0",
-                            "is_free_license": false,
-                            "price_in_cents_with_discount": 534
-                        },
-                        {
                             "packageid": 291576,
                             "percent_savings_text": " ",
                             "percent_savings": 0,
@@ -88,6 +78,16 @@
                             "can_get_free_license": "0",
                             "is_free_license": false,
                             "price_in_cents_with_discount": 2899
+                        },
+                        {
+                            "packageid": 51002,
+                            "percent_savings_text": " ",
+                            "percent_savings": 0,
+                            "option_text": "Jotun: Valhalla Edition - R$ 53,49",
+                            "option_description": "",
+                            "can_get_free_license": "0",
+                            "is_free_license": false,
+                            "price_in_cents_with_discount": 5349
                         }
                     ]
                 }
@@ -214,7 +214,7 @@
                 }
             ],
             "recommendations": {
-                "total": 2222
+                "total": 2226
             },
             "achievements": {
                 "total": 36,
@@ -338,14 +338,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "15",
-                    "required_age": "15",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "steamspy_tags": [
@@ -365,11 +357,21 @@
                 "Fantasy",
                 "Vikings",
                 "Controller",
-                "Kickstarter",
-                "Story Rich",
                 "Boss Rush",
+                "Story Rich",
+                "Action-Adventure",
                 "Souls-like"
-            ]
+            ],
+            "epic_free_period": "06/12/2019 - 12/12/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 28.99,
+                "preco_regular_epoca": 28.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-12-03"
+            }
         }
     }
 }

@@ -23,11 +23,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 18656,
+                    "total_positive": 18667,
                     "total_negative": 867,
-                    "total_reviews": 19523
+                    "total_reviews": 19534
                 },
-                "total_matching": 81,
+                "total_matching": 42,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510/header.jpg?t=1744327639",
@@ -211,7 +211,7 @@
                 }
             ],
             "recommendations": {
-                "total": 29379
+                "total": 29416
             },
             "achievements": {
                 "total": 40,
@@ -335,14 +335,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "steamspy_tags": [
@@ -350,8 +342,8 @@
                 "Philosophical",
                 "First-Person",
                 "Sci-fi",
-                "Atmospheric",
                 "Story Rich",
+                "Atmospheric",
                 "Singleplayer",
                 "Great Soundtrack",
                 "Robots",
@@ -366,7 +358,9 @@
                 "Simulation",
                 "Science",
                 "Artificial Intelligence"
-            ]
+            ],
+            "epic_free_period": "29/12/2019 - 30/12/2019",
+            "steam_price_during_epic_free": null
         }
     }
 }

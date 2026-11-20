@@ -153,7 +153,7 @@
                 }
             ],
             "recommendations": {
-                "total": 795
+                "total": 798
             },
             "achievements": {
                 "total": 41,
@@ -270,14 +270,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Schimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa"
                 }
             },
             "reviews": {
@@ -289,7 +281,7 @@
                     "total_negative": 69,
                     "total_reviews": 423
                 },
-                "total_matching": 6,
+                "total_matching": 4,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -313,7 +305,17 @@
                 "Strategy",
                 "RPG",
                 "Cinematic"
-            ]
+            ],
+            "epic_free_period": "23/07/2026 - 30/07/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 85,
+                "preco_steam_epoca": 6.89,
+                "preco_regular_epoca": 45.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-07-14"
+            }
         }
     }
 }

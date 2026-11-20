@@ -25,8 +25,8 @@
                     "total_negative": 20,
                     "total_reviews": 162
                 },
-                "total_matching": 2,
-                "day_range_used": 30
+                "total_matching": 5,
+                "day_range_used": 90
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904400/header.jpg?t=1784798137",
             "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/904400/capsule_231x87.jpg?t=1784798137",
@@ -296,6 +296,14 @@
                 "crl": {
                     "rating": "16",
                     "descriptors": "Fear\r\nLanguage"
+                },
+                "steam_germany": {
+                    "rating_generated": "1",
+                    "rating": "0",
+                    "required_age": "0",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": ""
                 }
             },
             "steamspy_tags": [
@@ -319,7 +327,17 @@
                 "Cartoon",
                 "Indie",
                 "Strategy"
-            ]
+            ],
+            "epic_free_period": "20/08/2026 - 27/08/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 73.99,
+                "preco_regular_epoca": 73.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-07-09"
+            }
         }
     }
 }

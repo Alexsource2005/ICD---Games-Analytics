@@ -32,11 +32,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 23203,
+                    "total_positive": 23210,
                     "total_negative": 5291,
-                    "total_reviews": 28494
+                    "total_reviews": 28501
                 },
-                "total_matching": 38,
+                "total_matching": 21,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/364360/header.jpg?t=1780389642",
@@ -69,10 +69,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 25200,
-                "final": 25200,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 252,00"
+                "final": 6300,
+                "discount_percent": 75,
+                "initial_formatted": "R$ 252,00",
+                "final_formatted": "R$ 63,00"
             },
             "packages": [
                 109561
@@ -89,13 +89,13 @@
                     "subs": [
                         {
                             "packageid": 109561,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "Total War: WARHAMMER - R$ 252,00",
+                            "option_text": "Total War: WARHAMMER - <span class=\"discount_original_price\">R$ 252,00</span> R$ 63,00",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 25200
+                            "price_in_cents_with_discount": 6300
                         }
                     ]
                 }
@@ -276,7 +276,7 @@
                 }
             ],
             "recommendations": {
-                "total": 32673
+                "total": 32685
             },
             "achievements": {
                 "total": 185,
@@ -421,38 +421,32 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "15",
-                    "required_age": "15",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
-                "Strategy",
-                "Fantasy",
-                "RTS",
-                "War",
-                "Turn-Based Strategy",
-                "Games Workshop",
-                "Grand Strategy",
-                "Multiplayer",
-                "Tactical",
-                "Dark Fantasy",
-                "Action",
-                "Singleplayer",
-                "Turn-Based",
-                "Dwarf",
-                "Atmospheric",
-                "Co-op",
-                "Story Rich",
-                "Open World",
                 "RPG",
-                "Gore"
-            ]
+                "Strategy",
+                "Simulation",
+                "4X",
+                "Grand Strategy",
+                "Strategy RPG",
+                "RTS",
+                "Turn-Based Strategy",
+                "Real Time Tactics",
+                "Tactical RPG",
+                "Dwarves",
+                "Wargame",
+                "3D",
+                "Dark Fantasy",
+                "Demons",
+                "Fantasy",
+                "Magic",
+                "Lore-Rich",
+                "Supernatural",
+                "Tactical"
+            ],
+            "epic_free_period": "31/03/2022 - 07/04/2022",
+            "steam_price_during_epic_free": null
         }
     }
 }

@@ -40,10 +40,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 4899,
-                "final": 4899,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 48,99"
+                "final": 3429,
+                "discount_percent": 30,
+                "initial_formatted": "R$ 48,99",
+                "final_formatted": "R$ 34,29"
             },
             "packages": [
                 487376
@@ -60,13 +60,13 @@
                     "subs": [
                         {
                             "packageid": 487376,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -30%",
                             "percent_savings": 0,
-                            "option_text": "Doki Doki Literature Club Plus! - R$ 48,99",
+                            "option_text": "Doki Doki Literature Club Plus! - <span class=\"discount_original_price\">R$ 48,99</span> R$ 34,29",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 4899
+                            "price_in_cents_with_discount": 3429
                         }
                     ]
                 }
@@ -172,7 +172,7 @@
                 }
             ],
             "recommendations": {
-                "total": 30669
+                "total": 30781
             },
             "achievements": {
                 "total": 19,
@@ -291,14 +291,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nHoror\nPenggunaan bahasa"
                 }
             },
             "reviews": {
@@ -306,11 +298,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 12016,
-                    "total_negative": 331,
-                    "total_reviews": 12347
+                    "total_positive": 12073,
+                    "total_negative": 329,
+                    "total_reviews": 12402
                 },
-                "total_matching": 153,
+                "total_matching": 125,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -322,19 +314,29 @@
                 "Cute",
                 "Romance",
                 "Story Rich",
-                "Multiple Endings",
                 "Gore",
+                "Multiple Endings",
                 "Singleplayer",
                 "2D",
                 "Violent",
-                "Interactive Fiction",
                 "Text-Based",
+                "Interactive Fiction",
+                "Dialogue Heavy",
                 "Dark Humor",
-                "Conversation",
                 "Indie",
                 "Choose Your Own Adventure",
-                "Casual"
-            ]
+                "Hentai"
+            ],
+            "epic_free_period": "08/02/2024 - 15/02/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 48.99,
+                "preco_regular_epoca": 48.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-02-04"
+            }
         }
     }
 }

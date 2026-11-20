@@ -26,11 +26,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 14440,
-                    "total_negative": 1311,
-                    "total_reviews": 15751
+                    "total_positive": 14460,
+                    "total_negative": 1314,
+                    "total_reviews": 15774
                 },
-                "total_matching": 41,
+                "total_matching": 49,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285920/header.jpg?t=1777900156",
@@ -59,10 +59,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 4749,
-                "final": 4749,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 47,49"
+                "final": 1187,
+                "discount_percent": 75,
+                "initial_formatted": "R$ 47,49",
+                "final_formatted": "R$ 11,87"
             },
             "packages": [
                 64804,
@@ -80,23 +80,23 @@
                     "subs": [
                         {
                             "packageid": 64804,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "TerraTech - R$ 47,49",
+                            "option_text": "TerraTech - <span class=\"discount_original_price\">R$ 47,49</span> R$ 11,87",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 4749
+                            "price_in_cents_with_discount": 1187
                         },
                         {
                             "packageid": 64805,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "TerraTech Deluxe Edition - R$ 59,99",
+                            "option_text": "TerraTech Deluxe Edition - <span class=\"discount_original_price\">R$ 59,99</span> R$ 14,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 5999
+                            "price_in_cents_with_discount": 1499
                         }
                     ]
                 }
@@ -220,7 +220,7 @@
                 }
             ],
             "recommendations": {
-                "total": 20662
+                "total": 20713
             },
             "achievements": {
                 "total": 15,
@@ -333,14 +333,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -354,8 +346,8 @@
                 "Action",
                 "Survival",
                 "Adventure",
-                "Singleplayer",
                 "Exploration",
+                "Singleplayer",
                 "Strategy",
                 "Early Access",
                 "Indie",
@@ -364,7 +356,17 @@
                 "Online Co-Op",
                 "Third Person",
                 "PvP"
-            ]
+            ],
+            "epic_free_period": "21/12/2024 - 22/12/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 75,
+                "preco_steam_epoca": 11.87,
+                "preco_regular_epoca": 47.49,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-12-19"
+            }
         }
     }
 }

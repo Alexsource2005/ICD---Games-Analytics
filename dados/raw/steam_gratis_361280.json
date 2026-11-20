@@ -21,11 +21,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 6065,
-                    "total_negative": 508,
-                    "total_reviews": 6573
+                    "total_positive": 6077,
+                    "total_negative": 509,
+                    "total_reviews": 6586
                 },
-                "total_matching": 26,
+                "total_matching": 24,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361280/45687741740927b8d200227d6c44b1d43f8fcd9a/header.jpg?t=1775657683",
@@ -249,7 +249,7 @@
                 }
             ],
             "recommendations": {
-                "total": 13204
+                "total": 13229
             },
             "achievements": {
                 "total": 39,
@@ -361,14 +361,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Alkohol / Tabak"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "15",
-                    "required_age": "15",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -379,20 +371,30 @@
                 "Resource Management",
                 "Turn-Based Strategy",
                 "Multiplayer",
-                "Asynchronous Multiplayer",
-                "Singleplayer",
                 "Relaxing",
+                "Singleplayer",
+                "Asynchronous Multiplayer",
                 "2D",
                 "Capitalism",
                 "Economy",
-                "Turn-Based Tactics",
                 "Simulation",
+                "Turn-Based Tactics",
                 "Indie",
                 "Real Time Tactics",
                 "Historical",
                 "PvE",
                 "PvP"
-            ]
+            ],
+            "epic_free_period": "09/01/2025 - 16/01/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 41.99,
+                "preco_regular_epoca": 41.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-01-02"
+            }
         }
     }
 }

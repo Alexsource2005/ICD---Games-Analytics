@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 5169,
-                    "total_negative": 1169,
-                    "total_reviews": 6338
+                    "total_positive": 5175,
+                    "total_negative": 1174,
+                    "total_reviews": 6349
                 },
-                "total_matching": 54,
+                "total_matching": 36,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/header.jpg?t=1792420725",
@@ -59,10 +59,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 4199,
-                "final": 4199,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 41,99"
+                "final": 1595,
+                "discount_percent": 62,
+                "initial_formatted": "R$ 41,99",
+                "final_formatted": "R$ 15,95"
             },
             "packages": [
                 272933,
@@ -80,13 +80,13 @@
                     "subs": [
                         {
                             "packageid": 272933,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -62%",
                             "percent_savings": 0,
-                            "option_text": "We Were Here Together - R$ 41,99",
+                            "option_text": "We Were Here Together - <span class=\"discount_original_price\">R$ 41,99</span> R$ 15,95",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 4199
+                            "price_in_cents_with_discount": 1595
                         },
                         {
                             "packageid": 805672,
@@ -279,7 +279,7 @@
                 }
             ],
             "recommendations": {
-                "total": 14595
+                "total": 14613
             },
             "achievements": {
                 "total": 22,
@@ -397,26 +397,18 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
                 "Puzzle",
                 "Online Co-Op",
                 "Co-op Campaign",
-                "Story Rich",
                 "Escape Room",
+                "Story Rich",
                 "Co-op",
                 "Exploration",
-                "Adventure",
                 "Multiplayer",
+                "Adventure",
                 "Linear",
                 "Action-Adventure",
                 "Horror",
@@ -428,7 +420,17 @@
                 "Dark",
                 "Casual",
                 "Indie"
-            ]
+            ],
+            "epic_free_period": "26/12/2025 - 27/12/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 62,
+                "preco_steam_epoca": 15.95,
+                "preco_regular_epoca": 41.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-12-18"
+            }
         }
     }
 }

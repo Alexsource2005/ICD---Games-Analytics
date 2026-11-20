@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 442,
+                    "total_positive": 443,
                     "total_negative": 28,
-                    "total_reviews": 470
+                    "total_reviews": 471
                 },
-                "total_matching": 6,
+                "total_matching": 5,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1139280/49bce6f20990c90f221a5647a941e6647d812d78/header.jpg?t=1793376866",
@@ -53,10 +53,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 4699,
-                "final": 4699,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 46,99"
+                "final": 2349,
+                "discount_percent": 50,
+                "initial_formatted": "R$ 46,99",
+                "final_formatted": "R$ 23,49"
             },
             "packages": [
                 387595
@@ -73,13 +73,13 @@
                     "subs": [
                         {
                             "packageid": 387595,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -50%",
                             "percent_savings": 0,
-                            "option_text": "The Big Con - R$ 46,99",
+                            "option_text": "The Big Con - <span class=\"discount_original_price\">R$ 46,99</span> R$ 23,49",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 4699
+                            "price_in_cents_with_discount": 2349
                         }
                     ]
                 }
@@ -208,7 +208,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1412
+                "total": 1419
             },
             "achievements": {
                 "total": 51,
@@ -334,14 +334,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Schimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa"
                 }
             },
             "steamspy_tags": [
@@ -365,7 +357,17 @@
                 "Mystery",
                 "Action-Adventure",
                 "Cute"
-            ]
+            ],
+            "epic_free_period": "18/04/2024 - 25/04/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 75,
+                "preco_steam_epoca": 11.74,
+                "preco_regular_epoca": 46.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-04-11"
+            }
         }
     }
 }

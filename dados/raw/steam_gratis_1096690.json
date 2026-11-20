@@ -24,8 +24,8 @@
                     "total_negative": 9,
                     "total_reviews": 45
                 },
-                "total_matching": 1,
-                "day_range_used": 180
+                "total_matching": 45,
+                "day_range_used": 0
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096690/header.jpg?t=1792449919",
             "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096690/capsule_231x87.jpg?t=1792449919",
@@ -372,14 +372,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt\nAlkohol / Tabak"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "15",
-                    "required_age": "15",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nKekerasan\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -403,7 +395,9 @@
                 "4 Player Local",
                 "Multiplayer",
                 "Local Multiplayer"
-            ]
+            ],
+            "epic_free_period": "30/11/2023 - 07/12/2023",
+            "steam_price_during_epic_free": null
         }
     }
 }

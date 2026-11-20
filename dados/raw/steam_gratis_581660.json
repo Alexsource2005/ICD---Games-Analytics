@@ -41,10 +41,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 1699,
-                "final": 271,
-                "discount_percent": 84,
-                "initial_formatted": "R$ 16,99",
-                "final_formatted": "R$ 2,71"
+                "final": 1699,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 16,99"
             },
             "packages": [
                 149192
@@ -61,13 +61,13 @@
                     "subs": [
                         {
                             "packageid": 149192,
-                            "percent_savings_text": " -84%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Super Meat Boy Forever - <span class=\"discount_original_price\">R$ 16,99</span> R$ 2,71",
+                            "option_text": "Super Meat Boy Forever - R$ 16,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 271
+                            "price_in_cents_with_discount": 1699
                         }
                     ]
                 }
@@ -225,7 +225,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1931
+                "total": 1947
             },
             "achievements": {
                 "total": 36,
@@ -342,14 +342,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Derbe Sprache\nFantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa\nKekerasan"
                 }
             },
             "reviews": {
@@ -357,11 +349,11 @@
                     "num_reviews": 1,
                     "review_score": 5,
                     "review_score_desc": "Mixed",
-                    "total_positive": 481,
-                    "total_negative": 500,
-                    "total_reviews": 981
+                    "total_positive": 486,
+                    "total_negative": 502,
+                    "total_reviews": 988
                 },
-                "total_matching": 9,
+                "total_matching": 12,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -385,7 +377,17 @@
                 "War",
                 "Dark Comedy",
                 "Blood"
-            ]
+            ],
+            "epic_free_period": "22/02/2024 - 29/02/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 80,
+                "preco_steam_epoca": 7.59,
+                "preco_regular_epoca": 37.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-02-26"
+            }
         }
     }
 }

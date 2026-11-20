@@ -42,10 +42,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 7549,
-                "final": 7549,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 75,49"
+                "final": 1132,
+                "discount_percent": 85,
+                "initial_formatted": "R$ 75,49",
+                "final_formatted": "R$ 11,32"
             },
             "packages": [
                 171272
@@ -62,13 +62,13 @@
                     "subs": [
                         {
                             "packageid": 171272,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -85%",
                             "percent_savings": 0,
-                            "option_text": "Maneater - R$ 75,49",
+                            "option_text": "Maneater - <span class=\"discount_original_price\">R$ 75,49</span> R$ 11,32",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 7549
+                            "price_in_cents_with_discount": 1132
                         }
                     ]
                 }
@@ -225,7 +225,7 @@
                 }
             ],
             "recommendations": {
-                "total": 22316
+                "total": 22400
             },
             "achievements": {
                 "total": 44,
@@ -378,14 +378,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nDrogen\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nKekerasan\nPenggunaan bahasa"
                 }
             },
             "reviews": {
@@ -393,35 +385,45 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 10422,
-                    "total_negative": 1454,
-                    "total_reviews": 11876
+                    "total_positive": 10464,
+                    "total_negative": 1459,
+                    "total_reviews": 11923
                 },
-                "total_matching": 118,
+                "total_matching": 89,
                 "day_range_used": 30
             },
             "steamspy_tags": [
                 "Open World",
                 "Dark Humor",
-                "Nature",
                 "Violent",
-                "RPG",
                 "Underwater",
+                "Nature",
                 "Gore",
-                "Hack and Slash",
+                "RPG",
                 "Villain Protagonist",
                 "Singleplayer",
+                "Hack and Slash",
                 "Exploration",
-                "Action-Adventure",
                 "Third Person",
-                "Action RPG",
-                "Action",
                 "Female Protagonist",
-                "Narration",
+                "Action-Adventure",
+                "Action",
+                "Action RPG",
                 "Simulation",
                 "Atmospheric",
-                "Adventure"
-            ]
+                "Adventure",
+                "Satire"
+            ],
+            "epic_free_period": "09/06/2022 - 16/06/2022",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 75.49,
+                "preco_regular_epoca": 75.49,
+                "moeda": "BRL",
+                "data_registro_preco": "2022-02-03"
+            }
         }
     }
 }

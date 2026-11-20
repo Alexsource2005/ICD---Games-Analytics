@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 5,
                     "review_score_desc": "Mixed",
-                    "total_positive": 907,
+                    "total_positive": 908,
                     "total_negative": 403,
-                    "total_reviews": 1310
+                    "total_reviews": 1311
                 },
-                "total_matching": 2,
+                "total_matching": 3,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/369070/header.jpg?t=1738686763",
@@ -209,7 +209,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1701
+                "total": 1703
             },
             "achievements": {
                 "total": 30,
@@ -329,14 +329,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "BANNED",
-                    "required_age": "2147483647",
-                    "banned": "1",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nHoror\nPenggunaan bahasa"
                 }
             },
             "steamspy_tags": [
@@ -346,21 +338,23 @@
                 "Platformer",
                 "Indie",
                 "2D",
-                "Gothic",
                 "Difficult",
+                "Gothic",
                 "Great Soundtrack",
                 "Dark Fantasy",
                 "Singleplayer",
                 "Retro",
                 "Side Scroller",
                 "Hack and Slash",
-                "Horror",
                 "Souls-like",
+                "Horror",
                 "Violent",
                 "Demons",
                 "Metroidvania",
-                "Epic"
-            ]
+                "Controller"
+            ],
+            "epic_free_period": "06/10/2022 - 13/10/2022",
+            "steam_price_during_epic_free": null
         }
     }
 }

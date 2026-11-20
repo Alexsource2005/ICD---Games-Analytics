@@ -17,11 +17,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 1760,
+                    "total_positive": 1763,
                     "total_negative": 83,
-                    "total_reviews": 1843
+                    "total_reviews": 1846
                 },
-                "total_matching": 10,
+                "total_matching": 9,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097230/header.jpg?t=1791332253",
@@ -194,7 +194,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1902
+                "total": 1903
             },
             "achievements": {
                 "total": 23,
@@ -309,14 +309,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -340,7 +332,17 @@
                 "Combat",
                 "Singleplayer",
                 "Indie"
-            ]
+            ],
+            "epic_free_period": "05/03/2026 - 12/03/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 46.99,
+                "preco_regular_epoca": 46.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-02-24"
+            }
         }
     }
 }

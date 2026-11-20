@@ -38,10 +38,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 5999,
-                "final": 5999,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 59,99"
+                "final": 1979,
+                "discount_percent": 67,
+                "initial_formatted": "R$ 59,99",
+                "final_formatted": "R$ 19,79"
             },
             "packages": [
                 386509
@@ -58,13 +58,13 @@
                     "subs": [
                         {
                             "packageid": 386509,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -67%",
                             "percent_savings": 0,
-                            "option_text": "Bear and Breakfast - R$ 59,99",
+                            "option_text": "Bear and Breakfast - <span class=\"discount_original_price\">R$ 59,99</span> R$ 19,79",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 5999
+                            "price_in_cents_with_discount": 1979
                         }
                     ]
                 }
@@ -227,7 +227,7 @@
                 }
             ],
             "recommendations": {
-                "total": 4616
+                "total": 4624
             },
             "achievements": {
                 "total": 43,
@@ -344,14 +344,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Alkohol / Tabak\nDerbe Sprache\nFantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "15",
-                    "required_age": "15",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nPenggunaan bahasa\nKekerasan"
                 }
             },
             "reviews": {
@@ -359,11 +351,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 3611,
-                    "total_negative": 413,
-                    "total_reviews": 4024
+                    "total_positive": 3619,
+                    "total_negative": 414,
+                    "total_reviews": 4033
                 },
-                "total_matching": 13,
+                "total_matching": 15,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -387,7 +379,17 @@
                 "Resource Management",
                 "Building",
                 "Funny"
-            ]
+            ],
+            "epic_free_period": "03/10/2024 - 10/10/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 59.99,
+                "preco_regular_epoca": 59.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-09-27"
+            }
         }
     }
 }

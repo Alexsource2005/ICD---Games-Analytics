@@ -43,10 +43,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 3799,
-                "final": 3799,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 37,99"
+                "final": 949,
+                "discount_percent": 75,
+                "initial_formatted": "R$ 37,99",
+                "final_formatted": "R$ 9,49"
             },
             "packages": [
                 156571,
@@ -64,13 +64,13 @@
                     "subs": [
                         {
                             "packageid": 156571,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "Clone Drone in the Danger Zone - R$ 37,99",
+                            "option_text": "Clone Drone in the Danger Zone - <span class=\"discount_original_price\">R$ 37,99</span> R$ 9,49",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 3799
+                            "price_in_cents_with_discount": 949
                         },
                         {
                             "packageid": 554145,
@@ -306,10 +306,10 @@
                 }
             ],
             "recommendations": {
-                "total": 36407
+                "total": 36664
             },
             "achievements": {
-                "total": 69,
+                "total": 72,
                 "highlighted": [
                     {
                         "icon": "8ce1a446a61a26d664d07994742588b5093847ab.jpg",
@@ -421,14 +421,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan\nInteraksi Daring"
                 }
             },
             "reviews": {
@@ -436,11 +428,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 19149,
-                    "total_negative": 691,
-                    "total_reviews": 19840
+                    "total_positive": 19237,
+                    "total_negative": 696,
+                    "total_reviews": 19933
                 },
-                "total_matching": 100,
+                "total_matching": 140,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -450,21 +442,23 @@
                 "Swordplay",
                 "Multiplayer",
                 "Fighting",
+                "Co-op",
+                "Voxel",
                 "Indie",
                 "Funny",
-                "Voxel",
-                "Singleplayer",
-                "Co-op",
                 "Rogue-like",
+                "Singleplayer",
                 "Online Co-Op",
                 "Third Person",
                 "Pixel Graphics",
-                "Futuristic",
                 "Difficult",
+                "Futuristic",
                 "Comedy",
                 "Survival",
                 "Dark Humor"
-            ]
+            ],
+            "epic_free_period": "02/04/2026 - 09/04/2026",
+            "steam_price_during_epic_free": null
         }
     }
 }

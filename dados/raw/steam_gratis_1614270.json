@@ -178,7 +178,7 @@
                 }
             ],
             "recommendations": {
-                "total": 747
+                "total": 750
             },
             "achievements": {
                 "total": 14,
@@ -290,14 +290,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -309,7 +301,7 @@
                     "total_negative": 36,
                     "total_reviews": 421
                 },
-                "total_matching": 5,
+                "total_matching": 3,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -333,7 +325,17 @@
                 "Multiplayer",
                 "Puzzle-Platformer",
                 "Epic"
-            ]
+            ],
+            "epic_free_period": "01/09/2022 - 08/09/2022",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 57.99,
+                "preco_regular_epoca": 57.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2022-07-07"
+            }
         }
     }
 }

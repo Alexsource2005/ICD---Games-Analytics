@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 354,
-                    "total_negative": 23,
-                    "total_reviews": 377
+                    "total_positive": 357,
+                    "total_negative": 25,
+                    "total_reviews": 382
                 },
-                "total_matching": 2,
+                "total_matching": 6,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060870/header.jpg?t=1731368197",
@@ -53,10 +53,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 3299,
-                "final": 329,
-                "discount_percent": 90,
-                "initial_formatted": "R$ 32,99",
-                "final_formatted": "R$ 3,29"
+                "final": 3299,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 32,99"
             },
             "packages": [
                 847557
@@ -73,13 +73,13 @@
                     "subs": [
                         {
                             "packageid": 847557,
-                            "percent_savings_text": " -90%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Invincible Presents: Atom Eve - <span class=\"discount_original_price\">R$ 32,99</span> R$ 3,29",
+                            "option_text": "Invincible Presents: Atom Eve - R$ 32,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 329
+                            "price_in_cents_with_discount": 3299
                         }
                     ]
                 }
@@ -201,19 +201,10 @@
                     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2060870/629309/25a2b248e8d87e915029e579f3e11c731c101d61/1751070194/dash_h264.mpd?t=1699984828",
                     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2060870/629309/25a2b248e8d87e915029e579f3e11c731c101d61/1751070194/hls_264_master.m3u8?t=1699984828",
                     "highlight": true
-                },
-                {
-                    "id": 256980607,
-                    "name": "Atom Eve - Teaser Trailer",
-                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256980607/movie.293x165.jpg?t=1699981187",
-                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/2060870/626786/67fbf29b4259fd4e99d0f8240341e56f52eda481/1751070479/dash_av1.mpd?t=1699981187",
-                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/2060870/626786/67fbf29b4259fd4e99d0f8240341e56f52eda481/1751070479/dash_h264.mpd?t=1699981187",
-                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/2060870/626786/67fbf29b4259fd4e99d0f8240341e56f52eda481/1751070479/hls_264_master.m3u8?t=1699981187",
-                    "highlight": true
                 }
             ],
             "recommendations": {
-                "total": 555
+                "total": 562
             },
             "achievements": {
                 "total": 35,
@@ -333,14 +324,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nSexuelle Andeutungen\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penampilan Tokoh\nHoror\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -364,7 +347,17 @@
                 "Colorful",
                 "Turn-Based Tactics",
                 "Lore-Rich"
-            ]
+            ],
+            "epic_free_period": "21/03/2024 - 28/03/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 14.32,
+                "preco_regular_epoca": 28.65,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-03-14"
+            }
         }
     }
 }

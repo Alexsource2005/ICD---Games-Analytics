@@ -173,7 +173,7 @@
                 }
             ],
             "recommendations": {
-                "total": 4856
+                "total": 4869
             },
             "achievements": {
                 "total": 8,
@@ -278,14 +278,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -293,11 +285,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 3377,
-                    "total_negative": 272,
-                    "total_reviews": 3649
+                    "total_positive": 3382,
+                    "total_negative": 273,
+                    "total_reviews": 3655
                 },
-                "total_matching": 12,
+                "total_matching": 13,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -313,15 +305,25 @@
                 "Building",
                 "Atmospheric",
                 "Funny",
-                "Classic",
                 "Satire",
-                "Touch-Friendly",
+                "Classic",
                 "Surreal",
+                "Touch-Friendly",
                 "Difficult",
                 "Story Rich",
                 "Strategy",
                 "Family Friendly"
-            ]
+            ],
+            "epic_free_period": "02/05/2019 - 16/05/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 19.99,
+                "preco_regular_epoca": 19.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-02-11"
+            }
         }
     }
 }

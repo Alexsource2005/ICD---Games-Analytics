@@ -41,10 +41,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 11999,
-                "final": 11999,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 119,99"
+                "final": 2999,
+                "discount_percent": 75,
+                "initial_formatted": "R$ 119,99",
+                "final_formatted": "R$ 29,99"
             },
             "packages": [
                 27437
@@ -61,13 +61,13 @@
                     "subs": [
                         {
                             "packageid": 27437,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "Kerbal Space Program - R$ 119,99",
+                            "option_text": "Kerbal Space Program - <span class=\"discount_original_price\">R$ 119,99</span> R$ 29,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 11999
+                            "price_in_cents_with_discount": 2999
                         }
                     ]
                 }
@@ -190,6 +190,15 @@
                     "highlight": true
                 },
                 {
+                    "id": 256721667,
+                    "name": "CommNet Trailer (Multi)",
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256721667/movie.293x165.jpg?t=1530546338",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/220200/171274/41cc1286d2831ee14d2d2ad406cea1be4c816ec2/1750481509/dash_av1.mpd?t=1530546338",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/220200/171274/41cc1286d2831ee14d2d2ad406cea1be4c816ec2/1750481509/dash_h264.mpd?t=1530546338",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/220200/171274/41cc1286d2831ee14d2d2ad406cea1be4c816ec2/1750481509/hls_264_master.m3u8?t=1530546338",
+                    "highlight": true
+                },
+                {
                     "id": 256721668,
                     "name": "Away with Words (Multi)",
                     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256721668/movie.293x165.jpg?t=1530546348",
@@ -200,7 +209,7 @@
                 }
             ],
             "recommendations": {
-                "total": 121914
+                "total": 122252
             },
             "release_date": {
                 "coming_soon": false,
@@ -240,14 +249,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -255,11 +256,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 98121,
-                    "total_negative": 4178,
-                    "total_reviews": 102299
+                    "total_positive": 98381,
+                    "total_negative": 4185,
+                    "total_reviews": 102566
                 },
-                "total_matching": 651,
+                "total_matching": 525,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -271,19 +272,29 @@
                 "Space Sim",
                 "Building",
                 "Moddable",
-                "Indie",
                 "Education",
-                "Open World",
+                "Indie",
                 "Singleplayer",
+                "Open World",
                 "Exploration",
                 "Funny",
                 "Sci-fi",
                 "Difficult",
                 "Adventure",
-                "Replay Value",
                 "Strategy",
+                "Replay Value",
                 "Comedy"
-            ]
+            ],
+            "epic_free_period": "05/01/2023 - 12/01/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 75,
+                "preco_steam_epoca": 18.24,
+                "preco_regular_epoca": 72.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2022-12-23"
+            }
         }
     }
 }

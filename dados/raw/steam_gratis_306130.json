@@ -411,7 +411,7 @@
                 }
             ],
             "recommendations": {
-                "total": 134697
+                "total": 134835
             },
             "release_date": {
                 "coming_soon": false,
@@ -468,14 +468,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nAlkohol / Tabak\nSexuelle Andeutungen"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nPenampilan Tokoh\nKekerasan"
                 }
             },
             "reviews": {
@@ -483,11 +475,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 70815,
-                    "total_negative": 17367,
-                    "total_reviews": 88182
+                    "total_positive": 70886,
+                    "total_negative": 17378,
+                    "total_reviews": 88264
                 },
-                "total_matching": 229,
+                "total_matching": 185,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -506,12 +498,22 @@
                 "PvE",
                 "Lore-Rich",
                 "Story Rich",
-                "Choose Your Own Adventure",
                 "Class-Based",
+                "Choose Your Own Adventure",
                 "Magic",
                 "Action RPG",
                 "Atmospheric"
-            ]
+            ],
+            "epic_free_period": "20/07/2023 - 27/07/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 61.5,
+                "preco_regular_epoca": 61.5,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-07-13"
+            }
         }
     }
 }

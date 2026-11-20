@@ -19,11 +19,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 3658,
-                    "total_negative": 586,
-                    "total_reviews": 4244
+                    "total_positive": 3669,
+                    "total_negative": 587,
+                    "total_reviews": 4256
                 },
-                "total_matching": 41,
+                "total_matching": 34,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/558420/header.jpg?t=1793035114",
@@ -50,10 +50,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 3299,
-                "final": 329,
-                "discount_percent": 90,
-                "initial_formatted": "R$ 32,99",
-                "final_formatted": "R$ 3,29"
+                "final": 3299,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 32,99"
             },
             "packages": [
                 139773
@@ -70,13 +70,13 @@
                     "subs": [
                         {
                             "packageid": 139773,
-                            "percent_savings_text": " -90%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Stories Untold - <span class=\"discount_original_price\">R$ 32,99</span> R$ 3,29",
+                            "option_text": "Stories Untold - R$ 32,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 329
+                            "price_in_cents_with_discount": 3299
                         }
                     ]
                 }
@@ -166,7 +166,7 @@
                 }
             ],
             "recommendations": {
-                "total": 4408
+                "total": 4427
             },
             "achievements": {
                 "total": 13,
@@ -279,38 +279,40 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Schimpfwörte\nFantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa\nKekerasan"
                 }
             },
             "steamspy_tags": [
+                "Horror",
                 "Adventure",
                 "Text-Based",
-                "Horror",
-                "Indie",
                 "Atmospheric",
+                "Indie",
                 "Psychological Horror",
                 "Singleplayer",
                 "Point & Click",
                 "1980s",
                 "Retro",
                 "Thriller",
-                "Sci-fi",
                 "Story Rich",
+                "Sci-fi",
                 "Puzzle",
                 "Great Soundtrack",
                 "Mystery",
-                "Interactive Fiction",
                 "First-Person",
+                "Interactive Fiction",
                 "Walking Simulator",
-                "FMV"
-            ]
+                "Dark"
+            ],
+            "epic_free_period": "16/05/2019 - 30/05/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 19.99,
+                "preco_regular_epoca": 19.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-04-12"
+            }
         }
     }
 }

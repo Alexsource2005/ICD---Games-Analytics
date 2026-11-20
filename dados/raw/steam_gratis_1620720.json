@@ -20,12 +20,12 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 201,
+                    "total_positive": 202,
                     "total_negative": 14,
-                    "total_reviews": 215
+                    "total_reviews": 216
                 },
-                "total_matching": 7,
-                "day_range_used": 90
+                "total_matching": 1,
+                "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620720/header.jpg?t=1729500913",
             "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620720/capsule_231x87.jpg?t=1729500913",
@@ -187,7 +187,7 @@
                 }
             ],
             "recommendations": {
-                "total": 395
+                "total": 397
             },
             "release_date": {
                 "coming_soon": false,
@@ -216,14 +216,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt\nAlkohol / Tabak\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nRokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nPenggunaan bahasa"
                 }
             },
             "steamspy_tags": [
@@ -247,7 +239,17 @@
                 "Philosophical",
                 "Atmospheric",
                 "Emotional"
-            ]
+            ],
+            "epic_free_period": "21/09/2023 - 28/09/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 32.99,
+                "preco_regular_epoca": 32.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-09-18"
+            }
         }
     }
 }

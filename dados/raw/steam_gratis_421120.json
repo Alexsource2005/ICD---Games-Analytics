@@ -19,11 +19,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 2083,
+                    "total_positive": 2090,
                     "total_negative": 129,
-                    "total_reviews": 2212
+                    "total_reviews": 2219
                 },
-                "total_matching": 14,
+                "total_matching": 15,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/421120/253b95c0cb37a1b97d0073f09091395715e19775/header.jpg?t=1791501259",
@@ -46,10 +46,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 6999,
-                "final": 6999,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 69,99"
+                "final": 1399,
+                "discount_percent": 80,
+                "initial_formatted": "R$ 69,99",
+                "final_formatted": "R$ 13,99"
             },
             "packages": [
                 85849
@@ -66,13 +66,13 @@
                     "subs": [
                         {
                             "packageid": 85849,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Samorost 3 - R$ 69,99",
+                            "option_text": "Samorost 3 - <span class=\"discount_original_price\">R$ 69,99</span> R$ 13,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 6999
+                            "price_in_cents_with_discount": 1399
                         }
                     ]
                 }
@@ -191,7 +191,7 @@
                 }
             ],
             "recommendations": {
-                "total": 4416
+                "total": 4437
             },
             "achievements": {
                 "total": 30,
@@ -308,14 +308,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Fantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "steamspy_tags": [
@@ -332,14 +324,24 @@
                 "Funny",
                 "Cute",
                 "Fantasy",
-                "Family Friendly",
                 "Casual",
                 "Space",
-                "Mystery",
                 "Adventure",
+                "Mystery",
                 "Singleplayer",
-                "Retro"
-            ]
+                "Retro",
+                "Indie"
+            ],
+            "epic_free_period": "16/10/2025 - 23/10/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 59.99,
+                "preco_regular_epoca": 59.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-10-06"
+            }
         }
     }
 }

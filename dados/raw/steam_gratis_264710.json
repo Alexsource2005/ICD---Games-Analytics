@@ -263,7 +263,7 @@
                 }
             ],
             "recommendations": {
-                "total": 343782
+                "total": 344644
             },
             "achievements": {
                 "total": 17,
@@ -399,14 +399,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Schimpfwörte\nÄngstigende Inhalte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nPenggunaan bahasa\nKekerasan"
                 }
             },
             "reviews": {
@@ -414,35 +406,45 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 204013,
-                    "total_negative": 6461,
-                    "total_reviews": 210474
+                    "total_positive": 204352,
+                    "total_negative": 6471,
+                    "total_reviews": 210823
                 },
-                "total_matching": 915,
+                "total_matching": 836,
                 "day_range_used": 30
             },
             "steamspy_tags": [
                 "Open World Survival Craft",
                 "Survival",
                 "Horror",
-                "Open World",
                 "Underwater",
+                "Open World",
                 "Exploration",
                 "Crafting",
-                "Base-Building",
                 "Singleplayer",
+                "Base-Building",
                 "Adventure",
                 "First-Person",
-                "Sci-fi",
                 "Multiplayer",
-                "Sandbox",
+                "Sci-fi",
                 "Atmospheric",
                 "Aliens",
+                "Sandbox",
                 "Survival Horror",
                 "VR",
-                "Action",
-                "Indie"
-            ]
+                "Indie",
+                "Action"
+            ],
+            "epic_free_period": "12/12/2018 - 27/12/2018",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 25,
+                "preco_steam_epoca": 35.61,
+                "preco_regular_epoca": 47.49,
+                "moeda": "BRL",
+                "data_registro_preco": "2018-12-21"
+            }
         }
     }
 }

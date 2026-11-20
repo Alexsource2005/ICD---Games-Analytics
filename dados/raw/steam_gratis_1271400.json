@@ -305,14 +305,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nAlkohol / Tabak\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nHoror\nRokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya"
                 }
             },
             "reviews": {
@@ -324,7 +316,7 @@
                     "total_negative": 115,
                     "total_reviews": 1284
                 },
-                "total_matching": 4,
+                "total_matching": 1,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -348,7 +340,17 @@
                 "Point & Click",
                 "Conversation",
                 "Crime"
-            ]
+            ],
+            "epic_free_period": "26/01/2023 - 02/02/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 34.99,
+                "preco_regular_epoca": 34.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-01-05"
+            }
         }
     }
 }

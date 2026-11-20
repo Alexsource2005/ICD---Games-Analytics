@@ -389,14 +389,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "reviews": {
@@ -408,8 +400,8 @@
                     "total_negative": 0,
                     "total_reviews": 60
                 },
-                "total_matching": 1,
-                "day_range_used": 180
+                "total_matching": 60,
+                "day_range_used": 0
             },
             "steamspy_tags": [
                 "Platformer",
@@ -432,7 +424,17 @@
                 "Sci-fi",
                 "Action",
                 "Vehicular Combat"
-            ]
+            ],
+            "epic_free_period": "29/02/2024 - 07/03/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 10,
+                "preco_steam_epoca": 53.99,
+                "preco_regular_epoca": 59.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-03-07"
+            }
         }
     }
 }

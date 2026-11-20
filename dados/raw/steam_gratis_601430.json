@@ -17,11 +17,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 8749,
-                    "total_negative": 883,
-                    "total_reviews": 9632
+                    "total_positive": 8771,
+                    "total_negative": 887,
+                    "total_reviews": 9658
                 },
-                "total_matching": 49,
+                "total_matching": 46,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601430/header.jpg?t=1750783701",
@@ -259,21 +259,21 @@
                     "highlight": true
                 },
                 {
-                    "id": 256699489,
-                    "name": "Accolade Trailer",
-                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256699489/movie.293x165.jpg?t=1509056599",
-                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/601430/130498/c23f3a3566a72e48b721831ae188dc244745d674/1750560308/dash_av1.mpd?t=1509056599",
-                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/601430/130498/c23f3a3566a72e48b721831ae188dc244745d674/1750560308/dash_h264.mpd?t=1509056599",
-                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/601430/130498/c23f3a3566a72e48b721831ae188dc244745d674/1750560308/hls_264_master.m3u8?t=1509056599",
-                    "highlight": true
-                },
-                {
                     "id": 256697756,
                     "name": "Launch Trailer",
                     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256697756/movie.293x165.jpg?t=1507748891",
                     "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/601430/127415/cf7ad0248ba86fb3bd6de7a9ce0bd9f41bada37b/1750560302/dash_av1.mpd?t=1507748891",
                     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/601430/127415/cf7ad0248ba86fb3bd6de7a9ce0bd9f41bada37b/1750560302/dash_h264.mpd?t=1507748891",
                     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/601430/127415/cf7ad0248ba86fb3bd6de7a9ce0bd9f41bada37b/1750560302/hls_264_master.m3u8?t=1507748891",
+                    "highlight": false
+                },
+                {
+                    "id": 256690672,
+                    "name": "Survive Trailer",
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256690672/movie.293x165.jpg?t=1500482316",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/601430/114310/668b18264d650ee5e004aaafad12ae69f8bf3b75/1750560296/dash_av1.mpd?t=1500482316",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/601430/114310/668b18264d650ee5e004aaafad12ae69f8bf3b75/1750560296/dash_h264.mpd?t=1500482316",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/601430/114310/668b18264d650ee5e004aaafad12ae69f8bf3b75/1750560296/hls_264_master.m3u8?t=1500482316",
                     "highlight": false
                 },
                 {
@@ -296,7 +296,7 @@
                 }
             ],
             "recommendations": {
-                "total": 19914
+                "total": 19968
             },
             "achievements": {
                 "total": 51,
@@ -470,8 +470,8 @@
                 "Story Rich",
                 "Open World",
                 "Action",
-                "Adventure",
                 "Gore",
+                "Adventure",
                 "Singleplayer",
                 "Atmospheric",
                 "Third-Person Shooter",
@@ -484,7 +484,17 @@
                 "First-Person",
                 "Dark",
                 "Great Soundtrack"
-            ]
+            ],
+            "epic_free_period": "26/10/2023 - 02/11/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 85,
+                "preco_steam_epoca": 23.25,
+                "preco_regular_epoca": 155,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-10-26"
+            }
         }
     }
 }

@@ -33,10 +33,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 7299,
-                "final": 7299,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 72,99"
+                "final": 1824,
+                "discount_percent": 75,
+                "initial_formatted": "R$ 72,99",
+                "final_formatted": "R$ 18,24"
             },
             "packages": [
                 88364
@@ -53,13 +53,13 @@
                     "subs": [
                         {
                             "packageid": 88364,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "The Witness - R$ 72,99",
+                            "option_text": "The Witness - <span class=\"discount_original_price\">R$ 72,99</span> R$ 18,24",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 7299
+                            "price_in_cents_with_discount": 1824
                         }
                     ]
                 }
@@ -170,7 +170,7 @@
                 }
             ],
             "recommendations": {
-                "total": 17462
+                "total": 17538
             },
             "achievements": {
                 "total": 2,
@@ -230,14 +230,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -245,11 +237,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 9715,
-                    "total_negative": 2205,
-                    "total_reviews": 11920
+                    "total_positive": 9752,
+                    "total_negative": 2210,
+                    "total_reviews": 11962
                 },
-                "total_matching": 103,
+                "total_matching": 80,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -271,9 +263,11 @@
                 "Surreal",
                 "Casual",
                 "Great Soundtrack",
-                "Story Rich",
-                "Beautiful"
-            ]
+                "Beautiful",
+                "Story Rich"
+            ],
+            "epic_free_period": "04/04/2019 - 18/04/2019",
+            "steam_price_during_epic_free": null
         }
     }
 }

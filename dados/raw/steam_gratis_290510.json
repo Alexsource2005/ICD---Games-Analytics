@@ -325,14 +325,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -340,11 +332,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 719,
-                    "total_negative": 72,
-                    "total_reviews": 791
+                    "total_positive": 722,
+                    "total_negative": 71,
+                    "total_reviews": 793
                 },
-                "total_matching": 3,
+                "total_matching": 2,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -356,8 +348,11 @@
                 "Colorful",
                 "Point & Click",
                 "Great Soundtrack",
-                "Singleplayer"
-            ]
+                "Singleplayer",
+                "Short"
+            ],
+            "epic_free_period": "08/08/2019 - 15/08/2019",
+            "steam_price_during_epic_free": null
         }
     }
 }

@@ -17,9 +17,9 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 2652,
+                    "total_positive": 2663,
                     "total_negative": 141,
-                    "total_reviews": 2793
+                    "total_reviews": 2804
                 },
                 "total_matching": 17,
                 "day_range_used": 30
@@ -198,7 +198,7 @@
                 }
             ],
             "recommendations": {
-                "total": 3757
+                "total": 3769
             },
             "achievements": {
                 "total": 23,
@@ -318,38 +318,40 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "steamspy_tags": [
                 "Violent",
+                "Gore",
                 "Indie",
                 "Top-Down",
-                "Gore",
                 "Action",
                 "Fast-Paced",
                 "Singleplayer",
-                "Difficult",
                 "Stylized",
+                "Difficult",
                 "Beat 'em up",
                 "Music",
-                "Blood",
-                "Arcade",
                 "2D",
+                "Arcade",
                 "Top-Down Shooter",
                 "Music-Based Procedural Generation",
                 "Atmospheric",
                 "Casual",
+                "Soundtrack",
                 "Surreal",
-                "Soundtrack"
-            ]
+                "Great Soundtrack"
+            ],
+            "epic_free_period": "23/12/2019 - 24/12/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 13.99,
+                "preco_regular_epoca": 27.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-12-19"
+            }
         }
     }
 }

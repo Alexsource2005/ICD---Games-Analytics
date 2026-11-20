@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 1183,
+                    "total_positive": 1193,
                     "total_negative": 71,
-                    "total_reviews": 1254
+                    "total_reviews": 1264
                 },
-                "total_matching": 18,
+                "total_matching": 14,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1425350/header.jpg?t=1763652620",
@@ -242,7 +242,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1053
+                "total": 1058
             },
             "achievements": {
                 "total": 36,
@@ -357,14 +357,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "steamspy_tags": [
@@ -388,7 +380,17 @@
                 "Logic",
                 "Investigation",
                 "Adventure"
-            ]
+            ],
+            "epic_free_period": "05/02/2026 - 12/02/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 40,
+                "preco_steam_epoca": 38.97,
+                "preco_regular_epoca": 64.95,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-02-08"
+            }
         }
     }
 }

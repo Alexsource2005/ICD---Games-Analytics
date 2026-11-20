@@ -287,7 +287,7 @@
                 }
             ],
             "recommendations": {
-                "total": 69921
+                "total": 70074
             },
             "achievements": {
                 "total": 45,
@@ -417,6 +417,14 @@
                 },
                 "cero": {
                     "rating": "a"
+                },
+                "steam_germany": {
+                    "rating_generated": "1",
+                    "rating": "0",
+                    "required_age": "0",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -424,11 +432,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 30457,
-                    "total_negative": 2470,
-                    "total_reviews": 32927
+                    "total_positive": 30505,
+                    "total_negative": 2475,
+                    "total_reviews": 32980
                 },
-                "total_matching": 122,
+                "total_matching": 112,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -446,13 +454,23 @@
                 "Open World",
                 "Online Co-Op",
                 "Family Friendly",
+                "Nature",
                 "Immersive Sim",
                 "Character Customization",
-                "Nature",
                 "Horses",
                 "Third Person",
-                "America"
-            ]
+                "Singleplayer"
+            ],
+            "epic_free_period": "23/05/2024 - 30/05/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 119,
+                "preco_regular_epoca": 119,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-05-08"
+            }
         }
     }
 }

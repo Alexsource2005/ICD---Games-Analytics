@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 4282,
-                    "total_negative": 474,
-                    "total_reviews": 4756
+                    "total_positive": 4287,
+                    "total_negative": 477,
+                    "total_reviews": 4764
                 },
-                "total_matching": 18,
+                "total_matching": 19,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/332200/header.jpg?t=1645563574",
@@ -50,10 +50,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 3699,
-                "final": 924,
-                "discount_percent": 75,
-                "initial_formatted": "R$ 36,99",
-                "final_formatted": "R$ 9,24"
+                "final": 3699,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 36,99"
             },
             "packages": [
                 54210,
@@ -71,23 +71,23 @@
                     "subs": [
                         {
                             "packageid": 54210,
-                            "percent_savings_text": " -75%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Axiom Verge - <span class=\"discount_original_price\">R$ 36,99</span> R$ 9,24",
+                            "option_text": "Axiom Verge - R$ 36,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 924
+                            "price_in_cents_with_discount": 3699
                         },
                         {
                             "packageid": 70162,
-                            "percent_savings_text": " -75%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Axiom Verge + Soundtrack - <span class=\"discount_original_price\">R$ 45,99</span> R$ 11,49",
+                            "option_text": "Axiom Verge + Soundtrack - R$ 45,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 1149
+                            "price_in_cents_with_discount": 4599
                         }
                     ]
                 }
@@ -237,7 +237,7 @@
                 }
             ],
             "recommendations": {
-                "total": 5877
+                "total": 5889
             },
             "achievements": {
                 "total": 29,
@@ -358,14 +358,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -373,8 +365,8 @@
                 "Indie",
                 "Pixel Graphics",
                 "Platformer",
-                "Action",
                 "Great Soundtrack",
+                "Action",
                 "2D",
                 "Sci-fi",
                 "Adventure",
@@ -389,7 +381,17 @@
                 "Shooter",
                 "Horror",
                 "Story Rich"
-            ]
+            ],
+            "epic_free_period": "07/02/2019 - 21/02/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 10,
+                "preco_steam_epoca": 33.29,
+                "preco_regular_epoca": 36.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-02-04"
+            }
         }
     }
 }

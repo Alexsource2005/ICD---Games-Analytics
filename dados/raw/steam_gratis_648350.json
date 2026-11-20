@@ -234,7 +234,7 @@
                 }
             ],
             "recommendations": {
-                "total": 48362
+                "total": 48365
             },
             "achievements": {
                 "total": 73,
@@ -346,6 +346,22 @@
                 },
                 "usk": {
                     "rating": "12"
+                },
+                "dejus": {
+                    "rating_generated": "1",
+                    "rating": "l",
+                    "required_age": "0",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": ""
+                },
+                "steam_germany": {
+                    "rating_generated": "1",
+                    "rating": "0",
+                    "required_age": "0",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -353,11 +369,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 23058,
-                    "total_negative": 3523,
-                    "total_reviews": 26581
+                    "total_positive": 23056,
+                    "total_negative": 3524,
+                    "total_reviews": 26580
                 },
-                "total_matching": 25,
+                "total_matching": 20,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -369,8 +385,8 @@
                 "Sandbox",
                 "Singleplayer",
                 "City Builder",
-                "Sci-fi",
                 "Economy",
+                "Sci-fi",
                 "Resource Management",
                 "Open World",
                 "Atmospheric",
@@ -381,7 +397,17 @@
                 "Survival",
                 "Casual",
                 "Adventure"
-            ]
+            ],
+            "epic_free_period": "31/12/2020 - 07/01/2020",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 90,
+                "preco_steam_epoca": 7.99,
+                "preco_regular_epoca": 79.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2020-12-14"
+            }
         }
     }
 }

@@ -17,11 +17,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 1392,
-                    "total_negative": 304,
-                    "total_reviews": 1696
+                    "total_positive": 1395,
+                    "total_negative": 307,
+                    "total_reviews": 1702
                 },
-                "total_matching": 3,
+                "total_matching": 7,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049320/header.jpg?t=1698777577",
@@ -45,10 +45,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 5799,
-                "final": 5799,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 57,99"
+                "final": 2029,
+                "discount_percent": 65,
+                "initial_formatted": "R$ 57,99",
+                "final_formatted": "R$ 20,29"
             },
             "packages": [
                 349980
@@ -65,13 +65,13 @@
                     "subs": [
                         {
                             "packageid": 349980,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -65%",
                             "percent_savings": 0,
-                            "option_text": "River City Girls - R$ 57,99",
+                            "option_text": "River City Girls - <span class=\"discount_original_price\">R$ 57,99</span> R$ 20,29",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 5799
+                            "price_in_cents_with_discount": 2029
                         }
                     ]
                 }
@@ -225,7 +225,7 @@
                 }
             ],
             "recommendations": {
-                "total": 2971
+                "total": 2976
             },
             "achievements": {
                 "total": 29,
@@ -360,14 +360,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Sexuelle Andeutungen\nGewalt\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penampilan Tokoh\nPenggunaan bahasa\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -391,7 +383,17 @@
                 "RPG",
                 "Indie",
                 "Nudity"
-            ]
+            ],
+            "epic_free_period": "10/04/2025 - 17/04/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 28.99,
+                "preco_regular_epoca": 57.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-04-14"
+            }
         }
     }
 }

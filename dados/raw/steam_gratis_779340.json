@@ -30,11 +30,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 19600,
-                    "total_negative": 3696,
-                    "total_reviews": 23296
+                    "total_positive": 19627,
+                    "total_negative": 3698,
+                    "total_reviews": 23325
                 },
-                "total_matching": 93,
+                "total_matching": 63,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/779340/header.jpg?t=1780332718",
@@ -68,10 +68,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 14590,
-                "final": 14590,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 145,90"
+                "final": 4377,
+                "discount_percent": 70,
+                "initial_formatted": "R$ 145,90",
+                "final_formatted": "R$ 43,77"
             },
             "packages": [
                 300010
@@ -88,13 +88,13 @@
                     "subs": [
                         {
                             "packageid": 300010,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -70%",
                             "percent_savings": 0,
-                            "option_text": "Total War: THREE KINGDOMS - R$ 145,90",
+                            "option_text": "Total War: THREE KINGDOMS - <span class=\"discount_original_price\">R$ 145,90</span> R$ 43,77",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 14590
+                            "price_in_cents_with_discount": 4377
                         }
                     ]
                 }
@@ -274,7 +274,7 @@
                 }
             ],
             "recommendations": {
-                "total": 72682
+                "total": 72765
             },
             "achievements": {
                 "total": 99,
@@ -420,14 +420,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nAlkohol / Tabak"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nRokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -451,7 +443,9 @@
                 "Violent",
                 "Fantasy",
                 "Destruction"
-            ]
+            ],
+            "epic_free_period": "01/01/2026 - 08/01/2026",
+            "steam_price_during_epic_free": null
         }
     }
 }

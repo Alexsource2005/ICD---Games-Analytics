@@ -50,10 +50,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 7399,
-                "final": 2589,
-                "discount_percent": 65,
-                "initial_formatted": "R$ 73,99",
-                "final_formatted": "R$ 25,89"
+                "final": 7399,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 73,99"
             },
             "packages": [
                 546106
@@ -70,13 +70,13 @@
                     "subs": [
                         {
                             "packageid": 546106,
-                            "percent_savings_text": " -65%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "GigaBash - <span class=\"discount_original_price\">R$ 73,99</span> R$ 25,89",
+                            "option_text": "GigaBash - R$ 73,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 2589
+                            "price_in_cents_with_discount": 7399
                         }
                     ]
                 }
@@ -311,7 +311,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1978
+                "total": 1991
             },
             "achievements": {
                 "total": 35,
@@ -426,14 +426,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "reviews": {
@@ -441,11 +433,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 1419,
-                    "total_negative": 83,
-                    "total_reviews": 1502
+                    "total_positive": 1434,
+                    "total_negative": 84,
+                    "total_reviews": 1518
                 },
-                "total_matching": 15,
+                "total_matching": 22,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -469,7 +461,17 @@
                 "Arcade",
                 "Minigames",
                 "Battle Royale"
-            ]
+            ],
+            "epic_free_period": "07/12/2023 - 13/12/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 73.99,
+                "preco_regular_epoca": 73.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-11-28"
+            }
         }
     }
 }

@@ -24,11 +24,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 36796,
-                    "total_negative": 1449,
-                    "total_reviews": 38245
+                    "total_positive": 36998,
+                    "total_negative": 1456,
+                    "total_reviews": 38454
                 },
-                "total_matching": 385,
+                "total_matching": 389,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
@@ -54,10 +54,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 8999,
-                "final": 3599,
-                "discount_percent": 60,
-                "initial_formatted": "R$ 89,99",
-                "final_formatted": "R$ 35,99"
+                "final": 8999,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 89,99"
             },
             "packages": [
                 824636,
@@ -76,13 +76,13 @@
                     "subs": [
                         {
                             "packageid": 824636,
-                            "percent_savings_text": " -60%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "DREDGE - <span class=\"discount_original_price\">R$ 89,99</span> R$ 35,99",
+                            "option_text": "DREDGE - R$ 89,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 3599
+                            "price_in_cents_with_discount": 8999
                         },
                         {
                             "packageid": 1114568,
@@ -287,7 +287,7 @@
                 }
             ],
             "recommendations": {
-                "total": 48399
+                "total": 48706
             },
             "achievements": {
                 "total": 60,
@@ -405,38 +405,40 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Alkohol / Tabak\nÄngstigende Inhalte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nHoror"
                 }
             },
             "steamspy_tags": [
                 "Exploration",
                 "Fishing",
                 "Lovecraftian",
-                "Adventure",
                 "Open World",
-                "Mystery",
+                "Adventure",
                 "Inventory Management",
+                "Mystery",
                 "Atmospheric",
                 "Psychological Horror",
+                "Singleplayer",
                 "Horror",
                 "RPG",
                 "Simulation",
-                "Singleplayer",
                 "Stylized",
                 "Survival Horror",
-                "Psychological",
-                "Story Rich",
                 "Indie",
+                "Story Rich",
                 "Sailing",
+                "Psychological",
                 "3D"
-            ]
+            ],
+            "epic_free_period": "24/12/2024 - 25/12/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 44.99,
+                "preco_regular_epoca": 89.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-12-05"
+            }
         }
     }
 }

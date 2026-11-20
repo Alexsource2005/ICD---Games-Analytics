@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 454,
+                    "total_positive": 457,
                     "total_negative": 13,
-                    "total_reviews": 467
+                    "total_reviews": 470
                 },
-                "total_matching": 13,
+                "total_matching": 6,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2526310/5ac77fa5a0ae808cda04e176a1de28d7fbc48a12/header.jpg?t=1793028382",
@@ -219,7 +219,7 @@
                 }
             ],
             "recommendations": {
-                "total": 831
+                "total": 841
             },
             "achievements": {
                 "total": 30,
@@ -345,14 +345,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -376,7 +368,17 @@
                 "Stylized",
                 "Emotional",
                 "Mystery"
-            ]
+            ],
+            "epic_free_period": "08/10/2026 - 08/10/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 30,
+                "preco_steam_epoca": 23.09,
+                "preco_regular_epoca": 32.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-10-01"
+            }
         }
     }
 }

@@ -30,11 +30,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 21391,
-                    "total_negative": 2260,
-                    "total_reviews": 23651
+                    "total_positive": 21429,
+                    "total_negative": 2263,
+                    "total_reviews": 23692
                 },
-                "total_matching": 72,
+                "total_matching": 82,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
@@ -237,7 +237,7 @@
                 }
             ],
             "recommendations": {
-                "total": 39842
+                "total": 39902
             },
             "achievements": {
                 "total": 54,
@@ -378,38 +378,40 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nHoror"
                 }
             },
             "steamspy_tags": [
                 "Dinosaurs",
                 "Building",
-                "Simulation",
                 "Management",
+                "Simulation",
                 "Sandbox",
-                "Strategy",
                 "Singleplayer",
+                "Strategy",
                 "City Builder",
                 "Economy",
                 "Resource Management",
-                "Sci-fi",
                 "Open World",
+                "Sci-fi",
+                "Multiplayer",
                 "Violent",
                 "Atmospheric",
-                "Sequel",
                 "Action",
-                "Multiplayer",
-                "Base-Building",
+                "Sequel",
                 "Survival",
+                "Base-Building",
                 "Casual"
-            ]
+            ],
+            "epic_free_period": "20/03/2025 - 27/03/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 70,
+                "preco_steam_epoca": 32.99,
+                "preco_regular_epoca": 109.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-03-13"
+            }
         }
     }
 }

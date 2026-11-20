@@ -43,10 +43,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 10799,
-                "final": 10799,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 107,99"
+                "final": 2159,
+                "discount_percent": 80,
+                "initial_formatted": "R$ 107,99",
+                "final_formatted": "R$ 21,59"
             },
             "packages": [
                 505018,
@@ -64,23 +64,23 @@
                     "subs": [
                         {
                             "packageid": 505018,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Surviving the Aftermath - R$ 107,99",
+                            "option_text": "Surviving the Aftermath - <span class=\"discount_original_price\">R$ 107,99</span> R$ 21,59",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 10799
+                            "price_in_cents_with_discount": 2159
                         },
                         {
                             "packageid": 462503,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Surviving the Aftermath Ultimate Colony Edition - R$ 197,99",
+                            "option_text": "Surviving the Aftermath Ultimate Colony Edition - <span class=\"discount_original_price\">R$ 197,99</span> R$ 39,59",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 19799
+                            "price_in_cents_with_discount": 3959
                         }
                     ]
                 }
@@ -204,7 +204,7 @@
                 }
             ],
             "recommendations": {
-                "total": 3211
+                "total": 3221
             },
             "achievements": {
                 "total": 74,
@@ -332,14 +332,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Fantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "reviews": {
@@ -347,9 +339,9 @@
                     "num_reviews": 1,
                     "review_score": 5,
                     "review_score_desc": "Mixed",
-                    "total_positive": 1837,
-                    "total_negative": 791,
-                    "total_reviews": 2628
+                    "total_positive": 1840,
+                    "total_negative": 795,
+                    "total_reviews": 2635
                 },
                 "total_matching": 12,
                 "day_range_used": 30
@@ -375,7 +367,17 @@
                 "Early Access",
                 "Multiplayer",
                 "Resource Management"
-            ]
+            ],
+            "epic_free_period": "16/11/2023 - 23/11/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 30,
+                "preco_steam_epoca": 40.59,
+                "preco_regular_epoca": 57.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-11-21"
+            }
         }
     }
 }

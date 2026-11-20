@@ -24,11 +24,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 53094,
-                    "total_negative": 9082,
-                    "total_reviews": 62176
+                    "total_positive": 53172,
+                    "total_negative": 9087,
+                    "total_reviews": 62259
                 },
-                "total_matching": 227,
+                "total_matching": 184,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016",
@@ -257,7 +257,7 @@
                 }
             ],
             "recommendations": {
-                "total": 80481
+                "total": 80625
             },
             "achievements": {
                 "total": 88,
@@ -396,27 +396,37 @@
                 }
             },
             "steamspy_tags": [
-                "Isometric",
+                "Strategy",
                 "Turn-Based Combat",
-                "Post-apocalyptic",
+                "Tactical",
+                "Character Customization",
+                "RPG",
                 "Turn-Based Tactics",
+                "Singleplayer",
+                "Sci-fi",
+                "War",
                 "Military",
                 "PvE",
-                "Top-Down",
-                "Turn-Based",
-                "Sci-fi",
-                "Character Customization",
-                "Logic",
-                "War",
-                "Turn-Based Strategy",
-                "RPG",
-                "Grid-Based Movement",
-                "Alternate History",
-                "Tactical",
+                "Isometric",
                 "Perma Death",
-                "Action",
-                "Singleplayer"
-            ]
+                "Post-apocalyptic",
+                "Turn-Based Strategy",
+                "Turn-Based",
+                "Alternate History",
+                "Grid-Based Movement",
+                "Top-Down",
+                "Logic"
+            ],
+            "epic_free_period": "14/04/2022 - 21/04/2022",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 90,
+                "preco_steam_epoca": 9.99,
+                "preco_regular_epoca": 99.9,
+                "moeda": "BRL",
+                "data_registro_preco": "2022-03-03"
+            }
         }
     }
 }

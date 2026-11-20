@@ -201,7 +201,7 @@
                 }
             ],
             "recommendations": {
-                "total": 40350
+                "total": 40365
             },
             "achievements": {
                 "total": 10,
@@ -318,14 +318,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Derbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa"
                 }
             },
             "reviews": {
@@ -333,21 +325,20 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 29767,
-                    "total_negative": 2485,
-                    "total_reviews": 32252
+                    "total_positive": 29768,
+                    "total_negative": 2488,
+                    "total_reviews": 32256
                 },
-                "total_matching": 41,
+                "total_matching": 36,
                 "day_range_used": 30
             },
             "steamspy_tags": [
                 "Comedy",
-                "Narration",
                 "Indie",
                 "Walking Simulator",
                 "First-Person",
-                "Funny",
                 "Psychological",
+                "Funny",
                 "Satire",
                 "Dynamic Narration",
                 "Adventure",
@@ -360,8 +351,19 @@
                 "Surreal",
                 "Atmospheric",
                 "Puzzle",
-                "Casual"
-            ]
+                "Casual",
+                "Psychological Horror"
+            ],
+            "epic_free_period": "19/03/2020 - 26/03/2020",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 24.99,
+                "preco_regular_epoca": 24.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2020-01-27"
+            }
         }
     }
 }

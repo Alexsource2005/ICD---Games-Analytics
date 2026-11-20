@@ -17,9 +17,9 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 11131,
-                    "total_negative": 999,
-                    "total_reviews": 12130
+                    "total_positive": 11136,
+                    "total_negative": 1001,
+                    "total_reviews": 12137
                 },
                 "total_matching": 19,
                 "day_range_used": 30
@@ -219,7 +219,7 @@
                 }
             ],
             "recommendations": {
-                "total": 15911
+                "total": 15928
             },
             "achievements": {
                 "total": 29,
@@ -336,18 +336,9 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "steamspy_tags": [
-                "Roguevania",
                 "Platformer",
                 "Rogue-like",
                 "Indie",
@@ -362,12 +353,23 @@
                 "Side Scroller",
                 "Fantasy",
                 "Controller",
+                "Arcade",
                 "Addictive",
-                "Adventure",
                 "Medieval",
+                "Adventure",
                 "Exploration",
-                "Arcade"
-            ]
+                "Difficult"
+            ],
+            "epic_free_period": "07/04/2022 - 14/04/2022",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 80,
+                "preco_steam_epoca": 5.59,
+                "preco_regular_epoca": 27.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2022-03-11"
+            }
         }
     }
 }

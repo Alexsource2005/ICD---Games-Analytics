@@ -33,11 +33,11 @@
                     "num_reviews": 1,
                     "review_score": 6,
                     "review_score_desc": "Mostly Positive",
-                    "total_positive": 2122,
-                    "total_negative": 572,
-                    "total_reviews": 2694
+                    "total_positive": 2123,
+                    "total_negative": 570,
+                    "total_reviews": 2693
                 },
-                "total_matching": 6,
+                "total_matching": 2,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/953880/header.jpg?t=1788455874",
@@ -302,7 +302,7 @@
                 }
             ],
             "recommendations": {
-                "total": 3113
+                "total": 3115
             },
             "achievements": {
                 "total": 17,
@@ -417,14 +417,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nAlkohol / Tabak"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nKekerasan\nInteraksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -448,7 +440,17 @@
                 "Robots",
                 "Conspiracy",
                 "Party"
-            ]
+            ],
+            "epic_free_period": "12/01/2023 - 19/01/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 41,
+                "preco_regular_epoca": 41,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-01-05"
+            }
         }
     }
 }

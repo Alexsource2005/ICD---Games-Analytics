@@ -24,11 +24,11 @@
                     "num_reviews": 1,
                     "review_score": 5,
                     "review_score_desc": "Mixed",
-                    "total_positive": 3325,
-                    "total_negative": 1524,
-                    "total_reviews": 4849
+                    "total_positive": 3330,
+                    "total_negative": 1523,
+                    "total_reviews": 4853
                 },
-                "total_matching": 11,
+                "total_matching": 8,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/800270/header.jpg?t=1769091240",
@@ -53,10 +53,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 5999,
-                "final": 1799,
-                "discount_percent": 70,
-                "initial_formatted": "R$ 59,99",
-                "final_formatted": "R$ 17,99"
+                "final": 5999,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 59,99"
             },
             "packages": [
                 243357
@@ -73,13 +73,13 @@
                     "subs": [
                         {
                             "packageid": 243357,
-                            "percent_savings_text": " -70%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Terraforming Mars - <span class=\"discount_original_price\">R$ 59,99</span> R$ 17,99",
+                            "option_text": "Terraforming Mars - R$ 59,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 1799
+                            "price_in_cents_with_discount": 5999
                         }
                     ]
                 }
@@ -181,7 +181,7 @@
                 }
             ],
             "recommendations": {
-                "total": 5220
+                "total": 5226
             },
             "achievements": {
                 "total": 40,
@@ -296,14 +296,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "3",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Interaksi Daring"
                 }
             },
             "steamspy_tags": [
@@ -327,7 +319,17 @@
                 "Grand Strategy",
                 "2.5D",
                 "Beautiful"
-            ]
+            ],
+            "epic_free_period": "05/05/2022 - 12/05/2022",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 18.99,
+                "preco_regular_epoca": 37.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2022-05-11"
+            }
         }
     }
 }

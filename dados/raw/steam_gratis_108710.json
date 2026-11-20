@@ -21,11 +21,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 20143,
-                    "total_negative": 2612,
-                    "total_reviews": 22755
+                    "total_positive": 20239,
+                    "total_negative": 2623,
+                    "total_reviews": 22862
                 },
-                "total_matching": 318,
+                "total_matching": 231,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
@@ -199,7 +199,7 @@
                 }
             ],
             "recommendations": {
-                "total": 46641
+                "total": 46851
             },
             "achievements": {
                 "total": 67,
@@ -318,22 +318,14 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Horror\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan\nPenggunaan bahasa"
                 }
             },
             "steamspy_tags": [
                 "Action",
                 "Horror",
+                "Story Rich",
                 "Third Person",
                 "Adventure",
-                "Story Rich",
                 "Thriller",
                 "Atmospheric",
                 "Singleplayer",
@@ -342,14 +334,24 @@
                 "Mystery",
                 "Episodic",
                 "Third-Person Shooter",
-                "Dark",
                 "Supernatural",
+                "Dark",
                 "Cinematic",
                 "Survival Horror",
-                "Narration",
                 "Shooter",
-                "Survival"
-            ]
+                "Survival",
+                "Multiplayer"
+            ],
+            "epic_free_period": "02/08/2019 - 09/08/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 28.99,
+                "preco_regular_epoca": 28.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-07-09"
+            }
         }
     }
 }

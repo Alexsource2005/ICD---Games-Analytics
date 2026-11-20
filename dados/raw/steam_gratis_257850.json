@@ -38,10 +38,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 3699,
-                "final": 3699,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 36,99"
+                "final": 924,
+                "discount_percent": 75,
+                "initial_formatted": "R$ 36,99",
+                "final_formatted": "R$ 9,24"
             },
             "packages": [
                 32278
@@ -58,13 +58,13 @@
                     "subs": [
                         {
                             "packageid": 32278,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -75%",
                             "percent_savings": 0,
-                            "option_text": "Hyper Light Drifter - R$ 36,99",
+                            "option_text": "Hyper Light Drifter - <span class=\"discount_original_price\">R$ 36,99</span> R$ 9,24",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 3699
+                            "price_in_cents_with_discount": 924
                         }
                     ]
                 }
@@ -227,7 +227,7 @@
                 }
             ],
             "recommendations": {
-                "total": 15667
+                "total": 15684
             },
             "achievements": {
                 "total": 23,
@@ -349,14 +349,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nInteraksi Daring"
                 }
             },
             "reviews": {
@@ -364,35 +356,45 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 12520,
+                    "total_positive": 12533,
                     "total_negative": 1008,
-                    "total_reviews": 13528
+                    "total_reviews": 13541
                 },
-                "total_matching": 49,
+                "total_matching": 34,
                 "day_range_used": 30
             },
             "steamspy_tags": [
                 "Pixel Graphics",
                 "Great Soundtrack",
                 "Atmospheric",
-                "Adventure",
                 "Indie",
+                "Adventure",
                 "Difficult",
                 "Action",
                 "Hack and Slash",
                 "Singleplayer",
                 "Exploration",
-                "RPG",
                 "2D",
-                "Colorful",
+                "RPG",
                 "Top-Down",
+                "Colorful",
                 "Post-apocalyptic",
-                "Action RPG",
                 "Metroidvania",
+                "Action RPG",
                 "Souls-like",
                 "Fantasy",
                 "Sci-fi"
-            ]
+            ],
+            "epic_free_period": "15/08/2019 - 22/08/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 36.99,
+                "preco_regular_epoca": 36.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-01-03"
+            }
         }
     }
 }

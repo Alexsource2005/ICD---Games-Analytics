@@ -183,7 +183,7 @@
                 }
             ],
             "recommendations": {
-                "total": 14774
+                "total": 14816
             },
             "achievements": {
                 "total": 86,
@@ -300,14 +300,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "reviews": {
@@ -315,11 +307,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 8670,
-                    "total_negative": 759,
-                    "total_reviews": 9429
+                    "total_positive": 8693,
+                    "total_negative": 760,
+                    "total_reviews": 9453
                 },
-                "total_matching": 60,
+                "total_matching": 48,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -332,18 +324,28 @@
                 "2D",
                 "Mining",
                 "Automation",
+                "Crafting",
                 "Minimalist",
                 "Fantasy",
-                "Crafting",
-                "Cartoon",
                 "Magic",
+                "Cartoon",
+                "Combat",
                 "Colorful",
                 "Point & Click",
-                "Combat",
                 "Demons",
                 "Fishing",
-                "Early Access"
-            ]
+                "Inventory Management"
+            ],
+            "epic_free_period": "21/12/2023 - 22/12/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 40,
+                "preco_steam_epoca": 19.79,
+                "preco_regular_epoca": 32.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-12-21"
+            }
         }
     }
 }

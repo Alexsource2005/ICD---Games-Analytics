@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 8401,
-                    "total_negative": 520,
-                    "total_reviews": 8921
+                    "total_positive": 8406,
+                    "total_negative": 522,
+                    "total_reviews": 8928
                 },
-                "total_matching": 26,
+                "total_matching": 13,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/header.jpg?t=1668741117",
@@ -173,19 +173,10 @@
                     "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/221260/9751/9884fb9c08a18a14e2d120b10fcc4cd62b274a08/1750481652/dash_h264.mpd?t=1447357040",
                     "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/221260/9751/9884fb9c08a18a14e2d120b10fcc4cd62b274a08/1750481652/hls_264_master.m3u8?t=1447357040",
                     "highlight": false
-                },
-                {
-                    "id": 2028125,
-                    "name": "Little Inferno Jingle Trailer",
-                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2028125/movie.293x165.jpg?t=1447357040",
-                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/221260/9752/9070a1708b184378afa003d5cc8942a0cc9feff2/1750481656/dash_av1.mpd?t=1447357040",
-                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/221260/9752/9070a1708b184378afa003d5cc8942a0cc9feff2/1750481656/dash_h264.mpd?t=1447357040",
-                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/221260/9752/9070a1708b184378afa003d5cc8942a0cc9feff2/1750481656/hls_264_master.m3u8?t=1447357040",
-                    "highlight": false
                 }
             ],
             "recommendations": {
-                "total": 9205
+                "total": 9214
             },
             "achievements": {
                 "total": 22,
@@ -302,14 +293,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "steamspy_tags": [
@@ -322,18 +305,28 @@
                 "Short",
                 "Comedy",
                 "Great Soundtrack",
-                "Dark Humor",
                 "Sandbox",
+                "Dark Humor",
                 "Atmospheric",
                 "Adventure",
                 "Story Rich",
                 "Dark",
                 "Touch-Friendly",
-                "2D",
                 "Point & Click",
+                "2D",
                 "Surreal",
                 "Parody "
-            ]
+            ],
+            "epic_free_period": "22/12/2019 - 23/12/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 75,
+                "preco_steam_epoca": 7.24,
+                "preco_regular_epoca": 28.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-12-19"
+            }
         }
     }
 }

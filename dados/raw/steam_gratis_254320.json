@@ -16,9 +16,9 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 2165,
-                    "total_negative": 249,
-                    "total_reviews": 2414
+                    "total_positive": 2167,
+                    "total_negative": 250,
+                    "total_reviews": 2417
                 },
                 "total_matching": 7,
                 "day_range_used": 30
@@ -223,7 +223,7 @@
                 }
             ],
             "recommendations": {
-                "total": 2317
+                "total": 2320
             },
             "achievements": {
                 "total": 16,
@@ -340,14 +340,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Ängstigende Inhalte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -357,10 +349,10 @@
                 "Space",
                 "Rogue-lite",
                 "Programming",
-                "Hacking",
                 "Horror",
-                "Puzzle",
                 "Survival",
+                "Hacking",
+                "Puzzle",
                 "Rogue-like",
                 "Difficult",
                 "Strategy",
@@ -371,7 +363,17 @@
                 "Nonlinear",
                 "Tactical",
                 "Atmospheric"
-            ]
+            ],
+            "epic_free_period": "23/02/2023 - 02/03/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 50,
+                "preco_steam_epoca": 18.49,
+                "preco_regular_epoca": 36.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-03-01"
+            }
         }
     }
 }

@@ -36,16 +36,16 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 3967,
-                    "total_negative": 803,
-                    "total_reviews": 4770
+                    "total_positive": 3970,
+                    "total_negative": 810,
+                    "total_reviews": 4780
                 },
-                "total_matching": 27,
+                "total_matching": 29,
                 "day_range_used": 30
             },
-            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/674f3ebef32927e63d23bebd899bb7248ea35015/header_alt_assets_0.jpg?t=1793192749",
-            "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/0fc9c6f038462975fdf4e911530bf61dfefa6f20/capsule_231x87_alt_assets_0.jpg?t=1793192749",
-            "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/0fc9c6f038462975fdf4e911530bf61dfefa6f20/capsule_184x69_alt_assets_0.jpg?t=1793192749",
+            "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/8e288958e8c203003f00852e73dba95558b94992/header.jpg?t=1793192749",
+            "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/1e25b8656ab9ed661c6f6a7a1dc2e78f290263fa/capsule_231x87.jpg?t=1793192749",
+            "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492070/1e25b8656ab9ed661c6f6a7a1dc2e78f290263fa/capsule_184x69.jpg?t=1793192749",
             "website": "http://www.walesinteractive.com/skerritual",
             "pc_requirements": {
                 "minimum": "<strong>Mínimos:</strong><br><ul class=\"bb_ul\"><li>Requer um sistema operativo e processador de 64 bits<br></li><li><strong>Sistema Operativo *:</strong> Windows 7, 8.1, 10 (64-bit required)<br></li><li><strong>Processador:</strong> Intel Core i5-4460 / AMD FX-6300<br></li><li><strong>Memória:</strong> 8 GB de RAM<br></li><li><strong>Placa gráfica:</strong> NVIDIA GeForce GTX 760 / AMD Radeon R7 260x with 2GB Video RAM<br></li><li><strong>DirectX:</strong> Versão 11<br></li><li><strong>Espaço no disco:</strong> Requer 15 GB de espaço livre</li></ul>",
@@ -69,10 +69,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 6799,
-                "final": 2311,
-                "discount_percent": 66,
-                "initial_formatted": "R$ 67,99",
-                "final_formatted": "R$ 23,11"
+                "final": 6799,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 67,99"
             },
             "packages": [
                 1719356,
@@ -90,23 +90,23 @@
                     "subs": [
                         {
                             "packageid": 1719356,
-                            "percent_savings_text": " -66%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Sker Ritual Nightmare Edition - <span class=\"discount_original_price\">R$ 67,99</span> R$ 23,11",
+                            "option_text": "Sker Ritual Nightmare Edition - R$ 67,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 2311
+                            "price_in_cents_with_discount": 6799
                         },
                         {
                             "packageid": 1719357,
-                            "percent_savings_text": " -66%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Sker Ritual Inferno Edition - <span class=\"discount_original_price\">R$ 124,99</span> R$ 42,49",
+                            "option_text": "Sker Ritual Inferno Edition - R$ 124,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 4249
+                            "price_in_cents_with_discount": 12499
                         }
                     ]
                 }
@@ -367,7 +367,7 @@
                 }
             ],
             "recommendations": {
-                "total": 4934
+                "total": 4944
             },
             "achievements": {
                 "total": 52,
@@ -485,14 +485,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nHoror\nPenggunaan bahasa"
                 }
             },
             "steamspy_tags": [
@@ -516,7 +508,9 @@
                 "Indie",
                 "Realistic",
                 "Survival Horror"
-            ]
+            ],
+            "epic_free_period": "22/10/2026 - 22/10/2026",
+            "steam_price_during_epic_free": null
         }
     }
 }

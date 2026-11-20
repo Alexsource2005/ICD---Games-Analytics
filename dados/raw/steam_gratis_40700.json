@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 6575,
-                    "total_negative": 366,
-                    "total_reviews": 6941
+                    "total_positive": 6638,
+                    "total_negative": 374,
+                    "total_reviews": 7012
                 },
-                "total_matching": 139,
+                "total_matching": 127,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40700/header.jpg?t=1791501193",
@@ -53,10 +53,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 6999,
-                "final": 6999,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 69,99"
+                "final": 1049,
+                "discount_percent": 85,
+                "initial_formatted": "R$ 69,99",
+                "final_formatted": "R$ 10,49"
             },
             "packages": [
                 2206
@@ -73,13 +73,13 @@
                     "subs": [
                         {
                             "packageid": 2206,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -85%",
                             "percent_savings": 0,
-                            "option_text": "Machinarium - R$ 69,99",
+                            "option_text": "Machinarium - <span class=\"discount_original_price\">R$ 69,99</span> R$ 10,49",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 6999
+                            "price_in_cents_with_discount": 1049
                         }
                     ]
                 }
@@ -226,7 +226,7 @@
                 }
             ],
             "recommendations": {
-                "total": 18191
+                "total": 18438
             },
             "achievements": {
                 "total": 12,
@@ -343,29 +343,21 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Alkohol / Tabak\nFantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Rokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nKekerasan"
                 }
             },
             "steamspy_tags": [
                 "Point & Click",
                 "Puzzle",
                 "Hand-drawn",
-                "Steampunk",
                 "Robots",
+                "Steampunk",
                 "2D",
                 "Atmospheric",
                 "Story Rich",
+                "Adventure",
                 "Casual",
                 "Cute",
                 "Family Friendly",
-                "Adventure",
                 "Surreal",
                 "Stylized",
                 "Sci-fi",
@@ -374,7 +366,17 @@
                 "Indie",
                 "Great Soundtrack",
                 "Touch-Friendly"
-            ]
+            ],
+            "epic_free_period": "28/08/2025 - 04/09/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 80,
+                "preco_steam_epoca": 11.99,
+                "preco_regular_epoca": 59.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-08-29"
+            }
         }
     }
 }

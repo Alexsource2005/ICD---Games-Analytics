@@ -179,7 +179,7 @@
                 }
             ],
             "recommendations": {
-                "total": 19495
+                "total": 19554
             },
             "achievements": {
                 "total": 12,
@@ -295,6 +295,14 @@
                 },
                 "dejus": {
                     "rating": "l"
+                },
+                "steam_germany": {
+                    "rating_generated": "1",
+                    "rating": "0",
+                    "required_age": "0",
+                    "banned": "0",
+                    "use_age_gate": "0",
+                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -302,35 +310,45 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 15088,
+                    "total_positive": 15126,
                     "total_negative": 133,
-                    "total_reviews": 15221
+                    "total_reviews": 15259
                 },
-                "total_matching": 136,
+                "total_matching": 87,
                 "day_range_used": 30
             },
             "steamspy_tags": [
                 "Exploration",
                 "Relaxing",
                 "Adventure",
-                "Cute",
                 "Indie",
+                "Cute",
                 "Pixel Graphics",
                 "Open World",
                 "Casual",
-                "Nature",
                 "Short",
-                "Great Soundtrack",
+                "Nature",
                 "Singleplayer",
+                "Great Soundtrack",
                 "3D Platformer",
-                "Beautiful",
                 "Family Friendly",
+                "Beautiful",
                 "Female Protagonist",
                 "Flight",
                 "Walking Simulator",
-                "Funny",
-                "Third Person"
-            ]
+                "Cozy",
+                "Funny"
+            ],
+            "epic_free_period": "12/03/2020 - 19/03/2020",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 25,
+                "preco_steam_epoca": 12.44,
+                "preco_regular_epoca": 16.59,
+                "moeda": "BRL",
+                "data_registro_preco": "2020-03-18"
+            }
         }
     }
 }

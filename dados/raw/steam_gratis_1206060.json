@@ -19,11 +19,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 1249,
-                    "total_negative": 166,
-                    "total_reviews": 1415
+                    "total_positive": 1255,
+                    "total_negative": 167,
+                    "total_reviews": 1422
                 },
-                "total_matching": 13,
+                "total_matching": 11,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206060/header.jpg?t=1791539931",
@@ -46,10 +46,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 5499,
-                "final": 5499,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 54,99"
+                "final": 1099,
+                "discount_percent": 80,
+                "initial_formatted": "R$ 54,99",
+                "final_formatted": "R$ 10,99"
             },
             "packages": [
                 416600
@@ -66,13 +66,13 @@
                     "subs": [
                         {
                             "packageid": 416600,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Happy Game - R$ 54,99",
+                            "option_text": "Happy Game - <span class=\"discount_original_price\">R$ 54,99</span> R$ 10,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 5499
+                            "price_in_cents_with_discount": 1099
                         }
                     ]
                 }
@@ -166,7 +166,7 @@
                 }
             ],
             "recommendations": {
-                "total": 3347
+                "total": 3373
             },
             "achievements": {
                 "total": 11,
@@ -286,14 +286,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Horror"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan"
                 }
             },
             "steamspy_tags": [
@@ -317,7 +309,9 @@
                 "Supernatural",
                 "Story Rich",
                 "Linear"
-            ]
+            ],
+            "epic_free_period": "08/05/2025 - 15/05/2025",
+            "steam_price_during_epic_free": null
         }
     }
 }

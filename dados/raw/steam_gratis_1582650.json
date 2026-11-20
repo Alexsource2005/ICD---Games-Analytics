@@ -21,11 +21,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 2000,
-                    "total_negative": 337,
-                    "total_reviews": 2337
+                    "total_positive": 2010,
+                    "total_negative": 342,
+                    "total_reviews": 2352
                 },
-                "total_matching": 29,
+                "total_matching": 22,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1582650/header.jpg?t=1757404894",
@@ -222,7 +222,7 @@
                 }
             ],
             "recommendations": {
-                "total": 2852
+                "total": 2862
             },
             "achievements": {
                 "total": 26,
@@ -337,14 +337,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan"
                 }
             },
             "steamspy_tags": [
@@ -368,7 +360,17 @@
                 "1980s",
                 "3D",
                 "Retro"
-            ]
+            ],
+            "epic_free_period": "13/08/2026 - 20/08/2026",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 43.99,
+                "preco_regular_epoca": 43.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2026-07-28"
+            }
         }
     }
 }

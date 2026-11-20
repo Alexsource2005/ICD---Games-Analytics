@@ -17,11 +17,11 @@
                     "num_reviews": 1,
                     "review_score": 6,
                     "review_score_desc": "Mostly Positive",
-                    "total_positive": 415,
-                    "total_negative": 164,
-                    "total_reviews": 579
+                    "total_positive": 416,
+                    "total_negative": 167,
+                    "total_reviews": 583
                 },
-                "total_matching": 1,
+                "total_matching": 4,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1726120/header.jpg?t=1759331008",
@@ -44,10 +44,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 3799,
-                "final": 379,
-                "discount_percent": 90,
-                "initial_formatted": "R$ 37,99",
-                "final_formatted": "R$ 3,79"
+                "final": 3799,
+                "discount_percent": 0,
+                "initial_formatted": "",
+                "final_formatted": "R$ 37,99"
             },
             "packages": [
                 618234
@@ -64,13 +64,13 @@
                     "subs": [
                         {
                             "packageid": 618234,
-                            "percent_savings_text": " -90%",
+                            "percent_savings_text": " ",
                             "percent_savings": 0,
-                            "option_text": "Cursed to Golf - <span class=\"discount_original_price\">R$ 37,99</span> R$ 3,79",
+                            "option_text": "Cursed to Golf - R$ 37,99",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 379
+                            "price_in_cents_with_discount": 3799
                         }
                     ]
                 }
@@ -210,7 +210,7 @@
                 }
             ],
             "recommendations": {
-                "total": 702
+                "total": 708
             },
             "achievements": {
                 "total": 13,
@@ -322,14 +322,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "steamspy_tags": [
@@ -353,7 +345,9 @@
                 "Retro",
                 "Arcade",
                 "Platformer"
-            ]
+            ],
+            "epic_free_period": "27/12/2023 - 28/12/2023",
+            "steam_price_during_epic_free": null
         }
     }
 }

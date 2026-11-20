@@ -24,11 +24,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 5606,
-                    "total_negative": 473,
-                    "total_reviews": 6079
+                    "total_positive": 5617,
+                    "total_negative": 475,
+                    "total_reviews": 6092
                 },
-                "total_matching": 32,
+                "total_matching": 29,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/764790/header.jpg?t=1751460481",
@@ -209,7 +209,7 @@
                 }
             ],
             "recommendations": {
-                "total": 10797
+                "total": 10820
             },
             "achievements": {
                 "total": 48,
@@ -330,21 +330,13 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Derbe Sprache\nFantasy-Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "13",
-                    "required_age": "13",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Penggunaan bahasa\nKekerasan"
                 }
             },
             "steamspy_tags": [
                 "Retro",
                 "Platformer",
-                "Pixel Graphics",
                 "Metroidvania",
+                "Pixel Graphics",
                 "Ninja",
                 "2D",
                 "Great Soundtrack",
@@ -353,15 +345,25 @@
                 "2D Platformer",
                 "Singleplayer",
                 "Funny",
-                "Action-Adventure",
                 "Difficult",
+                "Action-Adventure",
                 "Time Travel",
                 "Adventure",
                 "Side Scroller",
                 "Comedy",
                 "Beautiful",
                 "Epic"
-            ]
+            ],
+            "epic_free_period": "14/11/2019 - 21/11/2019",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 37.99,
+                "preco_regular_epoca": 37.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2019-11-12"
+            }
         }
     }
 }

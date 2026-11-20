@@ -254,7 +254,7 @@
                 }
             ],
             "recommendations": {
-                "total": 10947
+                "total": 10962
             },
             "achievements": {
                 "total": 55,
@@ -372,14 +372,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nDerbe Sprache"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Kekerasan\nPenggunaan bahasa\nInteraksi Daring"
                 }
             },
             "reviews": {
@@ -387,11 +379,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 6258,
-                    "total_negative": 1174,
-                    "total_reviews": 7432
+                    "total_positive": 6261,
+                    "total_negative": 1180,
+                    "total_reviews": 7441
                 },
-                "total_matching": 36,
+                "total_matching": 32,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -403,19 +395,29 @@
                 "Violent",
                 "Multiplayer",
                 "Controller",
-                "Indie",
                 "Local Co-Op",
+                "Indie",
                 "Gore",
                 "PvP",
-                "Arcade",
                 "4 Player Local",
-                "Co-op",
+                "Arcade",
                 "Combat Racing",
+                "Co-op",
                 "Singleplayer",
                 "Local Multiplayer",
                 "Third Person",
                 "Funny"
-            ]
+            ],
+            "epic_free_period": "07/08/2025 - 14/08/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 36.99,
+                "preco_regular_epoca": 36.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-08-04"
+            }
         }
     }
 }

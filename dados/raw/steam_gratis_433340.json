@@ -24,11 +24,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 74457,
-                    "total_negative": 1457,
-                    "total_reviews": 75914
+                    "total_positive": 74545,
+                    "total_negative": 1461,
+                    "total_reviews": 76006
                 },
-                "total_matching": 340,
+                "total_matching": 268,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
@@ -298,6 +298,15 @@
                     "highlight": true
                 },
                 {
+                    "id": 256722873,
+                    "name": "Slime Rancher - Automatic Update Trailer",
+                    "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256722873/movie.293x165.jpg?t=1690493219",
+                    "dash_av1": "https://video.akamai.steamstatic.com/store_trailers/433340/173651/777938d1d2ecf6b94863aa2a421fdce48a8a370d/1750530462/dash_av1.mpd?t=1690493219",
+                    "dash_h264": "https://video.akamai.steamstatic.com/store_trailers/433340/173651/777938d1d2ecf6b94863aa2a421fdce48a8a370d/1750530462/dash_h264.mpd?t=1690493219",
+                    "hls_h264": "https://video.akamai.steamstatic.com/store_trailers/433340/173651/777938d1d2ecf6b94863aa2a421fdce48a8a370d/1750530462/hls_264_master.m3u8?t=1690493219",
+                    "highlight": true
+                },
+                {
                     "id": 256711413,
                     "name": "Slime Rancher - Mochi's Megabucks Update Trailer",
                     "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256711413/movie.293x165.jpg?t=1690493223",
@@ -317,7 +326,7 @@
                 }
             ],
             "recommendations": {
-                "total": 140738
+                "total": 141061
             },
             "achievements": {
                 "total": 57,
@@ -434,14 +443,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "steamspy_tags": [
@@ -454,8 +455,8 @@
                 "Colorful",
                 "Funny",
                 "Sandbox",
-                "Casual",
                 "Simulation",
+                "Casual",
                 "Management",
                 "Fantasy",
                 "Family Friendly",
@@ -463,9 +464,11 @@
                 "Great Soundtrack",
                 "Female Protagonist",
                 "Action",
-                "Early Access",
-                "FPS"
-            ]
+                "FPS",
+                "Early Access"
+            ],
+            "epic_free_period": "07/03/2019 - 21/03/2019",
+            "steam_price_during_epic_free": null
         }
     }
 }

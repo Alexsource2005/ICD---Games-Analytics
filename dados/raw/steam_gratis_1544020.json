@@ -48,10 +48,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 16200,
-                "final": 16200,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 162,00"
+                "final": 2430,
+                "discount_percent": 85,
+                "initial_formatted": "R$ 162,00",
+                "final_formatted": "R$ 24,30"
             },
             "packages": [
                 803436,
@@ -69,13 +69,13 @@
                     "subs": [
                         {
                             "packageid": 803436,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -85%",
                             "percent_savings": 0,
-                            "option_text": "The Callisto Protocol - R$ 162,00",
+                            "option_text": "The Callisto Protocol - <span class=\"discount_original_price\">R$ 162,00</span> R$ 24,30",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 16200
+                            "price_in_cents_with_discount": 2430
                         },
                         {
                             "packageid": 729994,
@@ -218,7 +218,7 @@
                 }
             ],
             "recommendations": {
-                "total": 35229
+                "total": 35283
             },
             "achievements": {
                 "total": 46,
@@ -383,14 +383,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Drastische Gewalt\nSchimpfwörte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nKekerasan\nPenggunaan bahasa"
                 }
             },
             "reviews": {
@@ -398,11 +390,11 @@
                     "num_reviews": 1,
                     "review_score": 5,
                     "review_score_desc": "Mixed",
-                    "total_positive": 13163,
-                    "total_negative": 7016,
-                    "total_reviews": 20179
+                    "total_positive": 13179,
+                    "total_negative": 7018,
+                    "total_reviews": 20197
                 },
-                "total_matching": 51,
+                "total_matching": 44,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -412,12 +404,12 @@
                 "Third-Person Shooter",
                 "Space",
                 "Shooter",
-                "Action-Adventure",
                 "Third Person",
+                "Action-Adventure",
                 "PvE",
+                "Story Rich",
                 "Action",
                 "3D",
-                "Story Rich",
                 "Linear",
                 "Realistic",
                 "Adventure",
@@ -426,7 +418,17 @@
                 "Dark",
                 "Futuristic",
                 "Singleplayer"
-            ]
+            ],
+            "epic_free_period": "22/08/2024 - 29/08/2024",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 70,
+                "preco_steam_epoca": 48.6,
+                "preco_regular_epoca": 162,
+                "moeda": "BRL",
+                "data_registro_preco": "2024-08-19"
+            }
         }
     }
 }

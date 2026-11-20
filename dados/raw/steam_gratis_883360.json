@@ -254,7 +254,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1057
+                "total": 1058
             },
             "achievements": {
                 "total": 30,
@@ -373,14 +373,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": ""
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "3",
-                    "required_age": "0",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": ""
                 }
             },
             "reviews": {
@@ -416,7 +408,17 @@
                 "Walking Simulator",
                 "Epic",
                 "Psychological Horror"
-            ]
+            ],
+            "epic_free_period": "20/04/2023 - 27/04/2023",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": false,
+                "desconto_steam_pct": 0,
+                "preco_steam_epoca": 37.99,
+                "preco_regular_epoca": 37.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2023-03-23"
+            }
         }
     }
 }

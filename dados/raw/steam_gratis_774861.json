@@ -20,11 +20,11 @@
                     "num_reviews": 1,
                     "review_score": 8,
                     "review_score_desc": "Very Positive",
-                    "total_positive": 5424,
+                    "total_positive": 5429,
                     "total_negative": 1035,
-                    "total_reviews": 6459
+                    "total_reviews": 6464
                 },
-                "total_matching": 5,
+                "total_matching": 10,
                 "day_range_used": 30
             },
             "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/6f25285a73c7aa9c652ee701f8080dca790c1961/header.jpg?t=1759330361",
@@ -52,10 +52,10 @@
             "price_overview": {
                 "currency": "BRL",
                 "initial": 2069,
-                "final": 2069,
-                "discount_percent": 0,
-                "initial_formatted": "",
-                "final_formatted": "R$ 20,69"
+                "final": 413,
+                "discount_percent": 80,
+                "initial_formatted": "R$ 20,69",
+                "final_formatted": "R$ 4,13"
             },
             "packages": [
                 366610,
@@ -73,13 +73,13 @@
                     "subs": [
                         {
                             "packageid": 232507,
-                            "percent_savings_text": " ",
+                            "percent_savings_text": " -80%",
                             "percent_savings": 0,
-                            "option_text": "Project Winter - R$ 20,69",
+                            "option_text": "Project Winter - <span class=\"discount_original_price\">R$ 20,69</span> R$ 4,13",
                             "option_description": "",
                             "can_get_free_license": "0",
                             "is_free_license": false,
-                            "price_in_cents_with_discount": 2069
+                            "price_in_cents_with_discount": 413
                         }
                     ]
                 }
@@ -339,7 +339,7 @@
                 }
             ],
             "recommendations": {
-                "total": 13653
+                "total": 13667
             },
             "achievements": {
                 "total": 78,
@@ -459,28 +459,20 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Gewalt"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "18",
-                    "required_age": "18",
-                    "banned": "0",
-                    "use_age_gate": "0",
-                    "descriptors": "Interaksi Daring\nKekerasan"
                 }
             },
             "steamspy_tags": [
+                "Social Deduction",
                 "Team-Based",
+                "Survival",
                 "Snow",
                 "PvP",
                 "Exploration",
                 "Adventure",
                 "Crafting",
                 "Stylized",
-                "Controller",
-                "Social Deduction",
                 "Multiplayer",
-                "Survival",
+                "Controller",
                 "PvE",
                 "Colorful",
                 "Strategy",
@@ -490,7 +482,17 @@
                 "Action-Adventure",
                 "Action",
                 "Casual"
-            ]
+            ],
+            "epic_free_period": "18/09/2025 - 25/09/2025",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 80,
+                "preco_steam_epoca": 4.13,
+                "preco_regular_epoca": 20.69,
+                "moeda": "BRL",
+                "data_registro_preco": "2025-09-18"
+            }
         }
     }
 }

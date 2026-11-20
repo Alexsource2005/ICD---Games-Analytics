@@ -226,7 +226,7 @@
                 }
             ],
             "recommendations": {
-                "total": 1135
+                "total": 1137
             },
             "achievements": {
                 "total": 20,
@@ -349,14 +349,6 @@
                     "banned": "0",
                     "use_age_gate": "0",
                     "descriptors": "Alkohol / Tabak\nSchimpfwörte\nÄngstigende Inhalte"
-                },
-                "igrs": {
-                    "rating_generated": "1",
-                    "rating": "BANNED",
-                    "required_age": "2147483647",
-                    "banned": "1",
-                    "use_age_gate": "0",
-                    "descriptors": "Horor\nRokok dan/atau rokok elektronik, minuman beralkohol, narkotika, psikotropika, dan/atau zat adiktif lainnya\nPenggunaan bahasa"
                 }
             },
             "reviews": {
@@ -364,11 +356,11 @@
                     "num_reviews": 1,
                     "review_score": 9,
                     "review_score_desc": "Overwhelmingly Positive",
-                    "total_positive": 818,
+                    "total_positive": 821,
                     "total_negative": 40,
-                    "total_reviews": 858
+                    "total_reviews": 861
                 },
-                "total_matching": 3,
+                "total_matching": 4,
                 "day_range_used": 30
             },
             "steamspy_tags": [
@@ -392,7 +384,17 @@
                 "Point & Click",
                 "Side Scroller",
                 "Music-Based Procedural Generation"
-            ]
+            ],
+            "epic_free_period": "12/03/2020 - 19/03/2020",
+            "steam_price_during_epic_free": {
+                "teve_registro_na_epoca": true,
+                "estava_em_promocao_steam": true,
+                "desconto_steam_pct": 25,
+                "preco_steam_epoca": 28.49,
+                "preco_regular_epoca": 37.99,
+                "moeda": "BRL",
+                "data_registro_preco": "2020-03-16"
+            }
         }
     }
 }
