@@ -416,6 +416,20 @@
                 "preco_regular_epoca": 47.49,
                 "moeda": "BRL",
                 "data_registro_preco": "2026-10-22"
+            },
+            "steam_sales_impact_during_epic": {
+                "status": "ok",
+                "houve_aumento_vendas": false,
+                "variacao_percentual": -38.4,
+                "fator_multiplicador": 0.62,
+                "reviews_compradores_baseline_30d": 67,
+                "reviews_compradores_janela_epic": 11,
+                "media_diaria_reviews_baseline": 2.233,
+                "media_diaria_reviews_epic": 1.375,
+                "dias_analisados_epic_com_cauda": 8,
+                "estimativa_vendas_extras_boxleiter": 0,
+                "paginas_baseline": 2,
+                "paginas_epic": 2
             }
         }
     }

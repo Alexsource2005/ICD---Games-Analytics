@@ -448,7 +448,11 @@
                 "Fast-Paced"
             ],
             "epic_free_period": "11/08/2022 - 18/08/2022",
-            "steam_price_during_epic_free": null
+            "steam_price_during_epic_free": null,
+            "steam_sales_impact_during_epic": {
+                "status": "erro_requisicao_apos_retentativas",
+                "ultima_pagina_tentada": 1
+            }
         }
     }
 }

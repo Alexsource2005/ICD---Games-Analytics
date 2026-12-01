@@ -312,6 +312,38 @@ def extrair_preco_steam_epoca_epic(dados_json):
   return None
 
 
+def extrair_variacao_vendas_steam_epoca_epic(dados_json):
+  """Extrai a variação percentual de vendas da Steam durante a gratuidade na Epic."""
+  if not isinstance(dados_json, dict):
+    return None
+
+  for val in dados_json.values():
+    if not isinstance(val, dict) or not val.get("success"):
+      continue
+
+    data = val.get("data")
+    if not isinstance(data, dict):
+      continue
+
+    impacto = data.get("steam_sales_impact_during_epic")
+    if not isinstance(impacto, dict):
+      continue
+
+    status = impacto.get("status")
+    variacao = impacto.get("variacao_percentual")
+
+    if status != "ok" or variacao is None:
+      return "Indisponível"
+
+    try:
+      var_float = float(variacao)
+      sinal = "+" if var_float > 0 else ""
+      return f"{sinal}{var_float:.1f}%"
+    except (TypeError, ValueError):
+      return "Indisponível"
+
+  return None
+
 def extrair_preco_original_epic(dados_json):
   """Extrai o preço original da Epic com suporte a buscas no catálogo e sub-edições."""
   if not isinstance(dados_json, dict):
@@ -427,7 +459,9 @@ def extrair_preco_original_gog(dados_json):
 
 
 SUFIXOS_REDUNDANTES = (
-    r"\b(standard edition|edition|base game|digital edition|pc edition|game)\b"
+    r"\b(standard edition|game of the year edition|goty edition|goty|"
+    r"director'?s cut|definitive edition|complete edition|enhanced edition|"
+    r"remastered|edition|base game|digital edition|pc edition|game)\b"
 )
 
 
@@ -604,6 +638,7 @@ for arquivo in os.listdir(pasta_raw):
         "steam_lancamento": None,
         "steam_preco": None,
         "steam_preco_epoca_epic": None,
+        "variacao_vendas_steam_epoca_epic": None,
         "steam_donos": "Desconhecido",
         "steam_reviews_qtd": 0,
         "steam_reviews_pct_positiva": None,
@@ -633,8 +668,12 @@ for arquivo in os.listdir(pasta_raw):
     reg["steam_preco"] = extrair_preco_original_steam(data)
 
     preco_epoca = extrair_preco_steam_epoca_epic(data)
+    variacao_vendas_steam = extrair_variacao_vendas_steam_epoca_epic(data)
     if preco_epoca is not None:
       reg["steam_preco_epoca_epic"] = preco_epoca
+
+    if variacao_vendas_steam is not None:
+      jogos_consolidados[chave]["variacao_vendas_steam_epoca_epic"] = variacao_vendas_steam
 
     for key, val in data.items():
       if isinstance(val, dict) and "data" in val:
@@ -849,6 +888,9 @@ for chave, reg in jogos_consolidados.items():
       "Data Aquisição Gratuita Epic": reg["epic_gratis_data"],
       "Preço Steam Durante Data de Aquisição Gratuita Epic": reg[
           "steam_preco_epoca_epic"
+      ],
+      "Variação Vendas Steam Durante Data de Aquisição Gratuita Epic": reg[
+          "variacao_vendas_steam_epoca_epic"
       ],
       "Estimativa Donos Steam": reg["steam_donos"],
       "Qtd Reviews Steam": reg["steam_reviews_qtd"],
