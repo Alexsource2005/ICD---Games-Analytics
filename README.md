@@ -37,6 +37,8 @@
 | **Preço Epic** | Preço em BRL na Epic | "R$49,99" |
 | **Preço GOG** | Preço em BRL na GOG | "R$49,99" |
 | **Data Aquisição Gratuita Epic** | Intervalo de datas em que o jogo esteve gratuito | "19/09/2019 - 26/09/2019" |
+| **Preço Steam Durante Data de Aquisição Gratuita Epic** | Preço do jogo na Steam durante o período em que ele esteve gratuito na Epic, acompanhado da porcentagem de desconto | "R$ 12,49 (-75%)" |
+| **Variação Vendas Steam Durante Data de Aquisição Gratuita Epic** | Porcentagem do aumento ou declinio de vendas do jogo na Steam no período em que ele esteve grátis na Epic, baseado na quantidade de reviews deixadas no mês antecedente e comparado com as reviews deixadas na semana de gratuicidade | "+81.3%" |
 | **Estimativa donos Steam** | Faixa estimada do número de proprietários na Steam | "3,376,080 - 5,626,800" |
 | **Qtd Reviews Steam** | Quantidade total de avaliações de usuários registradas na Steam | "76009" |
 | **% positivas Steam** | Porcentagem de avaliações positivas em relação ao todo | "87.995" |
@@ -49,10 +51,10 @@
 | **Disponível na GOG** | Indica se o jogo possui página de venda na GOG | "sim" |
 
 
-# Mudança de ultima hora: Tentarei adicionar uma nova coluna "preço Steam Data Aquisição Gratuita Epic", assim
-# Poderei analisar diretamente a resposta da Steam a essa Gratuiticidade
+ Mudança de ultima hora: Tentarei adicionar uma nova coluna "preço Steam Data Aquisição Gratuita Epic", assim
+ Poderei analisar diretamente a resposta da Steam a essa Gratuiticidade
 
-# Adicionarei uma coluna para aumento relativo de vendas de determinado jogo na Steam durante o período de aquisição gratuita da Epic. Utilizarei a taxa de novas avaliações de compradores verificados (purchase_type=steam, que exclui ativações gratuitas e chaves externas) usando endpoint appreviews da API publica da steam.
-# Périodo de base (30 dias anteriores) [inicio_epic - 30 dias, inicio_epic) para calcular a média diária normal de compras/avaliações
-# Período Epic (+7 dias de cauda): [inicio_epic, fim_epic + 7 dias] para medir a média diária durante a semana grátis na Epic e os 7 dias seguintes
-# fator multiplicador (Mepic/Mbase) e a variação percentual (((Mepic - Mbase)/Mbase)*100), marcando "houve_aumento_vendas = True" quando há crescimento igual ou superior a 50% (fator >= 1.5) com o volume minimo de avaliações
+ Adicionarei uma coluna para aumento relativo de vendas de determinado jogo na Steam durante o período de aquisição gratuita da Epic. Utilizarei a taxa de novas avaliações de compradores verificados (purchase_type=steam, que exclui ativações gratuitas e chaves externas) usando endpoint appreviews da API publica da steam.
+ Périodo de base (30 dias anteriores) [inicio_epic - 30 dias, inicio_epic) para calcular a média diária normal de compras/avaliações
+ Período Epic (+7 dias de cauda): [inicio_epic, fim_epic + 7 dias] para medir a média diária durante a semana grátis na Epic e os 7 dias seguintes
+ fator multiplicador (Mepic/Mbase) e a variação percentual (((Mepic - Mbase)/Mbase)*100), marcando "houve_aumento_vendas = True" quando há crescimento igual ou superior a 50% (fator >= 1.5) com o volume minimo de avaliações
