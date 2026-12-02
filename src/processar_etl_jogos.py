@@ -723,6 +723,9 @@ for arquivo in os.listdir(pasta_raw):
 
         recs = d.get("recommendations", {}).get("total")
         # Lógica da Valve Multiplier para estimar a quantidade de donos
+        if recs is None or recs == 0:
+          recs = reg["steam_reviews_qtd"]
+
         if recs is not None and recs > 0:
           min_donos = int(recs * 30)
           max_donos = int(recs * 50)
