@@ -1,13 +1,11 @@
 import re
 import numpy as np
 import pandas as pd
-import os
+import matplotlib.pyplot as plt
+import seaborn as sns
+from scipy import stats
 
-DIRETORIO_ANA = os.path.dirname(os.path.abspath(__file__))
-PASTA_RAIZ = os.path.dirname(DIRETORIO_ANA)
-DIRETORIO_PROCESSED = os.path.join(PASTA_RAIZ, "dados", "processed")
-
-df = pd.read_csv(os.path.join(DIRETORIO_PROCESSED, "tabela_comparativa_jogos.csv"), encoding="utf-8-sig")
+df = pd.read_csv("dados/processed/tabela_comparativa_jogos.csv", encoding="utf-8-sig")
 df.columns = df.columns.str.strip()
 
 # Define uma função que converte um texto de preço em número
@@ -35,7 +33,7 @@ def donos(s):
 for c in ["Preço Steam", "Preço Epic", "Preço GOG"]:
     df[c + " (num)"] = df[c].apply(preco)
 
-#cria a coluna com o preço da Steam durante a gratuicidade da Epic, já como número
+# Cria a coluna com o preço da Steam durante a gratuidade da Epic, já como número
 df["preco_steam_gratis"] = df["Preço Steam Durante Data de Aquisição Gratuita Epic"].apply(preco)
 # Cria a coluna com o percentual de desconto da Steam nessa mesma época
 df["desconto_steam"] = df["Preço Steam Durante Data de Aquisição Gratuita Epic"].apply(desconto)
@@ -47,17 +45,20 @@ df["var_vendas"] = pd.to_numeric(
 
 # Converte a faixa de donos para o ponto médio numérico
 df["donos_medio"] = df["Estimativa Donos Steam"].apply(donos)
-# Crua o log10 dos donos, que deixa a distribuição menos assimétrica
+# Cria o log10 dos donos, que deixa a distribuição menos assimétrica
 df["log_donos"] = np.log10(df["donos_medio"])
 
-#Converte a data de lançamento (texto dd/mm/aaaa) para data de verdade; erros viram NaT (data ausente)
+df["p_steam"] = df["Preço Steam (num)"]
+df["p_epic"] = df["Preço Epic (num)"]
+df["p_gog"] = df["Preço GOG (num)"]
+
+# Converte a data de lançamento (texto dd/mm/aaaa) para data de verdade; erros viram NaT (data ausente)
 df["lancamento"] = pd.to_datetime(df["Data de lançamento"], dayfirst=True, errors="coerce")
 df["ano"] = df["lancamento"].dt.year
 
-# Separa o período gratuito em duas colunas: início e fim
-datas = df["Data Aquisição Gratuita Epic"].str.split(" - ", expand=True)
-# Cibverte o início do período gratuito para data
-df["gratis_inicio"] = pd.to_datetime(datas[0], dayfirst=True, errors="coerce")
-# Cria uma coluna True/False indicando se o jogo ficou gratuito na Epic
-df["foi_gratis_epic"] = df["gratis_inicio"].notna()
+# Transforma as colunas "Disponível na ..." (Sim/Não) em True/False
+for loja in ["Steam", "Epic", "GOG"]:
+    df["em_" + loja] = df["Disponível na " + loja] == "Sim"
 
+# Conta em quantas lojas (1, 2 ou 3) cada jogo está disponível
+df["n_lojas"] = df[["em_Steam", "em_Epic", "em_GOG"]].sum(axis=1)
