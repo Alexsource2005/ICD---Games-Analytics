@@ -53,14 +53,14 @@ ax[0].set_title("Distribuição dos preços (mesmos jogos)")
 ax[0].set_ylabel("Preço (R$)")
 
 # Gráfico 2: barras com a % de jogos em que cada loja é a mais barata
-pct_barata.plot(kind="bar", ax=ax[1], color=["#00408e", "#2e2d2d", "#8e44ad"], rot=0)
+pct_barata.plot(kind="bar", ax=ax[1], palette=["#00408e", "#2e2d2d", "#8e44ad"], rot=0)
 ax[1].set_title("% de jogos em que a loja está entre as mais baratas")
 ax[1].set_ylabel("% dos jogos")
 ax[1].set_ylim(0, 100)
 
 # Gráfico 3: dispersão do preço da Steam (x) contra Epic e GOG (y); pontos abaixo da linha = mais barato que a Steam
-sns.scatterplot(x=tres["p_steam"], y=tres["p_epic"], alpha=0.5, label="Epic", ax=ax[2])
-sns.scatterplot(x=tres["p_steam"], y=tres["p_gog"], alpha=0.5, label="GOG", ax=ax[2])
+sns.scatterplot(x=tres["p_steam"], y=tres["p_epic"], alpha=0.5, label="Epic", ax=ax[2], color= "#000000")
+sns.scatterplot(x=tres["p_steam"], y=tres["p_gog"], alpha=0.5, label="GOG", ax=ax[2], color="#8e44ad")
 # Linha vermelha tracejada: onde o preço seria igual ao da Steam
 ax[2].plot([0, 230], [0, 230], "r--", label="Preço igual ao da Steam")
 ax[2].set_title("Preço na Steam vs preço na Epic e na GOG")
